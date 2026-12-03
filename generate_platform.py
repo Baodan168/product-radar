@@ -169,9 +169,12 @@ def generate_platform_html(radar_all=None, discovery_all=None, output_path=None)
     # 过去月份合并成 "YYYY-MM" 月桶,字符串排序里 "2026-10" > "2026-11-11"
     # ('-'(45) < '0'(48)),月桶排到最前,页面默认打开就选中月桶
     # (趋势119条/雷达214条,11-01起爆发)。
+    # 2026-12-03 修复:日期「列表」纳入月份桶键(数据侧curDate默认仍锁日键,
+    # 11-11劫持防护保留)——归档月份否则在前端完全无入口(DE站12-03实修同步)。
     _day_re = re.compile(r'^\d{4}-\d{2}-\d{2}$')
-    radar_dates = sorted((k for k in radar_all.keys() if _day_re.match(k)), reverse=True)
-    discovery_dates = sorted((k for k in discovery_all.keys() if _day_re.match(k)), reverse=True)
+    _month_re = re.compile(r'^\d{4}-\d{2}$')
+    radar_dates = sorted((k for k in radar_all.keys() if _day_re.match(k) or _month_re.match(k)), reverse=True)
+    discovery_dates = sorted((k for k in discovery_all.keys() if _day_re.match(k) or _month_re.match(k)), reverse=True)
     # Keep all_dates for backward compatibility
     all_dates = sorted(set(radar_dates + discovery_dates), reverse=True)
 

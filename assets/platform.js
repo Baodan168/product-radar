@@ -160,13 +160,16 @@ let curTab = 'discovery';
 
 // ===== Date Picker (unified) =====
 const picker = document.getElementById('datePicker');
-const ALL_DATES = [...new Set([...DISC_DATES, ...RADAR_DATES])].filter(isDayKey).sort().reverse();
+// 2026-12-03:月份桶键(YYYY-MM,归档月)纳入选择器,标签「月度汇总」。
+// curDate 默认仍只取日键(isDayKey),月键不会劫持默认视图(11-11事故防护保留)。
+const isMonthKey = k => /^\d{4}-\d{2}$/.test(k);
+const ALL_DATES = [...new Set([...DISC_DATES, ...RADAR_DATES])].filter(k => isDayKey(k) || isMonthKey(k)).sort().reverse();
 
 function initDatePicker(dates, selectElem) {
   selectElem.innerHTML = '';
   dates.forEach(d => {
     const opt = document.createElement('option');
-    opt.value = d; opt.textContent = d;
+    opt.value = d; opt.textContent = isMonthKey(d) ? d + ' 月度汇总' : d;
     selectElem.appendChild(opt);
   });
 }
