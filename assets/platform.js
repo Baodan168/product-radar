@@ -706,15 +706,15 @@ document.getElementById('globalSearchInput').addEventListener('input', e => {
 
 // 2026-12-03 瘦身：搜索索引(1.2MB)移出 PLATFORM_DATA 内联块 → data/search-index.js
 // 首次打开搜索时才懒加载，弱设备首屏解析成本大幅下降（UK HTML 2.7MB→~1.5MB）。
-var __searchIdxLoading = false;
+var __searchQueue = [];
 function ensureSearchIndex(cb) {
   if (window.__SEARCH_DATA__) { cb(); return; }
-  if (__searchIdxLoading) return;   // 加载中，防重复注入
-  __searchIdxLoading = true;
+  __searchQueue.push(cb);
+  if (__searchQueue.length > 1) return;   // 已有注入在途，本次只排队
   const s = document.createElement('script');
   s.src = 'data/search-index.js';
-  s.onload = function(){ __searchIdxLoading = false; cb(); };
-  s.onerror = function(){ __searchIdxLoading = false; window.__SEARCH_DATA__ = {entries: []}; cb(); };
+  s.onload = function(){ const q = __searchQueue; __searchQueue = []; q.forEach(f => f()); };
+  s.onerror = function(){ window.__SEARCH_DATA__ = {entries: []}; const q = __searchQueue; __searchQueue = []; q.forEach(f => f()); };
   document.head.appendChild(s);
 }
 
