@@ -23,7 +23,6 @@ const STATUS = PD.STATUS;
 const PROD_STATUS = PD.PROD_STATUS;
 const SEASON_EVENTS = PD.SEASON_EVENTS;
 const METRICS = PD.METRICS;
-const SEARCH_INDEX = PD.SEARCH_INDEX;
 const KANBAN_COLS = PD.KANBAN_COLS;
 const INJECT_CFG = PD.INJECT_CFG;
 const SK = 'pp_v3_status';
@@ -705,9 +704,29 @@ document.getElementById('globalSearchInput').addEventListener('input', e => {
   globalSearch(e.target.value);
 });
 
+// 2026-12-03 瘦身：搜索索引(1.2MB)移出 PLATFORM_DATA 内联块 → data/search-index.js
+// 首次打开搜索时才懒加载，弱设备首屏解析成本大幅下降（UK HTML 2.7MB→~1.5MB）。
+var __searchIdxLoading = false;
+function ensureSearchIndex(cb) {
+  if (window.__SEARCH_DATA__) { cb(); return; }
+  if (__searchIdxLoading) return;   // 加载中，防重复注入
+  __searchIdxLoading = true;
+  const s = document.createElement('script');
+  s.src = 'data/search-index.js';
+  s.onload = function(){ __searchIdxLoading = false; cb(); };
+  s.onerror = function(){ __searchIdxLoading = false; window.__SEARCH_DATA__ = {entries: []}; cb(); };
+  document.head.appendChild(s);
+}
+
 function globalSearch(query) {
   const resultsEl = document.getElementById('searchResults');
   const q = (query || '').toLowerCase().trim();
+  if (!window.__SEARCH_DATA__) {
+    resultsEl.innerHTML = '<div class="search-empty">搜索索引加载中…</div>';
+    ensureSearchIndex(() => { if (document.getElementById('searchOverlay').classList.contains('open')) globalSearch(query); });
+    return;
+  }
+  const SEARCH_INDEX = window.__SEARCH_DATA__.entries || [];
   if (!q) {
     resultsEl.innerHTML = `<div class="search-empty">输入关键词开始搜索（共 ${SEARCH_INDEX.length} 条记录）</div>`;
     return;
