@@ -22,7 +22,6 @@ from oa.field import CardData  # noqa: E402
 
 @pytest.mark.parametrize('renderer', [
     dashboard.render_radar_card,
-    dashboard.render_restock_card,
     dashboard.render_festival_card,
     dashboard.render_health_card,
 ])

@@ -10,7 +10,6 @@ generate_platform.py 各自把数据加载、HTML/CSS/JS 拼接混在一个大 f
     urls        URL 协议+主机白名单
     render      模板加载 + 分语境转义
     health      板块新鲜度与探针清单
-    restock     补货告警摘要（容错解析仓库外产物）
     dashboard   今日概览数据装配
     platform/   选品平台的数据加载与视图模型
 """

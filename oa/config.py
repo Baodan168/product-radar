@@ -60,14 +60,6 @@ MODULES = [
                 'url': 'platform.html',
                 'desc': '产品发现、扫描、看板管理',
             },
-            {
-                'key': 'analysis',
-                'label': '补货跟进',
-                'icon': '📦',
-                'url': 'analysis/',
-                'probe': 'analysis/index.html',
-                'desc': '运营数据与补货分析',
-            },
         ],
     },
     {

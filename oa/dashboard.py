@@ -23,7 +23,6 @@ from . import render
 from .config import BASE, OUTPUT_DIR
 from .field import CardData
 from .health import collect_freshness
-from .restock import parse_analysis
 from .urls import safe_url
 
 
@@ -127,7 +126,6 @@ def build_dashboard() -> dict:
     return {
         'now': now,
         'radar': collect_radar_today(now),
-        'restock': parse_analysis(),
         'festivals': collect_festivals(now),
         'health': collect_freshness(now),
     }
@@ -228,30 +226,6 @@ def render_radar_card(card: CardData) -> str:
     return _card('🎯', '今日选品战情', stale + metrics + picks_html, '#/platform', '选品平台')
 
 
-def render_restock_card(card: CardData) -> str:
-    if not card.is_ok:
-        return _card('📦', '补货告警', _nodata(card, '补货数据不可用'), '#/analysis', '补货跟进')
-
-    p = card.payload
-    c = p['counts']
-    metrics = (
-        '<div class="oa-dash-metrics">'
-        + _metric(c['urgent'], '紧急', 'is-alert' if c['urgent'] else '')
-        + _metric(c['watch'], '观察', 'is-warn' if c['watch'] else '')
-        + _metric(p['total'], '需补货 SKU')
-        + '</div>'
-    )
-    rows = ''.join(
-        f'<div class="oa-alert-row" data-level="{render.attr(it["level"])}">'
-        f'<span class="oa-alert-sku" title="{render.attr(it["name"])}">{render.h(it["sku"])}</span>'
-        f'<span class="oa-alert-tag">{render.h(it["store"])} · 可售 {render.h(it["days_left"])}</span>'
-        f'</div>'
-        for it in p['top']
-    )
-    return _card('📦', '补货告警', metrics + f'<div class="oa-dash-alerts">{rows}</div>',
-                 '#/analysis', '补货跟进')
-
-
 def render_festival_card(card: CardData) -> str:
     if not card.is_ok:
         return _card('📅', '节日倒计时', _nodata(card, '节日数据不可用'), '#/platform', '节日选品')
@@ -309,7 +283,6 @@ def build_dashboard_html() -> str:
 
     cards = (
         render_radar_card(data['radar'])
-        + render_restock_card(data['restock'])
         + render_festival_card(data['festivals'])
         + render_health_card(data['health'])
     )

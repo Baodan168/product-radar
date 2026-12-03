@@ -32,12 +32,9 @@ SOURCES = [
      'dir': 'data/channels', 'pattern': '*.json', 'stale_h': 48, 'dead_h': 96},
     {'key': 'platform', 'label': '趋势发现', 'kind': 'scan',
      'dir': 'data/discovery', 'pattern': '*.json', 'stale_h': 48, 'dead_h': 96},
-    {'key': 'analysis', 'label': '补货跟进', 'kind': 'restock',
-     'stale_h': 120, 'dead_h': 240},
 ]
 
 DATE_IN_NAME = re.compile(r'(\d{4}-\d{2}-\d{2})')
-RESTOCK_DATE = re.compile(r'分析日期[:：]\s*(\d{4}-\d{2}-\d{2})(?:\s+(\d{2}:\d{2}))?')
 
 
 def _parse(date_str, time_str=None):
@@ -74,18 +71,6 @@ def _latest_scan_date(subdir: str, pattern: str):
     return newest
 
 
-def _restock_date():
-    """补货页的分析日期，从页面文案里取。"""
-    path = OUTPUT_DIR / 'analysis' / 'index.html'
-    if not path.exists():
-        return None
-    try:
-        m = RESTOCK_DATE.search(path.read_text(encoding='utf-8'))
-    except OSError:
-        return None
-    return _parse(m.group(1), m.group(2)) if m else None
-
-
 def _humanize(hours: float) -> str:
     if hours < 1:
         return '刚刚'
@@ -101,10 +86,7 @@ def collect_freshness(now=None) -> CardData:
     rank = {'ok': 0, 'warn': 1, 'unknown': 1, 'error': 2}
 
     for src in SOURCES:
-        if src['kind'] == 'restock':
-            stamp = _restock_date()
-        else:
-            stamp = _latest_scan_date(src['dir'], src['pattern'])
+        stamp = _latest_scan_date(src['dir'], src['pattern'])
 
         if stamp is None:
             rows.append({'label': src['label'], 'module': src['key'],
