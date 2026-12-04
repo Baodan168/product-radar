@@ -168,6 +168,13 @@ def generate_platform_html(radar_all=None, discovery_all=None, output_path=None)
     # Build radar JS data (minimal subset for client)
     radar_js = {}
     for date, data in radar_all.items():
+        # 2026-12-04 真实信号: 品龄(首见至今天数,月度桶跳过)
+        if len(date) == 10:
+            for p in data.get('products', []):
+                try:
+                    p['age_days'] = max(0, (datetime.strptime(date[:10], '%Y-%m-%d') - datetime.strptime((p.get('first_seen') or date)[:10], '%Y-%m-%d')).days)
+                except ValueError:
+                    p['age_days'] = None
         radar_js[date] = {
             'products': data.get('products', []),
             'stats': data.get('stats', {}),
@@ -175,6 +182,22 @@ def generate_platform_html(radar_all=None, discovery_all=None, output_path=None)
             # 2026-08-03: 零新品日标记，前端据此显示「今日暂无新品推荐」
             'has_scan': data.get('has_scan', True),
         }
+
+    # 2026-12-04 真实信号层: 趋势规范化(46种自由文本→4档)+词龄+跨季复现;真7d/30d序列由SQP线补
+    _kw_hist = {}
+    for _d, _dd in discovery_all.items():
+        for _i in _dd.get('insights', []):
+            _k = (_i.get('keyword_cn') or _i.get('keyword') or '').split(' / ')[0].strip().lower()
+            if _k: _kw_hist.setdefault(_k, []).append(_d)
+    def _norm_trend(t):
+        t = (t or '').lower()
+        if any(x in t for x in ('peak', '峰值', '见顶')): return 'peak'
+        if any(x in t for x in ('down', '回落', '下滑', 'declin', 'falling')): return 'down'
+        if any(x in t for x in ('up', 'rising', '上升', '涨', 'surging', 'surge', 'soar', 'ascending')): return 'up'
+        return 'stable'
+    def _max_gap(occ):
+        ds = sorted(datetime.strptime(o[:7] + ('-01' if len(o) == 7 else ''), '%Y-%m-%d') for o in occ)
+        return max(((b - a).days for a, b in zip(ds, ds[1:])), default=0)
 
     # Build discovery JS data, converting products to insights format if needed
     discovery_js = {}
@@ -206,6 +229,12 @@ def generate_platform_html(radar_all=None, discovery_all=None, output_path=None)
                 ins['search_1688_url'] = f'https://s.1688.com/selloffer/offer_search.htm?keywords={gbk_kw}'
             else:
                 ins['search_1688_url'] = ''
+            _k = (ins.get('keyword_cn') or ins.get('keyword') or '').split(' / ')[0].strip().lower()
+            _occ = _kw_hist.get(_k, [])
+            ins['trend_norm'] = _norm_trend(ins.get('trend_direction'))
+            ins['kw_seen'] = len(_occ)
+            ins['kw_gap'] = _max_gap(_occ) if len(_occ) > 1 else 0
+            ins['kw_recur'] = ins['kw_gap'] >= 14
 
         discovery_js[date] = {
             'insights': insights,

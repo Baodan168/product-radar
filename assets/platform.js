@@ -162,7 +162,9 @@ function renderDiscovery() {
   list.innerHTML = insights.map((ins, idx) => {
     const score = ins.trend_score || 0;
     const scoreCls = score >= 80 ? 'hot' : score >= 50 ? 'warm' : 'cool';
-    const dir = ins.trend_direction === 'rising' ? '📈' : ins.trend_direction === 'falling' ? '📉' : '➡️';
+    const dir = ins.trend_norm === 'up' ? '📈' : ins.trend_norm === 'down' ? '📉' : ins.trend_norm === 'peak' ? '🔔' : '➡️';
+    // 2026-12-04 真实信号徽章: 复现/多次上榜/季节峰值——来自历史归档,非LLM快照判断
+    const lifeBadges = (ins.kw_recur ? `<span class="badge-repeat">🔄 时隔${ins.kw_gap}天复现·第${ins.kw_seen}次上榜</span>` : ins.kw_seen > 1 ? `<span class="badge-repeat">第${ins.kw_seen}次上榜</span>` : '') + (ins.trend_norm === 'peak' ? '<span class="badge-warn">🔔 季节峰值期</span>' : '');
     const signals = (ins.demand_signals || []).map(s => `<span class="signal-chip">${esc(s)}</span>`).join('');
 
     // Signal bars (trend/gap/profit)
@@ -225,7 +227,7 @@ function renderDiscovery() {
         <div class="insight-main">
           <div class="insight-kw">${dir} ${esc(ins.keyword)}</div>
           ${ins.keyword_cn ? `<div class="insight-kw-cn">${esc(ins.keyword_cn)}</div>` : ''}
-          <div class="insight-signals">${signals}</div>
+          <div class="insight-signals">${signals}${lifeBadges}</div>
           ${signalBarsHtml}
         </div>
         <div class="insight-arrow">›</div>
@@ -289,7 +291,7 @@ function renderRadar() {
     const barC=margin>=30?'var(--green)':margin>=20?'var(--orange)':'var(--red)';
     const sc=p.score||0;
     const scCls=sc>=120?'hot':sc>=80?'high':sc>=40?'mid':'low';
-    const badge=p.is_new?'<span class="badge-new">NEW</span>':(p.is_new===false?'<span class="badge-repeat">重复</span>':'')+(p.verify_status==='unverified'?'<span class="badge-warn">⚠️未验证</span>':'');
+    const badge=p.is_new?'<span class="badge-new">NEW</span>':(p.is_new===false?'<span class="badge-repeat">重复</span>':'')+(p.verify_status==='unverified'?'<span class="badge-warn">⚠️未验证</span>':'')+(p.age_days>=7?`<span class="badge-repeat">⏳追踪${p.age_days}天</span>`:'');
     const img=p.image_url?`<div class="pc-img"><img src="${safeUrl(p.image_url)}" alt="${esc(p.name)}" loading="lazy"/></div>`:'<div class="pc-img"><div class="ph">📦</div></div>';
     const url=p.amazon_url||(p.asin?`https://www.amazon.co.uk/dp/${p.asin}`:'#');
     const cb=p.cost_breakdown||{};
