@@ -45,42 +45,6 @@ def test_no_prompt_for_credentials(platform_js):
     assert not re.search(r'prompt\s*\([^)]*[Tt]oken', platform_js), '还在用 prompt 要 Token'
 
 
-def test_sync_endpoint_comes_from_config(platform_js):
-    """同步地址由生成期注入，不在前端写死。"""
-    assert 'PD.SYNC_ENDPOINT' in platform_js
-
-
-def test_sync_endpoint_must_be_https():
-    """非 https 的端点会让同步请求明文出网，生成期就该拦掉。"""
-    src = (BASE / 'generate_platform.py').read_text(encoding='utf-8')
-    assert "startswith('https://')" in src, '没有校验端点协议'
-
-
-# ── P1：同步状态分级，不把「已接收」当「已写入」────────
-
-def test_sync_stages_are_distinct(platform_js):
-    """repository_dispatch 的 204 只代表 GitHub 收下了事件，
-    不代表 workflow 跑了、写成功了。这两件事必须显示成不同状态。"""
-    assert 'SYNC_STAGES' in platform_js
-    for stage in ('dispatched', 'written', 'failed', 'unconfigured'):
-        assert f'{stage}:' in platform_js or f"'{stage}'" in platform_js, f'缺少 {stage} 阶段'
-
-
-def test_dispatched_and_written_have_different_labels(platform_js):
-    m = re.search(r'const SYNC_STAGES = \{(.*?)\n\};', platform_js, re.S)
-    assert m, '找不到 SYNC_STAGES'
-    body = m.group(1)
-    labels = dict(re.findall(r"(\w+):\s*\['([^']*)'", body))
-    assert labels['dispatched'] != labels['written'], '「已提交」和「已写入」显示成一样了'
-    assert '已写入' in labels['written']
-
-
-def test_unconfigured_sync_fails_loudly_not_silently(platform_js):
-    """没配端点时要明说，不能假装同步成功。"""
-    assert "if (!SYNC_ENDPOINT)" in platform_js
-    assert "setSyncStage('local'" in platform_js
-
-
 # ── P1：Worker 主机边界 ────────────────────────────────
 
 def test_worker_uses_dot_boundary_not_suffix(worker_js):

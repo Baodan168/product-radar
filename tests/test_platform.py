@@ -217,19 +217,6 @@ def test_past_festivals_hidden_by_default_but_reachable():
     assert 'filterFestivals();\n    </script>' in html, '页面加载时没有立即收起已过节日'
 
 
-def test_kanban_festival_items_link_back_to_festival_card(platform_js):
-    """看板收件箱里的节日 SKU 要能跳回节日 Tab 对应的详情卡片。"""
-    assert 'festivalId: f.id' in platform_js, '注入看板的节日项没带 festival id'
-    assert "data-festival-id=\"${escAttr(item.festivalId)}\"" in platform_js, \
-        'festival id 写进 data-* 属性没走 escAttr'
-    assert 'function goToFestival(' in platform_js, '缺少跳转函数'
-    i = platform_js.find('function goToFestival(')
-    body = platform_js[i:i + 900]
-    assert "getElementById('sec-festival')" in body, '没有切换到节日 Tab'
-    assert 'scrollIntoView' in body and "classList.add('expanded')" in body, \
-        '没有滚动定位并展开目标卡片'
-
-
 # ── 节日选品：合规性（不能推荐店铺自己都上不了架的品类）───
 
 def test_festival_data_file_has_no_unflagged_compliance_violations():

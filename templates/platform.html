@@ -34,7 +34,6 @@
   <button class="main-tab active" data-tab="discovery" style="--tc:var(--purple)">🔍 趋势发现 <span class="cnt" id="discCnt">0</span></button>
   <button class="main-tab" data-tab="radar" style="--tc:var(--blue)">📡 雷达扫描 <span class="cnt" id="radarCnt">0</span></button>
   <button class="main-tab" data-tab="festival" style="--tc:var(--orange)">📅 节日选品 <span class="cnt">${festival_count}</span></button>
-  <button class="main-tab" data-tab="kanban" style="--tc:var(--green)">📋 选品看板</button>
   </div>
 
 <!-- DISCOVERY -->
@@ -50,15 +49,6 @@
 
 <!-- RADAR -->
 <div class="section" id="sec-radar">
-  <div class="st-filter">
-    <span class="lbl">状态:</span>
-    <button class="st-tab" data-status="pending" style="--s-c:#8e8e93">待评估</button>
-    <button class="st-tab" data-status="supplier" style="--s-c:#007AFF">找供应商</button>
-    <button class="st-tab" data-status="sample" style="--s-c:#FF9500">已采样</button>
-    <button class="st-tab" data-status="listed" style="--s-c:#34C759">已上架</button>
-    <button class="st-tab" data-status="rejected" style="--s-c:#FF3B30">不考虑</button>
-    <button class="st-tab active" data-status="all">全部</button>
-  </div>
   <div class="filter-bar">
     <div class="search-box"><input type="text" id="radarSearch" placeholder="🔍 搜索产品名称..."/></div>
     <div class="fg"><label>利润率:</label><select id="fMargin"><option value="all">全部</option><option value="30">≥30%</option><option value="25">≥25%</option><option value="20">≥20%</option></select></div>
@@ -75,18 +65,6 @@
 <!-- FESTIVAL -->
 <div class="section" id="sec-festival">
   <div id="festivalMount"><div class="empty">节日面板加载中…</div></div>
-</div>
-
-<!-- KANBAN -->
-<div class="section" id="sec-kanban">
-  <div class="metrics-row" id="metricsRow"></div>
-  <div class="filter-bar">
-    <div class="search-box"><input type="text" id="kanbanSearch" placeholder="🔍 搜索关键词..."/></div>
-    <button class="btn-export" data-act="export-kanban">📥 导出看板</button>
-    <button class="btn-export" id="pauseInjectBtn" data-act="toggle-inject">⏸️ 暂停注入</button>
-    <span id="syncStatus" class="oa-sync-status" title="看板同步状态">⚪ 未同步</span>
-  </div>
-  <div class="kanban-board" id="kanbanBoard"></div>
 </div>
 
 </main>

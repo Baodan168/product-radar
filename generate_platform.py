@@ -21,19 +21,6 @@ from oa import render
 
 BASE = Path(__file__).parent
 
-STATUS_CONFIG = {
-    "pending":   ("待评估",   "#8e8e93"),
-    "supplier":  ("找供应商", "#007AFF"),
-    "sample":    ("已采样",   "#FF9500"),
-    "listed":    ("已上架",   "#34C759"),
-    "rejected":  ("不考虑",   "#FF3B30"),
-}
-
-KANBAN_COLUMNS = [
-    ("inbox",     "📥 收件箱",   "#007AFF"),
-    ("starred",   "⭐ 值得做",   "#FF9500"),
-    ("verified",  "✅ 已验证",   "#34C759"),
-]
 
 
 def _consolidate_past_months(data_dict):
@@ -238,18 +225,6 @@ def generate_platform_html(radar_all=None, discovery_all=None, output_path=None)
     dates_json = json.dumps(all_dates, ensure_ascii=False)
     radar_dates_json = json.dumps(radar_dates, ensure_ascii=False)
     discovery_dates_json = json.dumps(discovery_dates, ensure_ascii=False)
-    status_json = json.dumps(STATUS_CONFIG)
-
-    # Load product status from status.json (GitHub-synced)
-    prod_status = {}
-    status_path = BASE / 'status.json'
-    if status_path.exists():
-        try:
-            prod_status = json.loads(status_path.read_text())
-        except Exception as e:
-            print(f"⚠️ status.json load failed: {e}", file=sys.stderr)
-    prod_status_json = json.dumps(prod_status, ensure_ascii=False)
-
     # Phase 2.3: 错误可观测化 — 收集加载失败信息供 debug 区展示
     _load_errors = []
     try:
@@ -274,7 +249,6 @@ def generate_platform_html(radar_all=None, discovery_all=None, output_path=None)
     season_json = json.dumps(season_events, ensure_ascii=False)
     metrics_json = json.dumps(metrics, ensure_ascii=False)
     search_json = json.dumps(search_index.get('entries', []), ensure_ascii=False)
-    kanban_json = json.dumps(KANBAN_COLUMNS, ensure_ascii=False)
     
     # Load Festival Planner data
     try:
@@ -320,30 +294,6 @@ def generate_platform_html(radar_all=None, discovery_all=None, output_path=None)
         _load_errors.append(note)
         _load_errors_json = json.dumps(_load_errors, ensure_ascii=False)
 
-    # Phase 2.4: 读取看板注入配置（从 config.json）
-    _default_inject = {"enabled": True, "festival": {"max_per_event": 3, "days_ahead": 30, "sea_deadline_days": 77}, "discovery": {"max_keywords": 5}, "radar": {"max_products": 10, "new_only": True}}
-    kanban_inject = _default_inject
-    _cfg_path = BASE / 'config.json'
-    if _cfg_path.exists():
-        try:
-            _cfg = json.loads(_cfg_path.read_text())
-            kanban_inject = _cfg.get('kanban_injection', _default_inject)
-        except Exception as e:
-            print(f"⚠️ kanban_injection config load failed: {e}", file=sys.stderr)
-    inject_json = json.dumps(kanban_inject, ensure_ascii=False)
-
-    _kanban_sync_endpoint = ''
-    if _cfg_path.exists():
-        try:
-            _kanban_sync_endpoint = (json.loads(_cfg_path.read_text())
-                                     .get('kanban_sync', {}).get('endpoint', '')) or ''
-        except Exception:
-            pass
-    # 端点必须是 https，否则同步请求会明文出网
-    if _kanban_sync_endpoint and not _kanban_sync_endpoint.startswith('https://'):
-        print(f"⚠️ kanban_sync.endpoint 不是 https，已忽略: {_kanban_sync_endpoint}", file=sys.stderr)
-        _kanban_sync_endpoint = ''
-
     # 页面装配交给模板 + 外部 JS。
     # 原来这里是一段 840 行的 f-string，HTML/CSS/JS 全混在里面，每个花括号
     # 都要写成双份，四种输出语境共用一个 esc() —— audit P0/P3 的直接成因。
@@ -351,16 +301,9 @@ def generate_platform_html(radar_all=None, discovery_all=None, output_path=None)
         'DATES': all_dates,
         'RADAR_DATES': radar_dates,
         'DISC_DATES': discovery_dates,
-        'STATUS': STATUS_CONFIG,
-        'PROD_STATUS': prod_status,
         'SEASON_EVENTS': season_events,
         'METRICS': metrics,
-        'KANBAN_COLS': KANBAN_COLUMNS,
-        'INJECT_CFG': kanban_inject,
         'LOAD_ERRORS': _load_errors,
-        # 同步端点从 config.json 读。留空时前端只存本地并显示「同步未配置」，
-        # 浏览器不再持有任何 GitHub 凭据（audit P0）
-        'SYNC_ENDPOINT': _kanban_sync_endpoint,
     }
 
     html = render.render(
