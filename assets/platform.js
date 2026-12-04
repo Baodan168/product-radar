@@ -177,6 +177,27 @@ initDatePicker(ALL_DATES, picker);
 picker.addEventListener('change', () => { curDate = picker.value; renderAll(); });
 
 // ===== Main Tabs =====
+// 2026-12-03 瘦身：节日面板(UK 602KB烘焙HTML)外置为 data/festival-tab.html，
+// 首次切到节日tab时才 fetch 注入。innerHTML 不执行 <script>，需手动重建触发。
+var __festLoading = false;
+function loadFestivalTab() {
+  const mount = document.getElementById('festivalMount');
+  if (!mount || mount.dataset.loaded === '1' || __festLoading) return;
+  __festLoading = true; mount.dataset.loaded = '1';
+  fetch('data/festival-tab.html?t=' + Date.now())
+    .then(r => { if (!r.ok) throw new Error(r.status); return r.text(); })
+    .then(html => {
+      mount.innerHTML = html;
+      mount.querySelectorAll('script').forEach(old => {
+        const s = document.createElement('script');
+        if (old.src) { s.src = old.src; } else { s.textContent = old.textContent; }
+        old.replaceWith(s);
+      });
+    })
+    .catch(() => { mount.dataset.loaded = ''; __festLoading = false;
+      mount.innerHTML = '<div class="empty">节日面板加载失败，请刷新重试</div>'; });
+}
+
 document.querySelector('.main-tabs').addEventListener('click', e => {
   const t = e.target.closest('.main-tab'); if (!t) return;
   document.querySelectorAll('.main-tab').forEach(b => { b.classList.remove('active'); b.style.background='var(--card)'; b.style.color='var(--muted)' });
@@ -188,6 +209,7 @@ document.querySelector('.main-tabs').addEventListener('click', e => {
   curTab = t.dataset.tab;
   
   if (t.dataset.tab === 'kanban') renderKanban();
+  if (t.dataset.tab === 'festival') loadFestivalTab();   // 12-03: 首开时拉取外置片段
   renderAll();
 });
 document.querySelector('.main-tab.active').style.background='var(--tc)';
@@ -774,6 +796,7 @@ function searchNavigate(type, date) {
 
 // 从看板卡片跳回节日 Tab 里对应的详情卡片
 function goToFestival(festivalId) {
+  loadFestivalTab();
   const tabBtn = document.querySelector('.main-tab[data-tab="festival"]');
   if (tabBtn) {
     document.querySelectorAll('.main-tab').forEach(b => { b.classList.remove('active'); b.style.background='var(--card)'; b.style.color='var(--muted)' });
@@ -782,11 +805,13 @@ function goToFestival(festivalId) {
     document.getElementById('sec-festival').classList.add('active');
     curTab = 'festival';
   }
-  const card = document.getElementById('festival-' + festivalId);
-  if (card) {
-    card.classList.add('expanded');
-    card.scrollIntoView({ behavior: 'smooth', block: 'center' });
-  }
+  setTimeout(() => {   // 片段可能仍在加载，稍候再找卡片
+    const card = document.getElementById('festival-' + festivalId);
+    if (card) {
+      card.classList.add('expanded');
+      card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }, 600);
 }
 
 // Keyboard shortcut: Ctrl+K / Cmd+K

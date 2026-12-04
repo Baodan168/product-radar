@@ -315,7 +315,7 @@ def generate_platform_html(radar_all=None, discovery_all=None, output_path=None)
     # 月度合并压键数不压记录数，默认 0.5 即可放行，无需放宽比例。
     write_data_js(BASE / 'output' / 'data' / 'disc-all.js', 'DISC_ALL', discovery_js)
     write_data_js(BASE / 'output' / 'data' / 'search-index.js', '__SEARCH_DATA__', search_index)  # 12-03瘦身:搜索索引1.2MB外置懒加载
-    ok, note = write_data_js(BASE / 'output' / 'data' / 'festivals.js', 'FESTIVALS', festivals_payload)
+    (BASE / 'output' / 'data' / 'festival-tab.html').write_text(festival_html, encoding='utf-8'); ok, note = write_data_js(BASE / 'output' / 'data' / 'festivals.js', 'FESTIVALS', festivals_payload)  # 12-03瘦身:节日HTML外置首开注入
     if not ok:
         _load_errors.append(note)
         _load_errors_json = json.dumps(_load_errors, ensure_ascii=False)
