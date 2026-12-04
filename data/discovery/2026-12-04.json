@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-04",
+  "updated_at": "2026-12-04T08:10:00+08:00",
+  "scan_date": "2026-12-04",
+  "scan_time": "08:10 CST",
+  "summary": "本次扫描Amazon UK Best Sellers（Home & Kitchen / Kitchen Storage Accessories / Spice Racks）、TikTok UK趋势（HaulRadar、TransClipper、TokConnect）与1688源头价，产出5个机会：2个buy强推（真空压缩袋、厨房水槽沥水架）、1个buy（保鲜袋收纳架）、2个watch（磁吸冰箱收纳架、防漏旅行杯）。全部为14天内未推过的新品类（11-20~12-03共44条历史推荐已逐条比对去重），0个复扫。核心主线：圣诞拆礼+新年大扫除带来的1月收纳整理需求窗口。",
+  "trend_forecast": "① 第4周 2026-12-25~12-31 圣诞拆礼周：英国家庭拆礼后物品暴增，收纳、压缩需求瞬时拉高，是压缩袋类全年最强脉冲之一。品类方向：真空压缩袋小件套装、台面沥水收纳架。最晚空运下单死线12/04（倒推3周=今天，本周五前下单可赶窗口前入仓）。② 第5周 2027-01-01~01-07 新年大扫除周：英国New Year clean/declutter传统，断舍离+换季收纳进入全年峰值，叠加圣诞礼物退换后的整理需求。品类方向：真空压缩袋多件套、厨房水槽沥水架、食品袋收纳架。最晚空运下单死线12/11。③ 第6周 2027-01-08~01-14 新年计划周：一月meal prep与健康饮食计划启动，厨房备餐周边走强（TikTok meal prep内容持续发酵，玻璃餐盒曾进TikTok Shop UK周销前三）。品类方向：保鲜袋收纳架、厨房沥水架、备餐周边。最晚空运下单死线12/18。④ 第7周 2027-01-15~01-21 冬季厨房整理持续期：一月中下旬厨房、冰箱收纳进入常态补货，防潮与台面整洁需求稳定。品类方向：台面沥水架、冰箱磁吸收纳（下单前必须先过200g重量与32x22x6cm包装合规关，超限即弃）。最晚空运下单死线12/25。⑤ 第8周 2027-01-22~01-28 换季前置期：二月初换季收纳预热，收纳类出现第二波小高峰；冬季热饮场景延续到二月。品类方向：压缩袋补充装、防漏保温旅行杯。最晚空运下单死线01/01。以上窗口按空运10-15天+备货上架约3周倒推死线，超线窗口不写。",
+  "insights": [
+    {
+      "keyword": "真空压缩袋 / vacuum storage bags",
+      "keyword_cn": "真空压缩袋",
+      "amazon_keyword": "vacuum storage bags space saving set",
+      "search_1688": "真空压缩袋 加厚 防爆 批发 套装送泵",
+      "demand_signals": [
+        "Amazon Basics Vacuum Storage Bags 161,934条评价、4.4星，位列Amazon UK Home & Kitchen总榜第19名，说明品类需求基数极大（来源：Amazon UK Best Sellers 2026-12-04抓取）",
+        "1688源头价极低：单片¥1.75-2.9、9-11件套装送手泵¥25-29，百易特/文博/侨丰等源头工厂直供，已售47,885+件，供应链成熟（来源：1688台州/义乌产地页 2026-12-04）",
+        "TikTok UK 11月家居收纳类viral持续（HaulRadar 11月榜家居收纳占多席），收纳整理是年末到1月的跨平台强主题（来源：HaulRadar 2026-11更新）",
+        "新年断舍离（New Year decluttering）为英国1月固定消费场景，与4-8周需求窗口完全对齐（来源：品类季节性规律+本周BS榜信号）"
+      ],
+      "trend_score": 82,
+      "trend_direction": "rising",
+      "reason": "圣诞拆礼周+新年大扫除双引擎直接落在未来4-8周窗口内，Amazon Basics单品16万+评价证明需求真实且仍在榜；1688成本极低（折合单件不到£0.3），是典型的低客单高毛利轻小件，与三店铺货模型完美匹配。",
+      "action": "027测品店首发测款：5件中小号套装（60x80/70x100cm）+手泵，定价£9.99-10.99，控制在200g/32x22x6cm内（大号多件套可能超重，只用中小号）。1688采购关键词「真空压缩袋 加厚11丝 套装送泵」，先空运30-50套测出单，出单后12/11死线前补单赶1月窗口。",
+      "competition": "中等：Amazon Basics占据品牌心智（16万+评价）且定价£7.91压价凶猛，但多为中国卖家供货的白牌池，差异化空间在多件套装+手泵+防爆材质卖点；不与Amazon Basics拼单件最低价，拼套装件数与赠品泵。",
+      "signal_scores": {
+        "trend": 82,
+        "gap": 70,
+        "profit": 85,
+        "final": 80,
+        "recommendation": "strong_buy",
+        "profit_window": "2026-12下旬~2027-02中旬"
+      }
+    },
+    {
+      "keyword": "厨房水槽沥水架 / kitchen sink caddy drain rack",
+      "keyword_cn": "厨房水槽沥水置物架",
+      "amazon_keyword": "kitchen sink caddy drain rack",
+      "search_1688": "厨房水槽置物架 沥水架 免打孔 批发",
+      "demand_signals": [
+        "Amazon UK Kitchen Storage Accessories榜内多SKU在榜：TAILI吸盘沥水架£13.99/3,250评、NiHome可伸缩款£12.99/1,063评、Sinnsally自排水款£12.99/748评，同类目多个SKU同时上榜说明真实需求（来源：Amazon UK Best Sellers 2026-12-04）",
+        "Joseph Joseph SinkStore以£21.64/14,915评占据品类高端位，£9.99-12.99价格带留有明显白标空间（来源：Amazon UK Best Sellers 2026-12-04）",
+        "TikTok UK 11月家居viral榜第5名为2层下水槽抽拉收纳架（£29.98），水槽周边收纳是TikTok家居内容的高频选题，价格带存在平价替代机会（来源：HaulRadar 2026-11更新）",
+        "1688塑料/不锈钢沥水架源头价¥4.4-13.8，台州/义乌/潮州工厂密集供应，免打孔款¥5.3起，供应充足（来源：1688市场页 2026-12-04）"
+      ],
+      "trend_score": 74,
+      "trend_direction": "rising",
+      "reason": "新年大扫除周（1/1-1/7）厨房台面整理需求集中爆发，该品类在Amazon UK同类目多SKU同时上榜且TikTok有高价收纳架作价格锚点，平价替代逻辑成立；14天内未推过，方向干净。",
+      "action": "322老店铺货走量：塑料自排水款（带可拆沥水托盘）定价£9.99，控制≤150g、免打孔粘贴安装。1688采购关键词「水槽置物架 沥水架 免打孔 塑料」，12/11死线前空运首批100件入仓，1月大扫除周主推。",
+      "competition": "中低：品类无垄断品牌，Joseph Joseph高价占高端，¥4-8白牌池分散；卖点在自排水托盘+免打孔，避开与NiHome/TAILI的正面同款竞争，做细节差异化。",
+      "signal_scores": {
+        "trend": 74,
+        "gap": 68,
+        "profit": 76,
+        "final": 73,
+        "recommendation": "buy",
+        "profit_window": "2027-01上旬~2027-02中旬"
+      }
+    },
+    {
+      "keyword": "保鲜袋收纳架 / sandwich bag holder rack",
+      "keyword_cn": "食品保鲜袋收纳架",
+      "amazon_keyword": "sandwich bag holder rack meal prep",
+      "search_1688": "食品袋收纳架 保鲜袋架 塑料 批发",
+      "demand_signals": [
+        "Amazon UK Kitchen Storage Accessories榜：Sinnsally Baggy Rack 4件装£8.99/251评、2件装£5.55/816评4.5星，双SKU同时上榜，小众品类却稳定出单（来源：Amazon UK Best Sellers 2026-12-04）",
+        "TikTok UK meal prep内容持续发酵：玻璃餐盒曾以3,054件周销进入TikTok Shop UK前十，备餐周边品类处于上升通道（来源：HaulRadar 2026-09-20当周数据）",
+        "同类目食品袋封口夹/保鲜配件在Amazon UK Storage榜Top10占多席（Yarall £7.99/5,269评等），保鲜耗材周边需求整体走强（来源：Amazon UK Best Sellers 2026-12-04）",
+        "1688同类塑料收纳架¥3.5-8区间有货（参考厨房塑料收纳架供应池，义乌/台州工厂密集），采购价可压到£0.6以下（来源：1688市场页 2026-12-04）"
+      ],
+      "trend_score": 68,
+      "trend_direction": "rising",
+      "reason": "一月meal prep计划是TikTok UK与Amazon UK双平台交叉验证的确定性场景，该品类客单低、复购关联保鲜耗材，目前英国站卖家少、评分门槛低（多数SKU评价几百条内），新进入者容易拿到搜索位。",
+      "action": "007测品店测试：4件装可调节款，定价£8.99-9.99，重量约100g。1688采购关键词「食品袋收纳架 保鲜袋架」，先空运30套测款，出单后12/18死线前补货，主攻1月meal prep计划周。",
+      "competition": "低：英国站同品类卖家少，Sinnsally双SKU合计仅千条评价，无品牌集中，卡搜索位难度低；风险是品类绝对量级偏小，作为测款补充而非主推。",
+      "signal_scores": {
+        "trend": 68,
+        "gap": 72,
+        "profit": 72,
+        "final": 69,
+        "recommendation": "buy",
+        "profit_window": "2027-01上旬~2027-02中旬"
+      }
+    },
+    {
+      "keyword": "磁吸冰箱收纳架 / magnetic fridge organizer shelf",
+      "keyword_cn": "磁吸冰箱收纳架",
+      "amazon_keyword": "magnetic fridge organizer shelf metal",
+      "search_1688": "磁吸冰箱置物架 免打孔 批发",
+      "demand_signals": [
+        "Amazon UK Spice Racks榜：Aufworld磁吸冰箱架2件装£12.99/5,792评4.7星、SONGMICS磁吸款£11.49/954评4.8星，磁吸冰箱收纳是该类目上榜SKU最多的细分方向（来源：Amazon UK Best Sellers 2026-12-04）",
+        "TikTok UK 11月家居viral榜第5名即下水槽收纳架，冰箱侧/磁吸收纳是家居整理类内容的延伸热点（来源：HaulRadar 2026-11更新）",
+        "Amazon UK Storage & Home Organisation榜中SONGMICS多SKU在榜，收纳架品类整体流量稳定（来源：Amazon UK Best Sellers 2026-12-04）"
+      ],
+      "trend_score": 65,
+      "trend_direction": "rising",
+      "reason": "磁吸冰箱收纳在Amazon UK同类目两个头部SKU同时验证需求，且与1月厨房整理窗口匹配；但金属架重量普遍在250g+，有超200g红线的风险，故列为观察而非直接下单。",
+      "action": "watch：先让1688供应商提供单件毛重与包装尺寸实测数据，确认≤200g且≤32x22x6cm后再转buy；若超限直接放弃换塑料磁吸款。通过后定007店测款，定价£11.99-12.99，12/25死线前完成验证与下单。",
+      "competition": "中等：SONGMICS有品牌沉淀但评价仅954条、价格带£11.49，白牌仍可切入；Aufworld 5,792评4.7星证明用户对磁吸款满意度高，竞争集中在评价积累而非价格战。",
+      "signal_scores": {
+        "trend": 65,
+        "gap": 55,
+        "profit": 62,
+        "final": 58,
+        "recommendation": "watch",
+        "profit_window": "2027-01中旬~2027-02下旬"
+      }
+    },
+    {
+      "keyword": "防漏旅行杯 / leakproof travel mug",
+      "keyword_cn": "防漏保温旅行杯",
+      "amazon_keyword": "leakproof travel mug thermal coffee",
+      "search_1688": "防漏保温杯 旅行杯 批发 工厂",
+      "demand_signals": [
+        "Contigo Byron Snapseal旅行杯£11.85/17,554评4.4星位列Amazon UK Home & Kitchen总榜第4名，品类需求与价格带被头部单品双重验证（来源：Amazon UK Best Sellers 2026-12-04）",
+        "冬季热饮场景（12月-2月）是英国保温杯类消费的确定性季节支撑，与4-8周窗口重合（来源：季节规律+总榜信号）",
+        "1688旅行杯/保温杯白牌供应成熟，基础款¥8-14可拿到（来源：1688市场供应链池 2026-12-04）"
+      ],
+      "trend_score": 60,
+      "trend_direction": "stable",
+      "reason": "需求真实且季节顺风，但头部品牌评价壁垒极高（17,554评），白牌冷启动搜索流量难抢，广告成本会吃掉利润，因此只观察不立即投入；若1月出现品类降价或差异化缺口（如超轻单手开盖款）再转buy。",
+      "action": "watch：暂不下单。每月复扫一次Amazon UK该品类Top100评价增速，若头部品牌评分跌破4.3或出现高增长白牌缺口，再转027店测款，定价£9.99-11.99，走轻量化差异化。",
+      "competition": "高：Contigo/Amazon Basics等头部品牌评价壁垒强、广告位拥挤，白牌进入成本高；品类本身成熟，增量在差异化功能而非价格。",
+      "signal_scores": {
+        "trend": 60,
+        "gap": 40,
+        "profit": 65,
+        "final": 55,
+        "recommendation": "watch",
+        "profit_window": "2026-12中旬~2027-02上旬"
+      }
+    }
+  ]
+}
