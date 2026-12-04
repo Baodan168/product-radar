@@ -1,0 +1,1112 @@
+{
+  "scan_date": "2026-12-04",
+  "scan_time": "08:50",
+  "scan_ts": "2026-12-04_0850",
+  "stats": {
+    "total_scanned": 61,
+    "passed_filter": 3,
+    "rejected": 52,
+    "channels": {
+      "hotukdeals": 3,
+      "multi_source": 3,
+      "etsy_trending": 3,
+      "youtube_review": 3,
+      "tiktok_verified": 3,
+      "keyword_search": 3,
+      "temu_trending": 3
+    },
+    "detail_reject": {},
+    "theme_trimmed": [
+      {
+        "asin": "B0BXNFNK78",
+        "name": "Spice Rack Magnetic Shelf, Foldable Refrigerator Spice Organizer with Paper Towel Holder Roll & 6 Hooks Metal Hanging Sp"
+      },
+      {
+        "asin": "B0FR9JNR6R",
+        "name": "Spice Rack Magnetic Shelf, Refrigerator Spice Organizer with Paper Towel Holder Roll Metal Hanging Spice Storage Stand W"
+      },
+      {
+        "asin": "B0F672F4NS",
+        "name": "Homirty Strong Magnetic Spice Rack for Refrigerator–Black Metal Fridge Organizer| Space-Saving Kitchen Storage for Spice"
+      },
+      {
+        "asin": "B0FR4ZKX9X",
+        "name": "Spice Rack Magnetic Shelf, Refrigerator Spice Organizer with Paper Towel Holder Roll Metal Hanging Spice Storage Stand W"
+      },
+      {
+        "asin": "B0CR3X77JW",
+        "name": "ROLIZOE Magnetic Multi-Purpose Organizer Shelf for Washing Machine Side Storage,Fridge Magnet Organizer Shelf,Towel Stor"
+      },
+      {
+        "asin": "B0GWVBPJN9",
+        "name": "XIAOGE HOME Magnetic Spice Rack for Refrigerator, Magnet Fridge Shelf | Strong Magnetic,Mesh Basket,No Drilling,No Insta"
+      }
+    ],
+    "trend_categories": {
+      "crafts": 100,
+      "phone": 100,
+      "lighting": 100,
+      "seasonal": 97,
+      "kitchen": 79,
+      "garden": 79
+    },
+    "supply_demand": {
+      "lighting": {
+        "ratio": 32.8,
+        "demand": 100,
+        "supply": 20,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "car": {
+        "ratio": 0,
+        "demand": 51,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "crafts": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "seasonal": {
+        "ratio": 0,
+        "demand": 97,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "kitchen": {
+        "ratio": 0,
+        "demand": 79,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "cleaning": {
+        "ratio": 0,
+        "demand": 42,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "phone": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "beauty": {
+        "ratio": 0,
+        "demand": 38,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      }
+    },
+    "divergences": {
+      "kitchen": {
+        "current_heat": 82,
+        "previous_heat": 82,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-02_1710",
+          "2026-12-03_0850"
+        ]
+      },
+      "car": {
+        "current_heat": 56,
+        "previous_heat": 78,
+        "heat_change_pct": -28.2,
+        "direction": "falling",
+        "dates": [
+          "2026-12-02_1710",
+          "2026-12-03_0850"
+        ]
+      },
+      "office": {
+        "current_heat": 63,
+        "previous_heat": 82,
+        "heat_change_pct": -23.2,
+        "direction": "falling",
+        "dates": [
+          "2026-12-02_1710",
+          "2026-12-03_0850"
+        ]
+      },
+      "pets": {
+        "current_heat": 59,
+        "previous_heat": 63,
+        "heat_change_pct": -6.3,
+        "direction": "stable",
+        "dates": [
+          "2026-12-02_1710",
+          "2026-12-03_0850"
+        ]
+      },
+      "bedding": {
+        "current_heat": 74,
+        "previous_heat": 63,
+        "heat_change_pct": 17.5,
+        "direction": "stable",
+        "dates": [
+          "2026-12-02_1710",
+          "2026-12-03_0850"
+        ]
+      },
+      "phone": {
+        "current_heat": 89,
+        "previous_heat": 89,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-02_1710",
+          "2026-12-03_0850"
+        ]
+      },
+      "beauty": {
+        "current_heat": 56,
+        "previous_heat": 67,
+        "heat_change_pct": -16.4,
+        "direction": "stable",
+        "dates": [
+          "2026-12-02_1710",
+          "2026-12-03_0850"
+        ]
+      },
+      "seasonal": {
+        "current_heat": 85,
+        "previous_heat": 100,
+        "heat_change_pct": -15.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-02_1710",
+          "2026-12-03_0850"
+        ]
+      },
+      "cleaning": {
+        "current_heat": 37,
+        "previous_heat": 52,
+        "heat_change_pct": -28.8,
+        "direction": "falling",
+        "dates": [
+          "2026-12-02_1710",
+          "2026-12-03_0850"
+        ]
+      },
+      "crafts": {
+        "current_heat": 100,
+        "previous_heat": 85,
+        "heat_change_pct": 17.6,
+        "direction": "stable",
+        "dates": [
+          "2026-12-02_1710",
+          "2026-12-03_0850"
+        ]
+      },
+      "lighting": {
+        "current_heat": 82,
+        "previous_heat": 100,
+        "heat_change_pct": -18.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-02_1710",
+          "2026-12-03_0850"
+        ]
+      },
+      "storage": {
+        "current_heat": 48,
+        "previous_heat": 56,
+        "heat_change_pct": -14.3,
+        "direction": "stable",
+        "dates": [
+          "2026-12-02_1710",
+          "2026-12-03_0850"
+        ]
+      },
+      "kitchen_gadgets": {
+        "current_heat": 7,
+        "previous_heat": 11,
+        "heat_change_pct": -36.4,
+        "direction": "falling",
+        "dates": [
+          "2026-12-02_1710",
+          "2026-12-03_0850"
+        ]
+      },
+      "garden": {
+        "current_heat": 52,
+        "previous_heat": 59,
+        "heat_change_pct": -11.9,
+        "direction": "stable",
+        "dates": [
+          "2026-12-02_1710",
+          "2026-12-03_0850"
+        ]
+      },
+      "sports": {
+        "current_heat": 30,
+        "previous_heat": 26,
+        "heat_change_pct": 15.4,
+        "direction": "stable",
+        "dates": [
+          "2026-12-02_1710",
+          "2026-12-03_0850"
+        ]
+      },
+      "home decor": {
+        "current_heat": 52,
+        "previous_heat": 82,
+        "heat_change_pct": -36.6,
+        "direction": "falling",
+        "dates": [
+          "2026-12-02_1710",
+          "2026-12-03_0850"
+        ]
+      },
+      "eco": {
+        "current_heat": 48,
+        "previous_heat": 67,
+        "heat_change_pct": -28.4,
+        "direction": "falling",
+        "dates": [
+          "2026-12-02_1710",
+          "2026-12-03_0850"
+        ]
+      },
+      "bathroom": {
+        "current_heat": 30,
+        "previous_heat": 34,
+        "heat_change_pct": -11.8,
+        "direction": "stable",
+        "dates": [
+          "2026-12-02_1710",
+          "2026-12-03_0850"
+        ]
+      },
+      "travel": {
+        "current_heat": 4,
+        "previous_heat": 37,
+        "heat_change_pct": -89.2,
+        "direction": "falling",
+        "dates": [
+          "2026-12-02_1710",
+          "2026-12-03_0850"
+        ]
+      }
+    },
+    "gap_opportunities": 14
+  },
+  "products": [
+    {
+      "asin": "B0GXJDCD1K",
+      "name": "kefeimumu Magnetic Kitchen Shelf – 4 Pack Spice Storage Rack for Fridge, Oven, Cupboard, Strong Magnet Hold, No Drilling",
+      "price": 12.49,
+      "reviews": 12,
+      "rating": 4.7,
+      "rank": 15,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "12 reviews, 4.7★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0GXJDCD1K",
+      "image_url": "https://m.media-amazon.com/images/I/71PUVq9mKFL._AC_UL320_.jpg",
+      "keyword_source": "discovery",
+      "matched_keyword": "magnetic fridge organizer shelf metal",
+      "sources": [
+        "趋势发现",
+        "TikTok趋势",
+        "Etsy趋势",
+        "YouTube种草",
+        "Temu热销",
+        "HotUKDeals热帖"
+      ],
+      "profit_margin": 0.382,
+      "net_profit": 4.77,
+      "cost_breakdown": {
+        "vat": 2.09,
+        "commission": 1.87,
+        "fba": 1.46,
+        "ads": 1.25,
+        "returns": 0.25,
+        "sourcing": 0.8,
+        "total_cost": 7.72
+      },
+      "off_season": true,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 128,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(kitchen)": 23,
+        "🌊 蓝海": 15,
+        "⭐ 高评分": 5,
+        "💰 超高利润": 12,
+        "❓ 品类存疑": -5,
+        "❄️ 过季降权": -20,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-04",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "hotukdeals",
+        "multi_source",
+        "etsy_trending",
+        "youtube_review",
+        "tiktok_verified",
+        "keyword_search",
+        "temu_trending"
+      ]
+    },
+    {
+      "asin": "B0HDPBPCBY",
+      "name": "Magnetic Spice Rack For Fridge, Wall Mount Magnetic Shelf, Storage Rack | Magnetic Shelves With Hook And Paper Holder Fo",
+      "price": 12.49,
+      "reviews": 26,
+      "rating": 4.7,
+      "rank": 34,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "26 reviews, 4.7★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0HDPBPCBY",
+      "image_url": "https://m.media-amazon.com/images/I/61ESXtFu6NL._AC_UL320_.jpg",
+      "keyword_source": "discovery",
+      "matched_keyword": "magnetic fridge organizer shelf metal",
+      "sources": [
+        "趋势发现",
+        "TikTok趋势",
+        "Etsy趋势",
+        "YouTube种草",
+        "Temu热销",
+        "HotUKDeals热帖"
+      ],
+      "profit_margin": 0.382,
+      "net_profit": 4.77,
+      "cost_breakdown": {
+        "vat": 2.09,
+        "commission": 1.87,
+        "fba": 1.46,
+        "ads": 1.25,
+        "returns": 0.25,
+        "sourcing": 0.8,
+        "total_cost": 7.72
+      },
+      "off_season": true,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 123,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(phone)": 23,
+        "🟢 低竞争": 10,
+        "⭐ 高评分": 5,
+        "💰 超高利润": 12,
+        "❓ 品类存疑": -5,
+        "❄️ 过季降权": -20,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-04",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "hotukdeals",
+        "multi_source",
+        "etsy_trending",
+        "youtube_review",
+        "tiktok_verified",
+        "keyword_search",
+        "temu_trending"
+      ]
+    },
+    {
+      "asin": "B0GVYMMBK6",
+      "name": "YTOPRO Magnetic Storage Organizer, Fridge Shelf Baskets, Spice Rack | Fridge Baskets for Kitchen,Whiteboard",
+      "price": 9.99,
+      "reviews": 12,
+      "rating": 4.2,
+      "rank": 22,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "12 reviews, 4.2★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0GVYMMBK6",
+      "image_url": "https://m.media-amazon.com/images/I/81yuIBB9wmL._AC_UL320_.jpg",
+      "keyword_source": "discovery",
+      "matched_keyword": "magnetic fridge organizer shelf metal",
+      "sources": [
+        "趋势发现",
+        "TikTok趋势",
+        "Etsy趋势",
+        "YouTube种草",
+        "Temu热销",
+        "HotUKDeals热帖"
+      ],
+      "profit_margin": 0.337,
+      "net_profit": 3.36,
+      "cost_breakdown": {
+        "vat": 1.67,
+        "commission": 1.5,
+        "fba": 1.46,
+        "ads": 1.0,
+        "returns": 0.2,
+        "sourcing": 0.8,
+        "total_cost": 6.63
+      },
+      "off_season": true,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 119,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(kitchen)": 23,
+        "🌊 蓝海": 15,
+        "💰 高利润": 8,
+        "❓ 品类存疑": -5,
+        "❄️ 过季降权": -20,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-04",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "hotukdeals",
+        "multi_source",
+        "etsy_trending",
+        "youtube_review",
+        "tiktok_verified",
+        "keyword_search",
+        "temu_trending"
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "keyword": "crafts",
+      "category": "crafts",
+      "heat": 100,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "craft",
+        "paint",
+        "art",
+        "brush"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "craft knife",
+        "craft supplies",
+        "DIY craft kit",
+        "acrylic paint set",
+        "paint brush set",
+        "paint by numbers",
+        "art supplies",
+        "paint set"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=craft+knife",
+      "url_google": "https://trends.google.com/trends/explore?q=craft+knife&geo=GB"
+    },
+    {
+      "keyword": "seasonal",
+      "category": "seasonal",
+      "heat": 97,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "gift",
+        "christmas"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "gift ideas",
+        "gift set",
+        "gift box",
+        "christmas decoration",
+        "christmas gift",
+        "christmas stocking"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 97,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=gift+ideas",
+      "url_google": "https://trends.google.com/trends/explore?q=gift+ideas&geo=GB"
+    },
+    {
+      "keyword": "phone",
+      "category": "phone",
+      "heat": 100,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "holder",
+        "charger",
+        "ring light",
+        "cable",
+        "case"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "holder",
+        "phone charger",
+        "wireless charger",
+        "car charger",
+        "ring light",
+        "charging cable",
+        "USB cable",
+        "phone cable"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=holder",
+      "url_google": "https://trends.google.com/trends/explore?q=holder&geo=GB"
+    },
+    {
+      "keyword": "kitchen",
+      "category": "kitchen",
+      "heat": 79,
+      "score": 71,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "gadget",
+        "mug",
+        "kitchen"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "gadget",
+        "kitchen"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 79,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=gadget",
+      "url_google": "https://trends.google.com/trends/explore?q=gadget&geo=GB"
+    },
+    {
+      "keyword": "garden",
+      "category": "garden",
+      "heat": 79,
+      "score": 71,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "patio",
+        "solar",
+        "bird",
+        "garden",
+        "outdoor"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 4,
+      "suggestions": [
+        "patio",
+        "solar light",
+        "solar garden light",
+        "solar lamp",
+        "bird feeder",
+        "bird bath",
+        "bird house",
+        "garden tool set"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 79,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=patio",
+      "url_google": "https://trends.google.com/trends/explore?q=patio&geo=GB"
+    },
+    {
+      "keyword": "pets",
+      "category": "pets",
+      "heat": 74,
+      "score": 69,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "pet",
+        "toy",
+        "grooming",
+        "cat",
+        "bed"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 6,
+      "suggestions": [
+        "pet grooming",
+        "pet bed",
+        "pet feeder",
+        "dog chew toy",
+        "cat interactive toy",
+        "pet ball",
+        "pet grooming brush",
+        "dog grooming kit"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 74,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=pet+grooming",
+      "url_google": "https://trends.google.com/trends/explore?q=pet+grooming&geo=GB"
+    },
+    {
+      "keyword": "bedding",
+      "category": "bedding",
+      "heat": 74,
+      "score": 69,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "pillow",
+        "blanket",
+        "throw",
+        "cushion",
+        "sheet"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 4,
+      "suggestions": [
+        "pillow",
+        "blanket",
+        "throw",
+        "cushion",
+        "sheet",
+        "bedding"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 74,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=pillow",
+      "url_google": "https://trends.google.com/trends/explore?q=pillow&geo=GB"
+    },
+    {
+      "keyword": "eco",
+      "category": "eco",
+      "heat": 65,
+      "score": 66,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "eco"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "eco products",
+        "reusable bag",
+        "bamboo products"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 65,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=eco+products",
+      "url_google": "https://trends.google.com/trends/explore?q=eco+products&geo=GB"
+    },
+    {
+      "keyword": "office",
+      "category": "office",
+      "heat": 65,
+      "score": 66,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "laptop",
+        "office",
+        "desk",
+        "notebook",
+        "pen"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 6,
+      "suggestions": [
+        "laptop stand",
+        "laptop sleeve",
+        "laptop cooler",
+        "office supplies",
+        "desk organizer",
+        "pen holder",
+        "desk lamp",
+        "desk mat"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 65,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=laptop+stand",
+      "url_google": "https://trends.google.com/trends/explore?q=laptop+stand&geo=GB"
+    },
+    {
+      "keyword": "home decor",
+      "category": "home decor",
+      "heat": 60,
+      "score": 65,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "wall art",
+        "decor",
+        "vase",
+        "candle"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 5,
+      "suggestions": [
+        "wall art print",
+        "wall hanging",
+        "wall decal",
+        "home decor",
+        "room decor",
+        "table decor",
+        "flower vase",
+        "decorative vase"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 60,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=wall+art+print",
+      "url_google": "https://trends.google.com/trends/explore?q=wall+art+print&geo=GB"
+    },
+    {
+      "keyword": "car",
+      "category": "car",
+      "heat": 51,
+      "score": 62,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "car",
+        "phone holder"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 6,
+      "suggestions": [
+        "car accessories",
+        "car organizer",
+        "car phone holder",
+        "phone holder"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 51,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=car+accessories",
+      "url_google": "https://trends.google.com/trends/explore?q=car+accessories&geo=GB"
+    },
+    {
+      "keyword": "sports",
+      "category": "sports",
+      "heat": 47,
+      "score": 60,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "yoga",
+        "sport",
+        "water bottle"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 6,
+      "suggestions": [
+        "yoga mat",
+        "yoga block",
+        "yoga strap",
+        "sport",
+        "water bottle"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 47,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=yoga+mat",
+      "url_google": "https://trends.google.com/trends/explore?q=yoga+mat&geo=GB"
+    },
+    {
+      "keyword": "cleaning",
+      "category": "cleaning",
+      "heat": 42,
+      "score": 59,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "cleaning",
+        "brush"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 5,
+      "suggestions": [
+        "cleaning",
+        "brush"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 42,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=cleaning",
+      "url_google": "https://trends.google.com/trends/explore?q=cleaning&geo=GB"
+    },
+    {
+      "keyword": "baby",
+      "category": "baby",
+      "heat": 42,
+      "score": 59,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "child",
+        "kids",
+        "baby"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 3,
+      "suggestions": [
+        "child",
+        "kids",
+        "baby"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 42,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=child",
+      "url_google": "https://trends.google.com/trends/explore?q=child&geo=GB"
+    }
+  ],
+  "trend_summary": {
+    "top_categories": [
+      [
+        "crafts",
+        100
+      ],
+      [
+        "phone",
+        100
+      ],
+      [
+        "lighting",
+        100
+      ],
+      [
+        "seasonal",
+        97
+      ],
+      [
+        "kitchen",
+        79
+      ],
+      [
+        "garden",
+        79
+      ]
+    ],
+    "cross_validated": [
+      "car",
+      "crafts",
+      "seasonal",
+      "kitchen",
+      "cleaning",
+      "phone",
+      "beauty",
+      "eco",
+      "bathroom",
+      "lighting",
+      "pets",
+      "sports",
+      "office",
+      "baby",
+      "garden",
+      "storage",
+      "bedding",
+      "home decor"
+    ],
+    "demand_keywords": [
+      "affordable designer",
+      "amazon discount code",
+      "best purchases that made your",
+      "best way to save on",
+      "clothes to wear in winter",
+      "cool gadgets",
+      "custom t",
+      "ecommerce is set to have",
+      "electric retractable awning",
+      "from dramatic colours to weather"
+    ],
+    "season": "winter",
+    "sources_scanned": [
+      "tiktok",
+      "hotukdeals",
+      "temu",
+      "etsy",
+      "youtube",
+      "google_trends",
+      "reddit",
+      "market_intel"
+    ]
+  }
+}
