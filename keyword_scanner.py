@@ -249,9 +249,18 @@ def _keyword_curl_fetch(search_url):
     except Exception:
         pass
 
+    # Strategy 3 (2026-12-05 补): 完整通道链 _curl_fetch（curl_cffi→Cloak→BrowserAct）。
+    # 2026-12 初 Amazon 收紧反爬：裸 curl/requests 全被挑战页拦（约1s即拒），软通道全灭，
+    # 这是 AU 关键词扫描 12-03 起连续 "0 parsed" 的根因。重通道约 10-20s/次，每轮 5-10 次关键词，可承受。
+    try:
+        html_full = _curl_fetch(search_url)
+        if html_full and _is_valid_response(html_full):
+            print(f"  fullchain OK (len={len(html_full)})", file=sys.stderr)
+            return html_full
+    except Exception:
+        pass
+
     return ""
-
-
 def search_amazon_by_keyword(keyword, max_products=5):
     """Search Amazon UK for a keyword and return parsed products.
 
@@ -406,7 +415,22 @@ def run_keyword_scan(max_discovery_kws=5, max_festival_kws=5, max_products_per_k
                 print(f"  🔍 [{source}] {keyword}...", file=sys.stderr, end="")
                 search_url = f"https://www.amazon.co.uk/s?k={urllib.parse.quote(keyword)}"
 
-                html = _dedicated_browser_search(search_url, browser)
+                html = ""
+                try:
+                    html = _dedicated_browser_search(search_url, browser)
+                except Exception as _e:
+                    # 2026-12-05: 单关键词浏览器报错(如 Execution context destroyed)不再拖垮整轮，
+                    # 逐词降级到 _curl_fetch 完整链路（curl_cffi→Cloak→BrowserAct，实测可用）。
+                    print(f" browser 异常({str(_e)[:40]})，走curl_fetch链路", file=sys.stderr, end="")
+                    html = ""
+                if not html or len(html) < 2000:
+                    if not html:
+                        try:
+                            from sources.amazon_uk import _curl_fetch as _full_fetch
+                            html = _full_fetch(search_url)
+                            print(f" ✓curl_fetch({len(html)}B)", file=sys.stderr)
+                        except Exception as _e2:
+                            print(f" ✗curl_fetch({str(_e2)[:40]})", file=sys.stderr)
                 if not html or len(html) < 2000:
                     print(" → blocked/empty", file=sys.stderr)
                     continue
