@@ -36,7 +36,11 @@ def next_months(n=12):
 
 def main():
     try:
-        festivals = load_festivals()
+        # festival_engine 会往 stdout 打 ℹ️ 数据源信息行——捕获掉，
+        # 保持「空输出=静默」的 cron 语义
+        import io, contextlib
+        with contextlib.redirect_stdout(io.StringIO()):
+            festivals = load_festivals()
     except Exception as e:
         print(f'❌ 节日数据加载失败: {e} — 数据源文件损坏或被移走，立即检查')
         return 0
@@ -67,9 +71,13 @@ def main():
     try:
         cfg = json.loads((BASE / 'config.json').read_text(encoding='utf-8'))
         forbidden = [w.lower() for w in cfg.get('forbidden_keywords', []) if len(w) >= 3]
+        # 已知误伤豁免：Tree Dressing Day 是「装扮树」节日，'dress' 禁词针对服装类目
+        EXEMPT_NAME_SUBSTRINGS = ('tree dressing',)
         for k in windows:
             for name in by_month.get(k, []):
                 low = name.lower()
+                if any(x in low for x in EXEMPT_NAME_SUBSTRINGS):
+                    continue
                 hit = [w for w in forbidden if w in low]
                 if hit:
                     alerts.append(f'⚠️ {k} 节日「{name}」撞禁选词 {hit} — 确认是否该入禁选词库')
