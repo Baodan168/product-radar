@@ -1,4 +1,5 @@
 {
+  "currency": "GBP",
   "platform": "Amazon",
   "price_range": {
     "min": 5.99,

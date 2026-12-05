@@ -115,7 +115,7 @@ def load_passed_categories():
         return counter
     for f in sorted(channels_dir.glob("*.json")):
         name = f.name
-        if "-raw" in name or "-rejected" in name or "-trends" in name:
+        if "-raw" in name or "-rejected" in name or "-trends" in name or "bsr_data" in name:
             continue
         try:
             data = json.loads(f.read_text(encoding="utf-8"))

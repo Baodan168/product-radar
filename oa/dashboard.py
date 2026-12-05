@@ -75,33 +75,60 @@ def _pick(p: dict) -> dict:
     }
 
 
+
+# 价格符号跟站点走（config.json currency，不再硬编码；2026-12-05 同步DE站）
+_CURRENCY_SYMBOL = {'EUR': '€', 'GBP': '£', 'USD': '$', 'AUD': 'A$'}
+
+
+def _currency_symbol() -> str:
+    try:
+        cfg = json.loads((BASE / 'config.json').read_text(encoding='utf-8'))
+        return _CURRENCY_SYMBOL.get(cfg.get('currency', 'GBP'), '£')
+    except Exception:
+        return '£'
+
 def collect_festivals(now=None, window_days=47) -> CardData:
     """节日倒计时。
 
     窗口取 47 天 —— PROJECT-VISION §2.1 写的「提前 30-47 天预警」，
-    对应海运备货周期。
+    对应海运备货周期。窗口内没有节点时，降级展示窗口外最近节点
+    （空卡不如给出「下一个要盯什么」，尤其节点间常有 5-8 周空窗）。
+    （2026-12-05 同步DE站）
     """
+    now = now or datetime.now()
     try:
         from season_engine import get_upcoming_events
         events = get_upcoming_events(days_ahead=window_days)
+        note = ''
+        if not events:
+            events = get_upcoming_events(days_ahead=120)
+            if events:
+                note = f'{window_days} 天备货窗口内没有节点，以下为窗口外最近节点'
     except Exception as e:
         return CardData.fail(f'季节引擎不可用: {e}')
 
     if not events:
-        return CardData.absent(f'未来 {window_days} 天没有节点')
+        return CardData.absent(f'未来 120 天没有节点')
 
     rows = []
     for ev in events[:4]:
         cats = ev.get('recommended_categories') or []
+        date = ev.get('date') or ''
+        days = ev.get('days_until')
+        if days is None and date:
+            try:
+                days = (datetime.strptime(date, '%Y-%m-%d').date() - now.date()).days
+            except ValueError:
+                days = None
         rows.append({
             'name': ev.get('event_name') or '',
-            'date': ev.get('date') or '',
-            'days': ev.get('days_until'),
+            'date': date,
+            'days': days,
             'cats': '、'.join(cats[:4]),
             'deadline_air': ev.get('sourcing_deadline_air') or '',
             'urgency': ev.get('sourcing_urgency') or '',
         })
-    return CardData(payload={'rows': rows, 'window': window_days})
+    return CardData(payload={'rows': rows, 'window': window_days, 'note': note})
 
 
 def _festival_icon(name: str) -> str:
@@ -198,7 +225,7 @@ def render_radar_card(card: CardData) -> str:
         )
         meta = []
         if pick['price'] is not None:
-            meta.append(f'<span class="oa-pick-price">£{render.h(pick["price"])}</span>')
+            meta.append(f'<span class="oa-pick-price">{_currency_symbol()}{render.h(pick["price"])}</span>')
         if pick['margin_pct'] is not None:
             meta.append(f'<span>利润 {render.h(pick["margin_pct"])}%</span>')
         if pick['signal']:
@@ -255,7 +282,13 @@ def render_festival_card(card: CardData) -> str:
             f'{days_html}'
             f'</div>'
         )
-    return _card('📅', '节日倒计时', f'<div class="oa-dash-festivals">{"".join(rows)}</div>',
+    note = card.payload.get('note') or ''
+    note_html = (
+        f'<div class="oa-dash-sub" style="margin:0 0 8px;font-size:11.5px">{render.h(note)}</div>'
+        if note else ''
+    )
+    return _card('📅', '节日倒计时',
+                 f'{note_html}<div class="oa-dash-festivals">{"&#9;".join(rows)}</div>',
                  '#/platform', '节日选品')
 
 
