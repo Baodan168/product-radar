@@ -1,0 +1,28 @@
+name: Tests
+
+# 2026-12-05 三站同步：AU 已有 CI 回归防线，UK/DE 补齐（P1#3）。
+# 只跑 pytest（tools/site_check 本地化守卫为手动工具，见 tools/ 目录）。
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install test deps
+        run: pip install pytest
+
+      - name: Run tests
+        run: python3 -m pytest tests/ -q
