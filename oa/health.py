@@ -29,12 +29,15 @@ from .field import CardData
 #   补货每周一/四 08:00 → 最长间隔 4 天，给 120h
 SOURCES = [
     {'key': 'platform', 'label': '雷达扫描', 'kind': 'scan',
-     'dir': 'data/channels', 'pattern': '*.json', 'stale_h': 48, 'dead_h': 96},
+     'dir': 'data/channels', 'pattern': '*.json', 'stale_h': 48, 'dead_h': 96,
+     'fallback_js': 'radar-all.js'},
     {'key': 'platform', 'label': '趋势发现', 'kind': 'scan',
-     'dir': 'data/discovery', 'pattern': '*.json', 'stale_h': 48, 'dead_h': 96},
+     'dir': 'data/discovery', 'pattern': '*.json', 'stale_h': 48, 'dead_h': 96,
+     'fallback_js': 'disc-all.js'},
 ]
 
 DATE_IN_NAME = re.compile(r'(\d{4}-\d{2}-\d{2})')
+DATE_IN_DATA_JS = re.compile(r'"(\d{4}-\d{2}-\d{2})"')
 
 
 def _parse(date_str, time_str=None):
@@ -55,17 +58,43 @@ def _latest_scan_date(subdir: str, pattern: str):
         return None
     newest = None
     for f in sorted(d.glob(pattern)):
-        if '-rejected' in f.name or '-trends' in f.name or '-raw' in f.name:
+        if '-rejected' in f.name or '-trends' in f.name or '-raw' in f.name \
+                or f.name.startswith('bsr'):
+            # bsr_data.json 是 BSR 原始数据(2026-08-26)：不是扫描结果，跳过；
+            # isinstance 守卫兜底其余非 dict JSON，双保险防 AttributeError 炸门户生成。
             continue
         stamp = None
         try:
             data = json.loads(f.read_text(encoding='utf-8'))
+        except (json.JSONDecodeError, OSError):
+            data = None
+        if isinstance(data, dict):
             stamp = _parse(data.get('scan_date'), (data.get('scan_time') or '')[:5] or None)
-        except (json.JSONDecodeError, OSError, TypeError):
-            pass
         if stamp is None:
             m = DATE_IN_NAME.search(f.name)
             stamp = _parse(m.group(1)) if m else None
+        if stamp and (newest is None or stamp > newest):
+            newest = stamp
+    return newest
+
+
+def _latest_date_in_data_js(filename: str):
+    """从 output/data/<filename> 的内容里取最新 YYYY-MM-DD。
+
+    data/discovery、data/channels 目录可能为空（新站/本地清理），
+    但 output/data/*.js 是上次构建的产物快照，里面带着日期 key，
+    拿它兜底避免「取不到日期」把断管线索淹没。
+    """
+    path = OUTPUT_DIR / 'data' / filename
+    if not path.exists():
+        return None
+    try:
+        text = path.read_text(encoding='utf-8')
+    except OSError:
+        return None
+    newest = None
+    for m in DATE_IN_DATA_JS.finditer(text):
+        stamp = _parse(m.group(1))
         if stamp and (newest is None or stamp > newest):
             newest = stamp
     return newest
@@ -87,6 +116,8 @@ def collect_freshness(now=None) -> CardData:
 
     for src in SOURCES:
         stamp = _latest_scan_date(src['dir'], src['pattern'])
+        if stamp is None and src.get('fallback_js'):
+            stamp = _latest_date_in_data_js(src['fallback_js'])
 
         if stamp is None:
             rows.append({'label': src['label'], 'module': src['key'],

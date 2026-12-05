@@ -29,6 +29,11 @@ MAX_CONCURRENT = 6  # Max concurrent Chrome sessions
 # Semaphore for concurrency control (queue with longer timeout instead of skip)
 _semaphore = threading.Semaphore(MAX_CONCURRENT)
 
+# CNY→GBP 汇率唯一来源 config.json（2026-12-05 同步AU模式）。
+# 此前 JS 硬编码 9.2 与 config 的 7.3 双口径并存，折算偏差 26%。
+_CONFIG = json.loads((Path(__file__).parent / "config.json").read_text(encoding="utf-8"))
+_CNY_GBP = _CONFIG.get("exchange_rate_cny_gbp", 7.3)
+
 # JS to extract products from Amazon search/category pages
 EXTRACT_JS = r"""(() => {
   const items = [];
@@ -86,7 +91,7 @@ EXTRACT_JS = r"""(() => {
       let gbpPrice = price;
       const priceText = priceEl ? priceEl.textContent : '';
       if (priceText.includes('¥') || priceText.includes('￥') || (price > 50 && !priceText.includes('£'))) {
-        gbpPrice = Math.round(price / 9.2 * 100) / 100;  // CNY → GBP rate 9.2 (fixed)
+        gbpPrice = Math.round(price / __CNY_GBP__ * 100) / 100;  // CNY → GBP（config 注入）
       }
       items.push({
         asin: asin,
@@ -100,6 +105,9 @@ EXTRACT_JS = r"""(() => {
   });
   return JSON.stringify(items);
 })()"""
+
+# 注入 config 里的 CNY→GBP 汇率（JS 是静态字符串，只能字符串替换）
+EXTRACT_JS = EXTRACT_JS.replace("__CNY_GBP__", str(_CNY_GBP))
 
 
 def _run_browseract(args, timeout=15, stdin_data=None):

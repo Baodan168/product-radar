@@ -23,6 +23,8 @@ def build_search_index():
         for f in sorted(disc_dir.glob("*.json")):
             try:
                 data = json.loads(f.read_text(encoding="utf-8"))
+                if not isinstance(data, dict):
+                    continue
                 for ins in data.get("insights", []):
                     entries.append({
                         "type": "discovery",
@@ -44,10 +46,12 @@ def build_search_index():
     if channels_dir.exists():
         seen_dates = set()
         for f in sorted(channels_dir.glob("*.json"), reverse=True):
-            if "rejected" in f.name or "trends" in f.name:
+            if "rejected" in f.name or "trends" in f.name or "bsr_data" in f.name:
                 continue
             try:
                 data = json.loads(f.read_text(encoding="utf-8"))
+                if not isinstance(data, dict):
+                    continue
                 scan_date = data.get("scan_date", "")
                 if scan_date in seen_dates:
                     continue
