@@ -1,0 +1,1387 @@
+{
+  "scan_date": "2026-12-05",
+  "scan_time": "20:45",
+  "scan_ts": "2026-12-05_2045",
+  "stats": {
+    "total_scanned": 160,
+    "passed_filter": 8,
+    "rejected": 145,
+    "channels": {
+      "hotukdeals": 3,
+      "youtube_review": 2,
+      "etsy_trending": 3,
+      "tiktok_verified": 2,
+      "multi_source": 3,
+      "keyword_search": 8,
+      "temu_trending": 2,
+      "event_product": 1
+    },
+    "detail_reject": {},
+    "theme_trimmed": [
+      {
+        "asin": "B089HZJ79F",
+        "name": "Get Tae Fuck: Scottish Swear Word Colouring Book for Adults: Funny and Rude Insults from Scotland"
+      },
+      {
+        "asin": "B01I1OVONS",
+        "name": "Print4U Scotland Scottish Perfect BBQ Cooking Funny Novelty Apron"
+      },
+      {
+        "asin": "B0CDFRH64J",
+        "name": "Ocves 4ft Tablecloth Stretchable Rectangular Spandex Tablecloth, Washable Stretch Table Cover Fitted for 4FT Folding Tab"
+      },
+      {
+        "asin": "B0GS5S2KSZ",
+        "name": "Yemosa 2 Pack Black Spandex Table Covers for 4 Foot Tables - 4 FT Universal Rectangular Fitted Stretch Tablecloth Protec"
+      },
+      {
+        "asin": "B0BFQFH63K",
+        "name": "Grantop Black Stretchable Spandex Tablecloth, 6FT Tight Fitted Stretchy Table Cover Rectangular, Washable Stretch Rectan"
+      },
+      {
+        "asin": "B0CRV59SZZ",
+        "name": "Hot Pink Stretchable Tablecloths,4ft Spandex Fitted Tablecover Washable Stretch Spandex Table Cover Fitted for Rectangle"
+      },
+      {
+        "asin": "B0CQ1YJMRV",
+        "name": "meioro Stretch Tablecloths Spandex Tight Table cover, Washable Round 60cm Table Protection, Wrinkle Resistant Stretchabl"
+      }
+    ],
+    "trend_categories": {
+      "lighting": 100,
+      "crafts": 100,
+      "seasonal": 98,
+      "kitchen": 93,
+      "pets": 93,
+      "office": 72
+    },
+    "supply_demand": {
+      "lighting": {
+        "ratio": 9.6,
+        "demand": 100,
+        "supply": 33717,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "garden": {
+        "ratio": 7.8,
+        "demand": 67,
+        "supply": 5219,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "phone": {
+        "ratio": 6.1,
+        "demand": 67,
+        "supply": 63237,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "home decor": {
+        "ratio": 5.9,
+        "demand": 58,
+        "supply": 18492,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "kitchen": {
+        "ratio": 0,
+        "demand": 93,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "car": {
+        "ratio": 0,
+        "demand": 54,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "storage": {
+        "ratio": 0,
+        "demand": 45,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "pets": {
+        "ratio": 0,
+        "demand": 93,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      }
+    },
+    "divergences": {
+      "kitchen": {
+        "current_heat": 100,
+        "previous_heat": 79,
+        "heat_change_pct": 26.6,
+        "direction": "stable",
+        "dates": [
+          "2026-12-04_0850",
+          "2026-12-05_0850"
+        ]
+      },
+      "garden": {
+        "current_heat": 100,
+        "previous_heat": 79,
+        "heat_change_pct": 26.6,
+        "direction": "stable",
+        "dates": [
+          "2026-12-04_0850",
+          "2026-12-05_0850"
+        ]
+      },
+      "bathroom": {
+        "current_heat": 68,
+        "previous_heat": 33,
+        "heat_change_pct": 106.1,
+        "direction": "rising",
+        "dates": [
+          "2026-12-04_0850",
+          "2026-12-05_0850"
+        ]
+      },
+      "cleaning": {
+        "current_heat": 65,
+        "previous_heat": 42,
+        "heat_change_pct": 54.8,
+        "direction": "rising",
+        "dates": [
+          "2026-12-04_0850",
+          "2026-12-05_0850"
+        ]
+      },
+      "car": {
+        "current_heat": 62,
+        "previous_heat": 51,
+        "heat_change_pct": 21.6,
+        "direction": "stable",
+        "dates": [
+          "2026-12-04_0850",
+          "2026-12-05_0850"
+        ]
+      },
+      "office": {
+        "current_heat": 92,
+        "previous_heat": 65,
+        "heat_change_pct": 41.5,
+        "direction": "rising",
+        "dates": [
+          "2026-12-04_0850",
+          "2026-12-05_0850"
+        ]
+      },
+      "storage": {
+        "current_heat": 82,
+        "previous_heat": 38,
+        "heat_change_pct": 115.8,
+        "direction": "rising",
+        "dates": [
+          "2026-12-04_0850",
+          "2026-12-05_0850"
+        ]
+      },
+      "lighting": {
+        "current_heat": 100,
+        "previous_heat": 100,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-04_0850",
+          "2026-12-05_0850"
+        ]
+      },
+      "pets": {
+        "current_heat": 100,
+        "previous_heat": 74,
+        "heat_change_pct": 35.1,
+        "direction": "rising",
+        "dates": [
+          "2026-12-04_0850",
+          "2026-12-05_0850"
+        ]
+      },
+      "sports": {
+        "current_heat": 73,
+        "previous_heat": 47,
+        "heat_change_pct": 55.3,
+        "direction": "rising",
+        "dates": [
+          "2026-12-04_0850",
+          "2026-12-05_0850"
+        ]
+      },
+      "crafts": {
+        "current_heat": 93,
+        "previous_heat": 100,
+        "heat_change_pct": -7.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-04_0850",
+          "2026-12-05_0850"
+        ]
+      },
+      "bedding": {
+        "current_heat": 98,
+        "previous_heat": 74,
+        "heat_change_pct": 32.4,
+        "direction": "rising",
+        "dates": [
+          "2026-12-04_0850",
+          "2026-12-05_0850"
+        ]
+      },
+      "travel": {
+        "current_heat": 56,
+        "previous_heat": 14,
+        "heat_change_pct": 300.0,
+        "direction": "rising",
+        "dates": [
+          "2026-12-04_0850",
+          "2026-12-05_0850"
+        ]
+      },
+      "phone": {
+        "current_heat": 100,
+        "previous_heat": 100,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-04_0850",
+          "2026-12-05_0850"
+        ]
+      },
+      "beauty": {
+        "current_heat": 86,
+        "previous_heat": 38,
+        "heat_change_pct": 126.3,
+        "direction": "rising",
+        "dates": [
+          "2026-12-04_0850",
+          "2026-12-05_0850"
+        ]
+      },
+      "home decor": {
+        "current_heat": 100,
+        "previous_heat": 60,
+        "heat_change_pct": 66.7,
+        "direction": "rising",
+        "dates": [
+          "2026-12-04_0850",
+          "2026-12-05_0850"
+        ]
+      },
+      "baby": {
+        "current_heat": 66,
+        "previous_heat": 42,
+        "heat_change_pct": 57.1,
+        "direction": "rising",
+        "dates": [
+          "2026-12-04_0850",
+          "2026-12-05_0850"
+        ]
+      },
+      "kitchen_gadgets": {
+        "current_heat": 27,
+        "previous_heat": 9,
+        "heat_change_pct": 200.0,
+        "direction": "rising",
+        "dates": [
+          "2026-12-04_0850",
+          "2026-12-05_0850"
+        ]
+      },
+      "eco": {
+        "current_heat": 92,
+        "previous_heat": 65,
+        "heat_change_pct": 41.5,
+        "direction": "rising",
+        "dates": [
+          "2026-12-04_0850",
+          "2026-12-05_0850"
+        ]
+      },
+      "seasonal": {
+        "current_heat": 96,
+        "previous_heat": 97,
+        "heat_change_pct": -1.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-04_0850",
+          "2026-12-05_0850"
+        ]
+      }
+    },
+    "gap_opportunities": 12
+  },
+  "products": [
+    {
+      "asin": "B0CYT6TM2N",
+      "name": "JTOUK Highland Cow Scottish Tote Bag - Scotland Travel Gift",
+      "price": 11.15,
+      "reviews": 19,
+      "rating": 4.7,
+      "rank": 15,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "19 reviews, 4.7★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0CYT6TM2N",
+      "image_url": "https://m.media-amazon.com/images/I/615ypdJC-SL._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "scottish gift",
+      "festival_event": "彭斯之夜",
+      "festival_icon": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+      "festival_deadline": "2026-12-09",
+      "is_event": false,
+      "sources": [
+        "📅 彭斯之夜",
+        "TikTok趋势",
+        "HotUKDeals热帖",
+        "Temu热销",
+        "Etsy趋势",
+        "YouTube种草"
+      ],
+      "profit_margin": 0.36,
+      "net_profit": 4.02,
+      "cost_breakdown": {
+        "vat": 1.86,
+        "commission": 1.67,
+        "fba": 1.46,
+        "ads": 1.11,
+        "returns": 0.22,
+        "sourcing": 0.8,
+        "total_cost": 7.13
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 148,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(seasonal)": 23,
+        "🌊 蓝海": 15,
+        "⭐ 高评分": 5,
+        "💰 超高利润": 12,
+        "❓ 品类存疑": -5,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-05",
+      "is_multi": true,
+      "channel_tags": [
+        "hotukdeals",
+        "youtube_review",
+        "etsy_trending",
+        "tiktok_verified",
+        "multi_source",
+        "keyword_search",
+        "temu_trending"
+      ]
+    },
+    {
+      "asin": "B0FMJB8TNP",
+      "name": "Xmas Eve Box Fillers,Highland Cow Gifts Handmade Mini Scottish Coo Crochet | Christmas Party Bag Fillers, Emotional Supp",
+      "price": 6.38,
+      "reviews": 29,
+      "rating": 4.8,
+      "rank": 34,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "29 reviews, 4.8★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0FMJB8TNP",
+      "image_url": "https://m.media-amazon.com/images/I/81uxkV6sgGL._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "scottish gift",
+      "festival_event": "彭斯之夜",
+      "festival_icon": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+      "festival_deadline": "2026-12-09",
+      "is_event": true,
+      "sources": [
+        "📅 彭斯之夜",
+        "TikTok趋势",
+        "HotUKDeals热帖",
+        "Temu热销",
+        "Etsy趋势",
+        "YouTube种草"
+      ],
+      "profit_margin": 0.209,
+      "net_profit": 1.33,
+      "cost_breakdown": {
+        "vat": 1.07,
+        "commission": 0.96,
+        "fba": 1.46,
+        "ads": 0.64,
+        "returns": 0.13,
+        "sourcing": 0.8,
+        "total_cost": 5.05
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 126,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "📈 趋势(storage)": 8,
+        "🟢 低竞争": 10,
+        "⭐ 高评分": 5,
+        "❓ 品类存疑": -5,
+        "🌴 当季(winter)": 10,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-05",
+      "is_multi": true,
+      "channel_tags": [
+        "hotukdeals",
+        "youtube_review",
+        "etsy_trending",
+        "tiktok_verified",
+        "event_product",
+        "multi_source",
+        "keyword_search",
+        "temu_trending"
+      ]
+    },
+    {
+      "asin": "B0DSJJMP42",
+      "name": "Strength & Honour Scotland Beanie Hat with Pom Pom - Scottish Unisex Adult Rugby Football Soft Touch Super Warm Supporte",
+      "price": 11.52,
+      "reviews": 28,
+      "rating": 4.8,
+      "rank": 35,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "28 reviews, 4.8★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0DSJJMP42",
+      "image_url": "https://m.media-amazon.com/images/I/81A3pz5fPYL._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "scottish gift",
+      "festival_event": "彭斯之夜",
+      "festival_icon": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+      "festival_deadline": "2026-12-09",
+      "is_event": false,
+      "sources": [
+        "📅 彭斯之夜"
+      ],
+      "profit_margin": 0.367,
+      "net_profit": 4.23,
+      "cost_breakdown": {
+        "vat": 1.92,
+        "commission": 1.73,
+        "fba": 1.46,
+        "ads": 1.15,
+        "returns": 0.23,
+        "sourcing": 0.8,
+        "total_cost": 7.29
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 24,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🟢 低竞争": 10,
+        "⭐ 高评分": 5,
+        "💰 超高利润": 12,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "🌴 当季(winter)": 10,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-05",
+      "channel_tags": [
+        "keyword_search"
+      ]
+    },
+    {
+      "asin": "B0DMWJ3HWM",
+      "name": "Lesser & Pavey Happy Highland, Highland Cow Scarf Tartan Figurines Statues For Home Decor | Ideal Ornaments Friendship G",
+      "price": 7.06,
+      "reviews": 151,
+      "rating": 4.6,
+      "rank": 40,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "151 reviews, 4.6★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0DMWJ3HWM",
+      "image_url": "https://m.media-amazon.com/images/I/71qS8Y3t1aL._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "scottish gift",
+      "festival_event": "彭斯之夜",
+      "festival_icon": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+      "festival_deadline": "2026-12-09",
+      "is_event": false,
+      "sources": [
+        "📅 彭斯之夜",
+        "Etsy趋势",
+        "HotUKDeals热帖"
+      ],
+      "profit_margin": 0.243,
+      "net_profit": 1.71,
+      "cost_breakdown": {
+        "vat": 1.18,
+        "commission": 1.06,
+        "fba": 1.46,
+        "ads": 0.71,
+        "returns": 0.14,
+        "sourcing": 0.8,
+        "total_cost": 5.35
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 20,
+      "sd_label": "🌊 深蓝海",
+      "sd_info": {
+        "ratio": 5.9,
+        "demand": 58,
+        "supply": 18492,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "medium",
+      "signal_label": "🟠 中信号",
+      "external_sources": [
+        "HotUKDeals",
+        "Etsy"
+      ],
+      "internal_sources": [],
+      "score": 78,
+      "score_breakdown": {
+        "🔥 HotUKDeals": 12,
+        "🎨 Etsy": 6,
+        "🟠 中信号": 10,
+        "📈 趋势(car)": 8,
+        "⭐ 高评分": 5,
+        "❓ 品类存疑": -5,
+        "🌴 当季(winter)": 10,
+        "🌊 深蓝海": 20,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10
+      },
+      "stars": 3,
+      "is_new": false,
+      "first_seen": "2026-12-02",
+      "is_multi": true,
+      "channel_tags": [
+        "etsy_trending",
+        "multi_source",
+        "keyword_search",
+        "hotukdeals"
+      ]
+    },
+    {
+      "asin": "B0B61CTWY3",
+      "name": "Ocves Stretch Tablecloth 6ft Spandex Table Covers Polyester Fitted Rectangular Stretchable Table Cover Wedding Party Coc",
+      "price": 10.82,
+      "reviews": 97,
+      "rating": 4.6,
+      "rank": 6,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "97 reviews, 4.6★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0B61CTWY3",
+      "image_url": "https://m.media-amazon.com/images/I/71m9slfp-IL._AC_UL320_.jpg",
+      "keyword_source": "discovery",
+      "matched_keyword": "stretch spandex rectangular tablecloth cover",
+      "sources": [
+        "趋势发现"
+      ],
+      "profit_margin": 0.354,
+      "net_profit": 3.83,
+      "cost_breakdown": {
+        "vat": 1.81,
+        "commission": 1.62,
+        "fba": 1.46,
+        "ads": 1.08,
+        "returns": 0.22,
+        "sourcing": 0.8,
+        "total_cost": 6.99
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 32,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🔥 多源热门(crafts)": 23,
+        "🟡 中等竞争": 5,
+        "⭐ 高评分": 5,
+        "💰 超高利润": 12,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-05",
+      "is_event": false,
+      "channel_tags": [
+        "keyword_search"
+      ]
+    },
+    {
+      "asin": "B0BRKBH589",
+      "name": "Time to Sparkle 6ft Spandex Rectangular Table Cover with Open Back | Black Washable Wrinkle-Free Stretch Universal Recta",
+      "price": 9.98,
+      "reviews": 121,
+      "rating": 4.6,
+      "rank": 4,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "121 reviews, 4.6★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0BRKBH589",
+      "image_url": "https://m.media-amazon.com/images/I/61jsl5wjngL._AC_UL320_.jpg",
+      "keyword_source": "discovery",
+      "matched_keyword": "stretch spandex rectangular tablecloth cover",
+      "sources": [
+        "趋势发现"
+      ],
+      "profit_margin": 0.337,
+      "net_profit": 3.36,
+      "cost_breakdown": {
+        "vat": 1.67,
+        "commission": 1.5,
+        "fba": 1.46,
+        "ads": 1.0,
+        "returns": 0.2,
+        "sourcing": 0.8,
+        "total_cost": 6.62
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 28,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🔥 多源热门(office)": 23,
+        "🟡 中等竞争": 5,
+        "⭐ 高评分": 5,
+        "💰 高利润": 8,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-05",
+      "is_event": false,
+      "channel_tags": [
+        "keyword_search"
+      ]
+    },
+    {
+      "asin": "B0C8J28JL4",
+      "name": "HXMJIED 6ft Spandex Tablecloth,Black Stretchable Tablecloths,Rectangular Stretch Trestle Table Cloth,Fitted Spandex Rect",
+      "price": 10.13,
+      "reviews": 18,
+      "rating": 4.7,
+      "rank": 18,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "18 reviews, 4.7★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0C8J28JL4",
+      "image_url": "https://m.media-amazon.com/images/I/51bDE4NvuNL._AC_UL320_.jpg",
+      "keyword_source": "discovery",
+      "matched_keyword": "stretch spandex rectangular tablecloth cover",
+      "sources": [
+        "趋势发现"
+      ],
+      "profit_margin": 0.34,
+      "net_profit": 3.44,
+      "cost_breakdown": {
+        "vat": 1.69,
+        "commission": 1.52,
+        "fba": 1.46,
+        "ads": 1.01,
+        "returns": 0.2,
+        "sourcing": 0.8,
+        "total_cost": 6.69
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 15,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🌊 蓝海": 15,
+        "⭐ 高评分": 5,
+        "💰 高利润": 8,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-05",
+      "is_event": false,
+      "channel_tags": [
+        "keyword_search"
+      ]
+    },
+    {
+      "asin": "B06XPDVMGP",
+      "name": "Vagabond Bags Harris Tweed Check Cosmetic Toiletry Bag, 16 cm, Mid Blue",
+      "price": 7.76,
+      "reviews": 56,
+      "rating": 4.4,
+      "rank": 4,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "56 reviews, 4.4★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B06XPDVMGP",
+      "image_url": "https://m.media-amazon.com/images/I/71vCj506rjL._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "scottish gift",
+      "festival_event": "彭斯之夜",
+      "festival_icon": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+      "festival_deadline": "2026-12-09",
+      "is_event": false,
+      "sources": [
+        "📅 彭斯之夜"
+      ],
+      "profit_margin": 0.272,
+      "net_profit": 2.11,
+      "cost_breakdown": {
+        "vat": 1.3,
+        "commission": 1.16,
+        "fba": 1.46,
+        "ads": 0.78,
+        "returns": 0.16,
+        "sourcing": 0.8,
+        "total_cost": 5.65
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": -4,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🟡 中等竞争": 5,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-05",
+      "channel_tags": [
+        "keyword_search"
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "keyword": "kitchen",
+      "category": "kitchen",
+      "heat": 93,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "spice",
+        "mug",
+        "gadget",
+        "kitchen"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "spice rack",
+        "spice jar set",
+        "spice organizer",
+        "gadget",
+        "kitchen"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 93,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=spice+rack",
+      "url_google": "https://trends.google.com/trends/explore?q=spice+rack&geo=GB"
+    },
+    {
+      "keyword": "pets",
+      "category": "pets",
+      "heat": 93,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "cat",
+        "bed",
+        "pet",
+        "toy"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "cat toy",
+        "cat bed",
+        "cat collar",
+        "cat scratcher",
+        "dog bed",
+        "pet cushion",
+        "pet grooming",
+        "pet bed"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 93,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=cat+toy",
+      "url_google": "https://trends.google.com/trends/explore?q=cat+toy&geo=GB"
+    },
+    {
+      "keyword": "crafts",
+      "category": "crafts",
+      "heat": 100,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "brush",
+        "art",
+        "craft"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "brush",
+        "art supplies",
+        "paint set",
+        "drawing kit",
+        "craft knife",
+        "craft supplies",
+        "DIY craft kit"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=brush",
+      "url_google": "https://trends.google.com/trends/explore?q=brush&geo=GB"
+    },
+    {
+      "keyword": "seasonal",
+      "category": "seasonal",
+      "heat": 98,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "christmas",
+        "birthday",
+        "gift"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "christmas decoration",
+        "christmas gift",
+        "christmas stocking",
+        "birthday gift",
+        "birthday decoration",
+        "birthday card",
+        "gift ideas",
+        "gift set"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 98,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=christmas+decoration",
+      "url_google": "https://trends.google.com/trends/explore?q=christmas+decoration&geo=GB"
+    },
+    {
+      "keyword": "office",
+      "category": "office",
+      "heat": 72,
+      "score": 69,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "office",
+        "pen",
+        "desk",
+        "laptop"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "office supplies",
+        "desk organizer",
+        "pen holder",
+        "pen set",
+        "fountain pen",
+        "desk lamp",
+        "desk mat",
+        "laptop stand"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 72,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=office+supplies",
+      "url_google": "https://trends.google.com/trends/explore?q=office+supplies&geo=GB"
+    },
+    {
+      "keyword": "bedding",
+      "category": "bedding",
+      "heat": 72,
+      "score": 69,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "cushion",
+        "bedding",
+        "throw",
+        "blanket",
+        "pillow"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 5,
+      "suggestions": [
+        "cushion",
+        "bedding",
+        "throw",
+        "blanket",
+        "pillow",
+        "sheet"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 72,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=cushion",
+      "url_google": "https://trends.google.com/trends/explore?q=cushion&geo=GB"
+    },
+    {
+      "keyword": "car",
+      "category": "car",
+      "heat": 54,
+      "score": 63,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "car"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 6,
+      "suggestions": [
+        "car accessories",
+        "car organizer",
+        "car phone holder"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 54,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=car+accessories",
+      "url_google": "https://trends.google.com/trends/explore?q=car+accessories&geo=GB"
+    },
+    {
+      "keyword": "eco",
+      "category": "eco",
+      "heat": 54,
+      "score": 63,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "eco",
+        "sustainable",
+        "organic"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 4,
+      "suggestions": [
+        "eco products",
+        "reusable bag",
+        "bamboo products",
+        "sustainable products",
+        "eco friendly",
+        "organic products",
+        "organic cotton"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 54,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=eco+products",
+      "url_google": "https://trends.google.com/trends/explore?q=eco+products&geo=GB"
+    },
+    {
+      "keyword": "storage",
+      "category": "storage",
+      "heat": 45,
+      "score": 60,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "container",
+        "shelf",
+        "storage",
+        "box"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 5,
+      "suggestions": [
+        "container",
+        "floating shelf",
+        "wall shelf",
+        "corner shelf",
+        "food storage",
+        "kitchen storage",
+        "container set"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 45,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=container",
+      "url_google": "https://trends.google.com/trends/explore?q=container&geo=GB"
+    },
+    {
+      "keyword": "garden",
+      "category": "garden",
+      "heat": 67,
+      "score": 47,
+      "gap_level": "weak",
+      "amazon_count": 5,
+      "amazon_reviews": 5219,
+      "evidence": [
+        "bird",
+        "plant",
+        "flower",
+        "outdoor",
+        "solar"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 4,
+      "suggestions": [
+        "bird feeder",
+        "bird bath",
+        "bird house",
+        "plant pot",
+        "plant stand",
+        "plant hanger",
+        "flower",
+        "outdoor"
+      ],
+      "sd_info": {
+        "ratio": 7.8,
+        "demand": 67,
+        "supply": 5219,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=bird+feeder",
+      "url_google": "https://trends.google.com/trends/explore?q=bird+feeder&geo=GB"
+    },
+    {
+      "keyword": "phone",
+      "category": "phone",
+      "heat": 67,
+      "score": 47,
+      "gap_level": "weak",
+      "amazon_count": 5,
+      "amazon_reviews": 63237,
+      "evidence": [
+        "stand",
+        "cable",
+        "case",
+        "phone",
+        "holder"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 4,
+      "suggestions": [
+        "stand",
+        "charging cable",
+        "USB cable",
+        "phone cable",
+        "case",
+        "phone case",
+        "phone holder",
+        "phone stand"
+      ],
+      "sd_info": {
+        "ratio": 6.1,
+        "demand": 67,
+        "supply": 63237,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=stand",
+      "url_google": "https://trends.google.com/trends/explore?q=stand&geo=GB"
+    },
+    {
+      "keyword": "home decor",
+      "category": "home decor",
+      "heat": 58,
+      "score": 44,
+      "gap_level": "weak",
+      "amazon_count": 5,
+      "amazon_reviews": 18492,
+      "evidence": [
+        "wall art",
+        "candle",
+        "decor"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 4,
+      "suggestions": [
+        "wall art print",
+        "wall hanging",
+        "wall decal",
+        "candle holder",
+        "scented candle",
+        "candle set",
+        "home decor",
+        "room decor"
+      ],
+      "sd_info": {
+        "ratio": 5.9,
+        "demand": 58,
+        "supply": 18492,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=wall+art+print",
+      "url_google": "https://trends.google.com/trends/explore?q=wall+art+print&geo=GB"
+    }
+  ],
+  "trend_summary": {
+    "top_categories": [
+      [
+        "lighting",
+        100
+      ],
+      [
+        "crafts",
+        100
+      ],
+      [
+        "seasonal",
+        98
+      ],
+      [
+        "kitchen",
+        93
+      ],
+      [
+        "pets",
+        93
+      ],
+      [
+        "office",
+        72
+      ]
+    ],
+    "cross_validated": [
+      "kitchen",
+      "garden",
+      "car",
+      "storage",
+      "lighting",
+      "pets",
+      "crafts",
+      "seasonal",
+      "cleaning",
+      "office",
+      "phone",
+      "sports",
+      "bedding",
+      "home decor",
+      "eco"
+    ],
+    "demand_keywords": [
+      "amazon discount code",
+      "amazon vs",
+      "best purchases that made your",
+      "best way to save on",
+      "brown is back",
+      "four trends that will reshape",
+      "from dramatic colours to weather",
+      "from warm firepit sets to",
+      "get cosy for winter with",
+      "home and"
+    ],
+    "season": "winter",
+    "sources_scanned": [
+      "tiktok",
+      "hotukdeals",
+      "temu",
+      "etsy",
+      "youtube",
+      "google_trends",
+      "reddit",
+      "market_intel"
+    ]
+  }
+}
