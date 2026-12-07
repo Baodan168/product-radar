@@ -100,8 +100,9 @@ def main():
     cats_to_fetch = {k: v for k, v in AMAZON_URLS.items() if k in PRIORITY_CATS}
     snapshot = {"date": today_str, "fetched_at": today.isoformat(timespec="seconds"), "categories": {}}
     print(f"📸 UK 榜单快照 {today_str}（{len(cats_to_fetch)} 个类目）...")
-    import time
-    deadline = time.time() + 300
+    import time, random
+    # 2026-12-07: 间隔加大+随机抖动（Amazon 限流按短窗口频率触发），重试 20-30s、类目间 25-45s
+    deadline = time.time() + 480
     for key, url in cats_to_fetch.items():
         if time.time() > deadline:
             print(f"  ⏱️ 时间预算用尽，剩余类目次日补：{len(cats_to_fetch) - len(snapshot['categories'])} 个")
@@ -117,13 +118,13 @@ def main():
                 if items:
                     break
             if attempt < 1:
-                time.sleep(8)
+                time.sleep(random.uniform(20, 30))
         snapshot["categories"][cat] = [{"rank": r, "asin": a, "title": t} for r, a, t in items]
         if items:
             print(f"  ✅ {cat}: {len(items)} 个 ASIN")
         else:
             print(f"  ⚠️ {cat}: 2 次尝试均失败（反爬/网络），次日重试")
-        time.sleep(3)
+        time.sleep(random.uniform(25, 45))
 
     fn = SNAP_DIR / f"{today_str}.json"
     fn.write_text(json.dumps(snapshot, ensure_ascii=False), encoding="utf-8")
