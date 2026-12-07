@@ -447,26 +447,36 @@ def main():
     # 注意：超时后工作线程仍在后台跑（Python 没法强杀线程），
     # 但它是 daemon 线程，不会拖住进程退出，且结果会被丢弃。
     KEYWORD_SCAN_TIMEOUT = 120
-    with concurrent.futures.ThreadPoolExecutor(
-            max_workers=1, thread_name_prefix='keyword-scan') as _pool:
-        _future = _pool.submit(
-            run_keyword_scan,
-            max_discovery_kws=5, max_festival_kws=5, max_products_per_kw=10,
-            max_reviews=config.get("max_reviews", 200),
-        )
-        try:
-            keyword_products = _future.result(timeout=KEYWORD_SCAN_TIMEOUT)
-            if keyword_products:
-                amazon_products.extend(keyword_products)
-                print(f"  Added {len(keyword_products)} keyword products → total {len(amazon_products)}", file=sys.stderr)
-        except concurrent.futures.TimeoutError:
-            print(f"  ⏰ 关键词扫描超时（>{KEYWORD_SCAN_TIMEOUT}s），跳过", file=sys.stderr)
-            _future.cancel()
-            _pool.shutdown(wait=False)
-        except Exception as e:
-            print(f"  ⚠️ 关键词扫描失败，跳过: {e}", file=sys.stderr)
+    # 2026-12-07 修复：ThreadPoolExecutor 的工作线程是非守护线程，解释器退出时
+    # atexit 会 join 卡在网络调用里的线程——超时丢弃结果后进程仍被挂死，
+    # 600s 硬超时强杀导致整轮扫描判失败（结果JSON已打出仍 exit 1，12-07 DE 即此）。
+    # 改用 daemon 线程 + 结果盒（同 AnySearch 模式）：超时丢弃结果，
+    # 卡死的线程不阻塞进程退出。
+    _kw_box = {}
 
-    # 2. AnySearch trends (TikTok+HotUKDeals+Temu+Etsy+YouTube+Google+Reddit)
+    def _run_keyword_scan_bg():
+        try:
+            _kw_box["products"] = run_keyword_scan(
+                max_discovery_kws=5, max_festival_kws=5, max_products_per_kw=10,
+                max_reviews=config.get("max_reviews", 200),
+            )
+        except Exception as _e:
+            _kw_box["error"] = _e
+
+    _kw_thread = threading.Thread(target=_run_keyword_scan_bg, daemon=True, name="keyword-scan")
+    _kw_thread.start()
+    _kw_thread.join(timeout=KEYWORD_SCAN_TIMEOUT)
+
+    keyword_products = _kw_box.get("products") or []
+    if "error" in _kw_box:
+        print(f"  ⚠️ 关键词扫描失败，跳过: {_kw_box['error']}", file=sys.stderr)
+    elif keyword_products:
+        amazon_products.extend(keyword_products)
+        print(f"  Added {len(keyword_products)} keyword products → total {len(amazon_products)}", file=sys.stderr)
+    else:
+        print(f"  ⏰ 关键词扫描超时（>{KEYWORD_SCAN_TIMEOUT}s）或无结果，跳过", file=sys.stderr)
+
+# 2. AnySearch trends (TikTok+HotUKDeals+Temu+Etsy+YouTube+Google+Reddit)
     # ⚠️ 2026-08-07 加固：21 个查询同步跑，_run_anysearch 的 subprocess timeout=30
     # 会被网络黑洞穿透，整步卡满 600s 拖垮扫描（14:00 cron 连续两天失败于此步）。
     # 用 daemon 线程整体兜底（同 [4/7] Google Trends 模式）：超时丢弃结果不阻塞管道，

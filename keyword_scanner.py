@@ -312,6 +312,10 @@ def _dedicated_browser_search(search_url, browser):
             {"name": "i18n-prefs", "url": "https://www.amazon.co.uk", "value": "GBP"},
         ])
         page = ctx.new_page()
+        # 2026-12-07: 默认超时兜底——new_context/add_cookies/evaluate 等无显式
+        # 超时的操作，被 Amazon 限流时可无限挂死，单词卡死拖垮整段关键词扫描
+        page.set_default_timeout(30000)
+        page.set_default_navigation_timeout(45000)
         try:
             # Step 1: Navigate to homepage first (establishes session)
             page.goto('https://www.amazon.co.uk', timeout=30000, wait_until='domcontentloaded')
