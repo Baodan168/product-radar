@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-07",
+  "updated_at": "2026-12-07T09:10:00+08:00",
+  "scan_date": "2026-12-07",
+  "scan_time": "09:10",
+  "summary": "本轮扫描Amazon UK Best Sellers/New Releases + TikTok UK榜单 + eBay UK交叉验证 + 1688供应链核价，5条候选全部通过ABA关键词量化验证（PASS）。窗口为圣诞后至1月开年：聚焦新年收纳、Veganuary备餐、冬季防潮除虫三类真实趋势。新品4条、复扫1条。14天品类去重已核对（11-23以来线缆收纳/压缩袋/收纳架/密封条/挂钩夹等均已避开）。",
+  "insights": [
+    {
+      "keyword": "微波炉蒸蛋杯/煮蛋器",
+      "keyword_cn": "微波炉蒸蛋杯/煮蛋器",
+      "amazon_keyword": "microwave egg poacher silicone non stick",
+      "search_1688": "微波炉蒸蛋器 蒸蛋盒 煮蛋器",
+      "demand_signals": [
+        "ABA验证（keyword_validate.py 2026-12-07）：UK月搜索86,567次，为本轮最强信号，购买率7.59%，Top3点击集中度仅20%，品牌分散、新卖家有位置",
+        "Amazon UK Hot New Releases出现微波蛋杯类新品，Food&Wine 2026-12-02将dual cavity microwave egg poacher列为12月Amazon厨房新品推荐",
+        "TikTok UK餐备（meal prep）工具持续高热，煎蛋/蒸蛋类小工具为秋季以来高频种草品类（cooksmartpicks 2026-11-22）",
+        "1688义乌食品级塑料蒸蛋器¥1.3-1.8，义乌亿惠9.3万件成交、鸿盈1,506件成交，供应链成熟稳定"
+      ],
+      "trend_score": 88,
+      "trend_direction": "上升",
+      "reason": "月搜索86K是本轮最高，购买率7.59%高于多数厨房小件；Top3集中度仅20%说明没有垄断品牌，£7-10价格带适配轻小件。12月Food&Wine新品背书+1月Veganuary健康备餐窗口即将开启，现在测款正好赶上1月需求。",
+      "action": "027店首批20件空运试单，定价£7.99，1688搜\"微波炉蒸蛋器 蒸蛋盒\"选食品级PP款（约¥1.8/个），最晚12/18下单空运，赶1月初上架吃Veganuary流量。",
+      "competition": "低集中：Top3仅占20%点击；Amazon UK现多为无品牌白牌和亚马逊自营款，Review多在1千-4千区间，尚未出现Review过万的垄断链接，差异化靠造型（爱心/花朵模具）和2件装。",
+      "signal_scores": {
+        "trend": 88,
+        "gap": 82,
+        "profit": 85,
+        "final": 86,
+        "recommendation": "strong_buy",
+        "profit_window": "4-6周（1月Veganuary窗口）"
+      }
+    },
+    {
+      "keyword": "洗衣机洗鞋袋",
+      "keyword_cn": "洗衣机洗鞋袋/烘鞋袋",
+      "amazon_keyword": "washing machine shoe wash bag",
+      "search_1688": "洗衣机洗鞋袋 洗鞋袋 跨境",
+      "demand_signals": [
+        "FindNiche TikTok UK家居榜#2（数据截至2026-12-01）：洗衣机洗鞋袋7天订单4.56K，累计7.57K单/GMV £22.78K，是TikTok端真实购买信号",
+        "ABA验证（keyword_validate.py 2026-12-07）：UK月搜索1,361次，购买率7.81%，均价£8.99，完全落在我们价格带",
+        "1688义乌购跨境款洗鞋袋¥4.3-5.0（200件起，货号RT43），阳江/义乌工厂现货，48小时发货"
+      ],
+      "trend_score": 80,
+      "trend_direction": "上升",
+      "reason": "TikTok UK真实成交信号（7天4.56K单）+eBay UK同类需求交叉存在，非平台内假流量；ABA购买率7.81%偏高说明搜索用户下单意愿强。1月新年洗护换季是自然延续窗口。",
+      "action": "027店首批20件空运试单，定价£8.99，1688搜\"洗鞋袋 洗衣机\"选带拉链+挂绳款（约¥4.5/个），最晚12/18下单空运。",
+      "competition": "中等：TikTok端由低价无品牌主导（£3档），Amazon UK该词月搜1.4K、Top3点击集中度37%，竞争中等偏分散，差异化靠加厚网布和\"烘鞋+洗鞋两用\"卖点。",
+      "signal_scores": {
+        "trend": 80,
+        "gap": 78,
+        "profit": 82,
+        "final": 80,
+        "recommendation": "buy",
+        "profit_window": "4-8周"
+      }
+    },
+    {
+      "keyword": "果蝇诱捕器/粘捕板",
+      "keyword_cn": "果蝇诱捕器/室内粘捕板",
+      "amazon_keyword": "fruit fly traps indoor sticky boards",
+      "search_1688": "果蝇诱捕器 粘捕板 飞虫诱捕",
+      "demand_signals": [
+        "FindNiche TikTok UK家居榜#4（数据截至2026-12-01）：果蝇诱捕器7天订单3.2K，累计21.2K单/GMV £305.53K，冬季室内虫害治理是持续刚需",
+        "ABA验证（keyword_validate.py 2026-12-07）：UK月搜索13,198次，购买率7.41%，均价£9.99",
+        "Amazon UK家居大类Best Sellers中除潮除虫类消耗品长期在榜（ANSIO除湿剂51K评论），佐证冬季室内环境治理需求稳定"
+      ],
+      "trend_score": 76,
+      "trend_direction": "上升",
+      "reason": "TikTok 7天3.2K单+ABA月搜13K，双重验证；冬季英国室内高湿、厨余虫害问题加剧，1-2月是需求旺季起点。消耗型产品复购属性强，适合铺货测复购。",
+      "action": "027店首批20件空运试单，定价£8.99，1688搜\"果蝇诱捕器 粘捕板\"选纸质+胶板款（预估¥1.5-2/片，下单前需核价），最晚12/21下单空运，赶1月中旺季上架。",
+      "competition": "中等偏集中：Top3点击集中度56%，TikTok端有品牌款（Super Ninja等）占位，Amazon端Review多在数百到数千，需靠造型/张数差异化（6片装+厨房专用定位）。",
+      "signal_scores": {
+        "trend": 76,
+        "gap": 65,
+        "profit": 80,
+        "final": 75,
+        "recommendation": "buy",
+        "profit_window": "6-8周（1-2月旺季）"
+      }
+    },
+    {
+      "keyword": "煎锅防油溅挡板",
+      "keyword_cn": "煎锅防油溅挡板/折叠防溅网",
+      "amazon_keyword": "frying pan splatter screen foldable",
+      "search_1688": "防油溅挡板 折叠 防溅网 厨房",
+      "demand_signals": [
+        "ABA验证（keyword_validate.py 2026-12-07）：UK月搜索3,659次，购买率8.25%为本轮五候选最高，均价£8.48",
+        "eBay UK在售折叠防溅网£10.68且有成交，与Amazon UK热度交叉验证，属真实需求而非平台内流量（DropSync eBay UK周报 2026-12-04）",
+        "空气炸锅/煎炸场景在Amazon UK厨房工具榜持续高热，油控类配件是延伸消耗需求"
+      ],
+      "trend_score": 74,
+      "trend_direction": "上升",
+      "reason": "购买率8.25%为五候选最高，搜索用户下单意愿强；eBay与Amazon双平台交叉验证，排除假信号。冬季煎炸、炸物场景增多，作为厨房常备件需求稳定。",
+      "action": "027店首批20件空运试单，定价£8.49，1688搜\"防油溅挡板 折叠\"选不锈钢网+硅胶边款（预估¥3，下单前需核价），最晚12/21下单空运。",
+      "competition": "中等：Top3点击集中度34%，Amazon端多为无品牌白牌，Review在数百到数千，差异化靠可折叠收纳和大尺寸（26cm+）。",
+      "signal_scores": {
+        "trend": 74,
+        "gap": 70,
+        "profit": 78,
+        "final": 74,
+        "recommendation": "buy",
+        "profit_window": "4-6周"
+      }
+    },
+    {
+      "keyword": "空气炸锅纸垫",
+      "keyword_cn": "空气炸锅纸垫/烘焙纸垫",
+      "amazon_keyword": "air fryer paper liners square",
+      "search_1688": "空气炸锅纸垫 烘焙纸 垫",
+      "demand_signals": [
+        "Amazon UK小家电榜在售：150片纸垫£6.77/3,939评论、50片£6.99/9,084评论，多品牌长销在榜（2026-12-07抓取）",
+        "ABA验证（keyword_validate.py 2026-12-07）：UK月搜索3,093次，购买率7.63%，均价£7.99",
+        "TikTok UK厨房工具趋势中空气炸锅配件长期在\"值得买\"清单，属稳定复购型品类（cooksmartpicks 2026-11-22）"
+      ],
+      "trend_score": 70,
+      "trend_direction": "平稳",
+      "reason": "需求稳定且复购属性强，但纸垫是价格敏感消耗品，Amazon端已有Review近万的长销链接压价，新进者需靠规格差异化。作为本轮最低优先级的观察项，不急于铺货。",
+      "action": "watch：先不下单，007店观察一周竞品价格带，若差异化（悬浮式/异形）成立再以20件小批量测款，定价£7.99，1688搜\"空气炸锅纸垫\"（预估¥6/50片，下单前需核价）。",
+      "competition": "高：Top3点击集中度33%但头部链接Review达9,084（BYKITCHEN 50片£6.99）和3,939（150片£6.77），价格锚点低，新链接需强差异化才有利润。",
+      "signal_scores": {
+        "trend": 70,
+        "gap": 60,
+        "profit": 80,
+        "final": 70,
+        "recommendation": "watch",
+        "profit_window": "6-8周"
+      }
+    }
+  ],
+  "trend_forecast": "① 第5周（2027-01-04~01-10）新年开年收纳季：驱动事件为元旦后英国家庭\"新年大扫除+开年整理\"，1月是英国全年收纳需求最旺的月份，TikTok与Instagram上\"新一年整理\"内容集中爆发。品类方向：洗衣机清洁与洗护配件（洗鞋袋、烘鞋袋）、厨房小件收纳、抽屉内分隔小件。最晚空运下单死线12/14——按窗口开始日1/4倒推3周（空运10-15天+入仓上架≈3周），晚于12/14到仓即错过1月销售期，请死线前务必下单。② 第6周（01-11~01-17）Veganuary素食健康月：驱动事件为英国全年Veganuary素食挑战启动，健康轻食、备餐类内容在社交平台集中爆发。品类方向：微波炉蒸蛋杯、单人份备餐模具、果蔬处理小工具等健康餐配件，与本轮ABA月搜索86K、购买率7.59%的蒸蛋杯数据互相印证。最晚空运下单死线12/21，此时下单空运约1月初到仓，正好踩在需求启动期上架。③ 第7周（01-18~01-24）冬季防潮与室内虫害治理：驱动事件为英国冬季高湿+室内种植回潮，除湿与除虫消耗品进入复购周期。品类方向：可重复使用除湿袋、果蝇/小飞虫粘捕板等消耗型轻小件，运费友好、复购属性强，是典型的\"低价高频\"长销方向。最晚空运下单死线12/28，赶1月下旬到仓上架。④ 第8周（01-25~01-31）情人节前期备货与厨房焕新：驱动事件为2月14日情人节礼物搜索在1月底启动，同时开春厨房焕新开始预热。品类方向：轻量礼品化厨房小工具（防溅网、蒸蛋杯做礼盒化包装）、创意家居小件，瞄准送礼场景做组合装。最晚空运下单死线1/4，按空运10-15天推算，1/4前下单可在1月中旬前完成入仓，赶在2/14前上架销售。"
+}
