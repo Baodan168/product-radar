@@ -101,7 +101,8 @@ document.querySelector('.main-tabs').addEventListener('click', e => {
   curTab = t.dataset.tab;
   
   if (t.dataset.tab === 'festival') loadFestivalTab();   // 12-03: 首开时拉取外置片段
-  if (t.dataset.tab === 'snapshot') renderSnapshot();     // 12-08: 榜单快照板块
+  if (t.dataset.tab === 'snapshot') renderSnapshot();     // 12-08: 畅销榜单
+  if (t.dataset.tab === 'newreleases') renderNewReleases(); // 12-08: 新品榜单
   renderAll();
 });
 document.querySelector('.main-tab.active').style.background='var(--tc)';
@@ -326,45 +327,61 @@ function exportCSV(){
 
 
 // ===== 榜单快照趋势板块（2026-12-08） =====
+// 畅销榜/新品榜共用的快照卡片（2026-12-08）
+function snapCard(p, badge) {
+  const img = p.image_url
+    ? `<div class="pc-img"><img src="${safeUrl(p.image_url)}" alt="${esc(p.title)}" loading="lazy"/></div>`
+    : '<div class="pc-img"><div class="ph">📦</div></div>';
+  const url = p.asin ? `https://www.amazon.co.uk/dp/${p.asin}` : '#';
+  return `<div class="pc">
+    ${badge}
+    <div class="card-hd"><span class="src-badge">📊 快照</span><span class="rank-badge">#${p.rank || '-'}</span><span class="cat-badge">${esc(p.cat || '')}</span></div>
+    ${img}
+    <div class="pc-name"><a href="${safeUrl(url)}" target="_blank" rel="noopener noreferrer">${esc(p.title)}</a></div>
+    <div class="pc-meta"><span>ASIN ${p.asin || '-'}</span></div>
+  </div>`;
+}
+
+// 🏆 畅销榜单板块（bsr 渠道）
 function renderSnapshot() {
   const S = window.SNAP_ALL || {};
   const B = S.bsr || { new_entries: S.new_entries, streak_entries: S.streak_entries };  // 兼容旧扁平结构
-  const N = S.nr || {};
   const news = B.new_entries || [], streaks = B.streak_entries || [];
-  const nrNews = N.new_entries || [], nrStreaks = N.streak_entries || [];
   document.getElementById('snapDate').textContent = S.date ? `快照 ${S.date} · 对比 ${S.prev_date || '-'}` : '';
-  document.getElementById('snapCnt').textContent = news.length + streaks.length + nrNews.length + nrStreaks.length;
+  document.getElementById('snapCnt').textContent = news.length + streaks.length;
   document.getElementById('snapNewCnt').textContent = news.length;
   document.getElementById('snapStreakCnt').textContent = streaks.length;
-  document.getElementById('snapNewNrCnt').textContent = nrNews.length;
-  document.getElementById('snapStreakNrCnt').textContent = nrStreaks.length;
-  if (!news.length && !streaks.length && !nrNews.length && !nrStreaks.length) {
+  if (!news.length && !streaks.length) {
     document.getElementById('snapNewGrid').innerHTML = '';
     document.getElementById('snapStreakGrid').innerHTML = '';
-    document.getElementById('snapNewNrGrid').innerHTML = '';
-    document.getElementById('snapStreakNrGrid').innerHTML = '';
     document.getElementById('emptySnap').style.display = 'block';
-    document.getElementById('emptySnapMsg').textContent = S.note || '暂无榜单快照数据';
+    document.getElementById('emptySnapMsg').textContent = S.note || '暂无畅销榜快照数据';
     return;
   }
   document.getElementById('emptySnap').style.display = 'none';
-  const card = (p, badge) => {
-    const img = p.image_url
-      ? `<div class="pc-img"><img src="${safeUrl(p.image_url)}" alt="${esc(p.title)}" loading="lazy"/></div>`
-      : '<div class="pc-img"><div class="ph">📦</div></div>';
-    const url = p.asin ? `https://www.amazon.co.uk/dp/${p.asin}` : '#';
-    return `<div class="pc">
-      ${badge}
-      <div class="card-hd"><span class="src-badge">📊 快照</span><span class="rank-badge">#${p.rank || '-'}</span><span class="cat-badge">${esc(p.cat || '')}</span></div>
-      ${img}
-      <div class="pc-name"><a href="${safeUrl(url)}" target="_blank" rel="noopener noreferrer">${esc(p.title)}</a></div>
-      <div class="pc-meta"><span>ASIN ${p.asin || '-'}</span></div>
-    </div>`;
-  };
-  document.getElementById('snapNewGrid').innerHTML = news.map(p => card(p, '<span class="badge-new">🆕 新上榜</span>')).join('');
-  document.getElementById('snapStreakGrid').innerHTML = streaks.map(p => card(p, `<span class="badge-new">🔥 连续${p.streak || 2}天</span>`)).join('');
-  document.getElementById('snapNewNrGrid').innerHTML = nrNews.map(p => card(p, '<span class="badge-new">🆕 新品上榜</span>')).join('');
-  document.getElementById('snapStreakNrGrid').innerHTML = nrStreaks.map(p => card(p, `<span class="badge-new">🔥 连续${p.streak || 2}天</span>`)).join('');
+  document.getElementById('snapNewGrid').innerHTML = news.map(p => snapCard(p, '<span class="badge-new">🆕 新上榜</span>')).join('');
+  document.getElementById('snapStreakGrid').innerHTML = streaks.map(p => snapCard(p, `<span class="badge-new">🔥 连续${p.streak || 2}天</span>`)).join('');
+}
+
+// 🆕 新品榜单板块（new_releases 渠道）
+function renderNewReleases() {
+  const S = window.SNAP_ALL || {};
+  const N = S.nr || {};
+  const news = N.new_entries || [], streaks = N.streak_entries || [];
+  document.getElementById('nrDate').textContent = S.date ? `快照 ${S.date} · 对比 ${S.prev_date || '-'}` : '';
+  document.getElementById('nrCnt').textContent = news.length + streaks.length;
+  document.getElementById('nrNewCnt').textContent = news.length;
+  document.getElementById('nrStreakCnt').textContent = streaks.length;
+  if (!news.length && !streaks.length) {
+    document.getElementById('nrNewGrid').innerHTML = '';
+    document.getElementById('nrStreakGrid').innerHTML = '';
+    document.getElementById('emptyNr').style.display = 'block';
+    document.getElementById('emptyNrMsg').textContent = S.note || '暂无新品榜数据（新品榜今日首次采集，趋势从次日开始产出）';
+    return;
+  }
+  document.getElementById('emptyNr').style.display = 'none';
+  document.getElementById('nrNewGrid').innerHTML = news.map(p => snapCard(p, '<span class="badge-new">🆕 新品上榜</span>')).join('');
+  document.getElementById('nrStreakGrid').innerHTML = streaks.map(p => snapCard(p, `<span class="badge-new">🔥 连续${p.streak || 2}天</span>`)).join('');
 }
 
 // ===== Global Search =====
