@@ -78,15 +78,19 @@ def load_snapshots():
     return out
 
 
-def compute_streak(asin, snapshots, date):
-    """ASIN 截至 date 的连续上榜天数（含当日，按快照日倒序数）。"""
+def compute_streak(asin, snapshots, date, channel="categories"):
+    """ASIN 截至 date 的连续上榜天数（含当日，按快照日倒序数）。
+
+    channel="categories"=畅销榜(bsr)，"new_releases"=新品榜；两榜 streak 独立计算。
+    """
     streak = 0
     cur = date
     while True:
         snap = snapshots.get(cur.strftime("%Y-%m-%d"))
         if not snap:
             break
-        cats = {c: [it["asin"] for it in snap.get("categories", {}).get(c, [])] for c in snap.get("categories", {})}
+        ch = snap.get(channel, {})
+        cats = {c: [it["asin"] for it in ch.get(c, [])] for c in ch}
         if any(asin in v for v in cats.values()):
             streak += 1
             cur -= timedelta(days=1)
@@ -100,46 +104,56 @@ def main():
     today_str = today.strftime("%Y-%m-%d")
     SNAP_DIR.mkdir(parents=True, exist_ok=True)
 
-    # 只抓畅销榜（bsr）渠道
+    # 双渠道（2026-12-08）：畅销榜 bsr + 新品榜 new_releases，白名单类目对齐
     # 白名单 8 个核心类目（对齐发现轮换表），避免全量抓触发反爬/超时
     PRIORITY_CATS = ['Kitchen|bsr', 'Garden|bsr', 'DIY|bsr', 'Sports|bsr', 'Cleaning|bsr', 'Office|bsr', 'Pets|bsr', 'Crafts|bsr']
-    cats_to_fetch = {k: v for k, v in AMAZON_URLS.items() if k in PRIORITY_CATS}
-    snapshot = {"date": today_str, "fetched_at": today.isoformat(timespec="seconds"), "categories": {}}
-    print(f"📸 UK 榜单快照 {today_str}（{len(cats_to_fetch)} 个类目）...")
+    bsr_cats = {k: v for k, v in AMAZON_URLS.items() if k in PRIORITY_CATS}
+    nr_keys = {k.replace("|bsr", "|new_releases") for k in PRIORITY_CATS}
+    nr_cats = {k: v for k, v in AMAZON_URLS.items() if k in nr_keys}
+    channels = [("categories", "畅销榜", bsr_cats), ("new_releases", "新品榜", nr_cats)]
+    snapshot = {"date": today_str, "fetched_at": today.isoformat(timespec="seconds"),
+                "categories": {}, "new_releases": {}}
+    n_pages = len(bsr_cats) + len(nr_cats)
+    print(f"📸 UK 榜单快照 {today_str}（{len(bsr_cats)}+{len(nr_cats)} 个类目页，双渠道）...")
     import time, random
-    # 2026-12-07: 间隔加大+随机抖动（Amazon 限流按短窗口频率触发），重试 20-30s、类目间 25-45s
-    deadline = time.time() + 480
-    for key, url in cats_to_fetch.items():
-        if time.time() > deadline:
-            print(f"  ⏱️ 时间预算用尽，剩余类目次日补：{len(cats_to_fetch) - len(snapshot['categories'])} 个")
-            break
-        cat = key.split("|")[0]
-        items = []
-        # curl_cffi 对 DE 榜单页被拦率高（文档实测 5/6），每个类目最多 3 次尝试，
-        # 尝试间隔 8s 拉开节奏，类目间 3s——低频日频不触发升级封锁
-        for attempt in range(2):
-            html = _cloakbrowser_fetch(url)
-            if html:
-                items = parse_bestsellers(html)
-                if items:
-                    break
-            if attempt < 1:
-                time.sleep(random.uniform(20, 30))
-        snapshot["categories"][cat] = [{"rank": r, "asin": a, "title": t, "image_url": i} for r, a, t, i in items]
-        if items:
-            print(f"  ✅ {cat}: {len(items)} 个 ASIN")
-        else:
-            print(f"  ⚠️ {cat}: 2 次尝试均失败（反爬/网络），次日重试")
-        time.sleep(random.uniform(25, 45))
+    # 2026-12-07: 间隔加大+随机抖动（Amazon 限流按短窗口频率触发），重试 20-30s、类目间 25-45s。
+    # 2026-12-08 页数翻倍（bsr+nr），deadline 480→840s，仍留足发现任务前窗口
+    deadline = time.time() + 840
+    _done = 0
+    for snap_key, label, cats in channels:
+        print(f"--- {label} ---")
+        for key, url in cats.items():
+            if time.time() > deadline:
+                print(f"  ⏱️ 时间预算用尽，剩余类目次日补（已完成 {_done}/{n_pages}）")
+                break
+            cat = key.split("|")[0]
+            items = []
+            # 每个类目最多 2 次尝试，尝试间隔 20-30s 随机，类目间 25-45s 随机
+            for attempt in range(2):
+                html = _cloakbrowser_fetch(url)
+                if html:
+                    items = parse_bestsellers(html)
+                    if items:
+                        break
+                if attempt < 1:
+                    time.sleep(random.uniform(20, 30))
+            snapshot[snap_key][cat] = [{"rank": r, "asin": a, "title": t, "image_url": i} for r, a, t, i in items]
+            _done += 1
+            if items:
+                print(f"  ✅ [{label}] {cat}: {len(items)} 个 ASIN")
+            else:
+                print(f"  ⚠️ [{label}] {cat}: 2 次尝试均失败（反爬/网络），次日重试")
+            time.sleep(random.uniform(25, 45))
 
     fn = SNAP_DIR / f"{today_str}.json"
     fn.write_text(json.dumps(snapshot, ensure_ascii=False), encoding="utf-8")
     print(f"✅ 快照已保存: {fn}")
 
-    # Diff：与最近一个历史快照比较
+    # Diff：与最近一个历史快照比较（bsr + nr 双渠道）
     snapshots = load_snapshots()
     prev_dates = sorted(d for d in snapshots if d < today_str)
-    digest = {"date": today_str, "prev_date": prev_dates[-1] if prev_dates else None, "new_entries": {}, "streak_top": []}
+    digest = {"date": today_str, "prev_date": prev_dates[-1] if prev_dates else None,
+              "new_entries": {}, "streak_top": [], "new_entries_nr": {}, "streak_top_nr": []}
 
     if prev_dates:
         prev = snapshots[prev_dates[-1]]
@@ -153,11 +167,28 @@ def main():
         all_items = [(cat, it) for cat, items in snapshot["categories"].items() for it in items]
         streaks = []
         for cat, it in all_items:
-            s = compute_streak(it["asin"], snapshots, today)
+            s = compute_streak(it["asin"], snapshots, today, channel="categories")
             if s >= 2:
                 streaks.append({"asin": it["asin"], "title": it["title"], "cat": cat, "streak": s})
         streaks.sort(key=lambda x: (-x["streak"], x["cat"]))
         digest["streak_top"] = streaks[:30]
+
+        # 新品榜渠道 diff（2026-12-08 加；历史快照无 new_releases 键 → 首日全为新上榜，自然爬坡）
+        for cat, items in snapshot["new_releases"].items():
+            prev_asins = {it["asin"] for it in prev.get("new_releases", {}).get(cat, [])}
+            new_items = [it for it in items if it["asin"] not in prev_asins]
+            if new_items:
+                digest["new_entries_nr"][cat] = [
+                    {"asin": it["asin"], "title": it["title"]} for it in new_items[:15]
+                ]
+        all_nr = [(cat, it) for cat, items in snapshot["new_releases"].items() for it in items]
+        streaks_nr = []
+        for cat, it in all_nr:
+            s = compute_streak(it["asin"], snapshots, today, channel="new_releases")
+            if s >= 2:
+                streaks_nr.append({"asin": it["asin"], "title": it["title"], "cat": cat, "streak": s})
+        streaks_nr.sort(key=lambda x: (-x["streak"], x["cat"]))
+        digest["streak_top_nr"] = streaks_nr[:30]
     else:
         digest["note"] = "首次快照，无历史 diff（次日开始产出趋势）"
 
@@ -173,6 +204,15 @@ def main():
     if digest.get("streak_top"):
         print("连续上榜≥2天（真实趋势候选）：")
         for it in digest["streak_top"][:10]:
+            print(f"  {it['streak']}天 [{it['cat']}] {it['asin']} {it['title'][:50]}")
+    if digest.get("new_entries_nr"):
+        print("新品榜-新上榜：")
+        for cat, items in digest["new_entries_nr"].items():
+            for it in items[:3]:
+                print(f"  [{cat}] {it['asin']} {it['title'][:50]}")
+    if digest.get("streak_top_nr"):
+        print("新品榜-连续上榜≥2天：")
+        for it in digest["streak_top_nr"][:5]:
             print(f"  {it['streak']}天 [{it['cat']}] {it['asin']} {it['title'][:50]}")
     if digest.get("note"):
         print(digest["note"])

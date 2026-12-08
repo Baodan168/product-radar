@@ -328,22 +328,26 @@ function exportCSV(){
 // ===== 榜单快照趋势板块（2026-12-08） =====
 function renderSnapshot() {
   const S = window.SNAP_ALL || {};
-  const elNew = document.getElementById('snapNewGrid');
-  const elStreak = document.getElementById('snapStreakGrid');
-  const empty = document.getElementById('emptySnap');
-  const msg = document.getElementById('emptySnapMsg');
+  const B = S.bsr || { new_entries: S.new_entries, streak_entries: S.streak_entries };  // 兼容旧扁平结构
+  const N = S.nr || {};
+  const news = B.new_entries || [], streaks = B.streak_entries || [];
+  const nrNews = N.new_entries || [], nrStreaks = N.streak_entries || [];
   document.getElementById('snapDate').textContent = S.date ? `快照 ${S.date} · 对比 ${S.prev_date || '-'}` : '';
-  const news = S.new_entries || [], streaks = S.streak_entries || [];
-  document.getElementById('snapCnt').textContent = news.length + streaks.length;
+  document.getElementById('snapCnt').textContent = news.length + streaks.length + nrNews.length + nrStreaks.length;
   document.getElementById('snapNewCnt').textContent = news.length;
   document.getElementById('snapStreakCnt').textContent = streaks.length;
-  if (!news.length && !streaks.length) {
-    elNew.innerHTML = ''; elStreak.innerHTML = '';
-    empty.style.display = 'block';
-    msg.textContent = S.note || '暂无榜单快照数据';
+  document.getElementById('snapNewNrCnt').textContent = nrNews.length;
+  document.getElementById('snapStreakNrCnt').textContent = nrStreaks.length;
+  if (!news.length && !streaks.length && !nrNews.length && !nrStreaks.length) {
+    document.getElementById('snapNewGrid').innerHTML = '';
+    document.getElementById('snapStreakGrid').innerHTML = '';
+    document.getElementById('snapNewNrGrid').innerHTML = '';
+    document.getElementById('snapStreakNrGrid').innerHTML = '';
+    document.getElementById('emptySnap').style.display = 'block';
+    document.getElementById('emptySnapMsg').textContent = S.note || '暂无榜单快照数据';
     return;
   }
-  empty.style.display = 'none';
+  document.getElementById('emptySnap').style.display = 'none';
   const card = (p, badge) => {
     const img = p.image_url
       ? `<div class="pc-img"><img src="${safeUrl(p.image_url)}" alt="${esc(p.title)}" loading="lazy"/></div>`
@@ -357,8 +361,10 @@ function renderSnapshot() {
       <div class="pc-meta"><span>ASIN ${p.asin || '-'}</span></div>
     </div>`;
   };
-  elNew.innerHTML = news.map(p => card(p, '<span class="badge-new">🆕 新上榜</span>')).join('');
-  elStreak.innerHTML = streaks.map(p => card(p, `<span class="badge-new">🔥 连续${p.streak || 2}天</span>`)).join('');
+  document.getElementById('snapNewGrid').innerHTML = news.map(p => card(p, '<span class="badge-new">🆕 新上榜</span>')).join('');
+  document.getElementById('snapStreakGrid').innerHTML = streaks.map(p => card(p, `<span class="badge-new">🔥 连续${p.streak || 2}天</span>`)).join('');
+  document.getElementById('snapNewNrGrid').innerHTML = nrNews.map(p => card(p, '<span class="badge-new">🆕 新品上榜</span>')).join('');
+  document.getElementById('snapStreakNrGrid').innerHTML = nrStreaks.map(p => card(p, `<span class="badge-new">🔥 连续${p.streak || 2}天</span>`)).join('');
 }
 
 // ===== Global Search =====

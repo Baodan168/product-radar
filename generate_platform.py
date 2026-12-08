@@ -135,10 +135,10 @@ def load_all_discovery():
 
 
 def load_snapshot_trends():
-    """加载榜单快照趋势板块数据（2026-12-08）。
+    """加载榜单快照趋势板块数据（2026-12-08，双渠道 bsr+nr）。
 
-    来源：data/bestseller_snapshots/trend_digest.json（新上榜+连续上榜）
-    主图从最新快照 JSON 按 (类目,ASIN) 映射，快照页抓取时已顺带提取。
+    来源：data/bestseller_snapshots/trend_digest.json
+    主图/排名从最新快照 JSON 按 (渠道,类目,ASIN) 映射。
     """
     snap_dir = BASE / 'data' / 'bestseller_snapshots'
     digest_file = snap_dir / 'trend_digest.json'
@@ -148,7 +148,7 @@ def load_snapshot_trends():
         digest = json.loads(digest_file.read_text(encoding='utf-8'))
     except Exception:
         return {}
-    # 最新快照：建 (cat, asin) -> (image_url, rank) 映射
+    # 最新快照：建 (渠道, cat, asin) -> (image_url, rank) 映射
     img_map, rank_map = {}, {}
     for f in sorted(snap_dir.glob('202*-*-*.json'), reverse=True):
         if f.name == 'trend_digest.json':
@@ -156,38 +156,44 @@ def load_snapshot_trends():
         try:
             latest = json.loads(f.read_text(encoding='utf-8'))
             if latest.get('date'):
-                for cat, items in latest.get('categories', {}).items():
-                    for it in items:
-                        img_map[(cat, it.get('asin'))] = it.get('image_url', '')
-                        rank_map[(cat, it.get('asin'))] = it.get('rank', 0)
+                for ch_key in ('categories', 'new_releases'):
+                    for cat, items in latest.get(ch_key, {}).items():
+                        for it in items:
+                            img_map[(ch_key, cat, it.get('asin'))] = it.get('image_url', '')
+                            rank_map[(ch_key, cat, it.get('asin'))] = it.get('rank', 0)
                 break
         except Exception:
             continue
 
-    def _mk_entries(entries):
+    def _mk_entries(entries, ch_key):
         out = []
         for cat, items in (entries or {}).items():
             for it in items:
                 out.append({
                     'cat': cat,
-                    'rank': rank_map.get((cat, it.get('asin')), it.get('rank', 0)),
+                    'rank': rank_map.get((ch_key, cat, it.get('asin')), 0),
                     'asin': it.get('asin', ''),
                     'title': it.get('title', ''),
-                    'image_url': img_map.get((cat, it.get('asin')), ''),
+                    'image_url': img_map.get((ch_key, cat, it.get('asin')), ''),
                 })
         return out
 
+    def _mk_streak(items, ch_key):
+        return [{**it,
+                 'image_url': img_map.get((ch_key, it.get('cat'), it.get('asin')), ''),
+                 'rank': rank_map.get((ch_key, it.get('cat'), it.get('asin')), 0)}
+                for it in (items or [])]
+
     return {
         'date': digest.get('date', ''),
-        'prev_date': digest.get('prev_date', ''),
-        'stats': digest.get('stats', {}),
+        'prev_date': digest.get('prev_date') or '',
         'note': digest.get('note', ''),
-        'new_entries': _mk_entries(digest.get('new_entries')),
-        'streak_entries': [{**it,
-                            'image_url': img_map.get((it.get('cat'), it.get('asin')), ''),
-                            'rank': rank_map.get((it.get('cat'), it.get('asin')), 0)}
-                           for it in digest.get('streak_top', [])],
+        'bsr': {'new_entries': _mk_entries(digest.get('new_entries'), 'categories'),
+                'streak_entries': _mk_streak(digest.get('streak_top'), 'categories')},
+        'nr': {'new_entries': _mk_entries(digest.get('new_entries_nr'), 'new_releases'),
+               'streak_entries': _mk_streak(digest.get('streak_top_nr'), 'new_releases')},
     }
+
 
 def _extract_forecast_text(forecast):
     """统一 trend_forecast 输出为字符串。

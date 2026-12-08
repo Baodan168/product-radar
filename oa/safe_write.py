@@ -28,6 +28,9 @@ def _record_count(data):
                 for k in ('insights', 'products'):
                     if isinstance(v.get(k), list):
                         total += len(v[k])
+                # 快照板块双渠道结构（2026-12-08）：SNAP_ALL = {bsr: {new_entries, streak_entries}, nr: {...}}
+                if 'new_entries' in v or 'streak_entries' in v:
+                    total += len(v.get('new_entries') or []) + len(v.get('streak_entries') or [])
             elif isinstance(v, list):
                 total += len(v)
         return total or len(data)
