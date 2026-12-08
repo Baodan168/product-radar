@@ -1,0 +1,2162 @@
+{
+  "scan_date": "2026-12-08",
+  "scan_time": "08:50",
+  "scan_ts": "2026-12-08_0850",
+  "stats": {
+    "total_scanned": 227,
+    "passed_filter": 12,
+    "rejected": 204,
+    "channels": {
+      "multi_source": 12,
+      "keyword_search": 12,
+      "youtube_review": 12,
+      "etsy_trending": 12,
+      "hotukdeals": 12,
+      "temu_trending": 12,
+      "tiktok_verified": 12,
+      "google_trends": 9,
+      "event_product": 2
+    },
+    "detail_reject": {
+      "重量超标": 10,
+      "尺寸超标": 2
+    },
+    "theme_trimmed": [
+      {
+        "asin": "B01MSH6R7J",
+        "name": "Scottish Bagpipe Santa Decoration"
+      },
+      {
+        "asin": "B01I1OVONS",
+        "name": "Print4U Scotland Scottish Perfect BBQ Cooking Funny Novelty Apron"
+      },
+      {
+        "asin": "B089HZJ79F",
+        "name": "Get Tae Fuck: Scottish Swear Word Colouring Book for Adults: Funny and Rude Insults from Scotland"
+      },
+      {
+        "asin": "B0CD85GK6C",
+        "name": "The Dragons Den 4ft Length (48\" // 122cm) Traditonal Scottish Burns Night Hogmanay Tartan Sash"
+      },
+      {
+        "asin": "B0DSJJMP42",
+        "name": "Strength & Honour Scotland Beanie Hat with Pom Pom - Scottish Unisex Adult Rugby Football Soft Touch Super Warm Supporte"
+      },
+      {
+        "asin": "B06XPDVMGP",
+        "name": "Vagabond Bags Harris Tweed Check Cosmetic Toiletry Bag, 16 cm, Mid Blue"
+      },
+      {
+        "asin": "B09JWJZ26L",
+        "name": "Chuangdi 6.56 Yard Buffalo Tartan Plaid Wired Ribbon, Red Black, 2.5 Inch | Wired Edge, Fabric Ribbon Roll, for Bows Wre"
+      },
+      {
+        "asin": "B0G2BWWCBX",
+        "name": "ZUIMEIHQH Scarf for Women UK, Tartan Scarf Winter Warm Soft Stylish Long Cashmere Feel Plaid Scarves for Men and Women C"
+      }
+    ],
+    "trend_categories": {
+      "garden": 100,
+      "office": 100,
+      "pets": 100,
+      "phone": 100,
+      "kitchen": 98,
+      "lighting": 97
+    },
+    "supply_demand": {
+      "sports": {
+        "ratio": 10.8,
+        "demand": 66,
+        "supply": 439,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "lighting": {
+        "ratio": 8.2,
+        "demand": 97,
+        "supply": 139856,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "kitchen": {
+        "ratio": 0,
+        "demand": 98,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "garden": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "bathroom": {
+        "ratio": 0,
+        "demand": 67,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "cleaning": {
+        "ratio": 0,
+        "demand": 64,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "car": {
+        "ratio": 0,
+        "demand": 61,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "office": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      }
+    },
+    "divergences": {
+      "kitchen": {
+        "current_heat": 100,
+        "previous_heat": 98,
+        "heat_change_pct": 2.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-07_0850",
+          "2026-12-07_1710"
+        ]
+      },
+      "car": {
+        "current_heat": 73,
+        "previous_heat": 53,
+        "heat_change_pct": 37.7,
+        "direction": "rising",
+        "dates": [
+          "2026-12-07_0850",
+          "2026-12-07_1710"
+        ]
+      },
+      "lighting": {
+        "current_heat": 100,
+        "previous_heat": 100,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-07_0850",
+          "2026-12-07_1710"
+        ]
+      },
+      "pets": {
+        "current_heat": 89,
+        "previous_heat": 77,
+        "heat_change_pct": 15.6,
+        "direction": "stable",
+        "dates": [
+          "2026-12-07_0850",
+          "2026-12-07_1710"
+        ]
+      },
+      "beauty": {
+        "current_heat": 68,
+        "previous_heat": 21,
+        "heat_change_pct": 223.8,
+        "direction": "rising",
+        "dates": [
+          "2026-12-07_0850",
+          "2026-12-07_1710"
+        ]
+      },
+      "cleaning": {
+        "current_heat": 32,
+        "previous_heat": 32,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-07_0850",
+          "2026-12-07_1710"
+        ]
+      },
+      "crafts": {
+        "current_heat": 100,
+        "previous_heat": 100,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-07_0850",
+          "2026-12-07_1710"
+        ]
+      },
+      "seasonal": {
+        "current_heat": 100,
+        "previous_heat": 98,
+        "heat_change_pct": 2.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-07_0850",
+          "2026-12-07_1710"
+        ]
+      },
+      "office": {
+        "current_heat": 78,
+        "previous_heat": 69,
+        "heat_change_pct": 13.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-07_0850",
+          "2026-12-07_1710"
+        ]
+      },
+      "kitchen_gadgets": {
+        "current_heat": 5,
+        "previous_heat": 12,
+        "heat_change_pct": -58.3,
+        "direction": "falling",
+        "dates": [
+          "2026-12-07_0850",
+          "2026-12-07_1710"
+        ]
+      },
+      "phone": {
+        "current_heat": 100,
+        "previous_heat": 82,
+        "heat_change_pct": 22.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-07_0850",
+          "2026-12-07_1710"
+        ]
+      },
+      "travel": {
+        "current_heat": 36,
+        "previous_heat": 8,
+        "heat_change_pct": 350.0,
+        "direction": "rising",
+        "dates": [
+          "2026-12-07_0850",
+          "2026-12-07_1710"
+        ]
+      },
+      "eco": {
+        "current_heat": 73,
+        "previous_heat": 61,
+        "heat_change_pct": 19.7,
+        "direction": "stable",
+        "dates": [
+          "2026-12-07_0850",
+          "2026-12-07_1710"
+        ]
+      },
+      "sports": {
+        "current_heat": 31,
+        "previous_heat": 27,
+        "heat_change_pct": 14.8,
+        "direction": "stable",
+        "dates": [
+          "2026-12-07_0850",
+          "2026-12-07_1710"
+        ]
+      },
+      "bedding": {
+        "current_heat": 47,
+        "previous_heat": 53,
+        "heat_change_pct": -11.3,
+        "direction": "stable",
+        "dates": [
+          "2026-12-07_0850",
+          "2026-12-07_1710"
+        ]
+      },
+      "home decor": {
+        "current_heat": 73,
+        "previous_heat": 61,
+        "heat_change_pct": 19.7,
+        "direction": "stable",
+        "dates": [
+          "2026-12-07_0850",
+          "2026-12-07_1710"
+        ]
+      },
+      "storage": {
+        "current_heat": 41,
+        "previous_heat": 48,
+        "heat_change_pct": -14.6,
+        "direction": "stable",
+        "dates": [
+          "2026-12-07_0850",
+          "2026-12-07_1710"
+        ]
+      },
+      "garden": {
+        "current_heat": 78,
+        "previous_heat": 65,
+        "heat_change_pct": 20.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-07_0850",
+          "2026-12-07_1710"
+        ]
+      },
+      "baby": {
+        "current_heat": 5,
+        "previous_heat": 32,
+        "heat_change_pct": -84.4,
+        "direction": "falling",
+        "dates": [
+          "2026-12-07_0850",
+          "2026-12-07_1710"
+        ]
+      }
+    },
+    "gap_opportunities": 18
+  },
+  "products": [
+    {
+      "asin": "B0H4VKFGDM",
+      "name": "LEKMBBY Highland Cow Gifts Fluffy Socks Womens, 6 Pairs Cosy Bed Socks | Soft Warm Fuzzy Socks | Ladies Thick Winter The",
+      "price": 6.66,
+      "reviews": 14,
+      "rating": 4.4,
+      "rank": 22,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "14 reviews, 4.4★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0H4VKFGDM",
+      "image_url": "https://m.media-amazon.com/images/I/710OCPYnVZL._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "scottish gift",
+      "festival_event": "彭斯之夜",
+      "festival_icon": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+      "festival_deadline": "2026-12-09",
+      "is_event": false,
+      "sources": [
+        "📅 彭斯之夜",
+        "Google趋势",
+        "Reddit需求",
+        "Etsy趋势",
+        "HotUKDeals热帖",
+        "TikTok趋势",
+        "Temu热销",
+        "YouTube种草"
+      ],
+      "google_trend": "rising",
+      "profit_margin": 0.224,
+      "net_profit": 1.49,
+      "cost_breakdown": {
+        "vat": 1.11,
+        "commission": 1.0,
+        "fba": 1.46,
+        "ads": 0.67,
+        "returns": 0.13,
+        "sourcing": 0.8,
+        "total_cost": 5.17
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "Google",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube",
+        "Reddit"
+      ],
+      "internal_sources": [],
+      "score": 161,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "📊 Google↑": 15,
+        "💬 Reddit": 5,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(pets)": 23,
+        "🌊 蓝海": 15,
+        "❓ 品类存疑": -5,
+        "🌴 当季(winter)": 10,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-08",
+      "is_multi": true,
+      "channel_tags": [
+        "multi_source",
+        "keyword_search",
+        "youtube_review",
+        "etsy_trending",
+        "hotukdeals",
+        "temu_trending",
+        "tiktok_verified",
+        "google_trends"
+      ]
+    },
+    {
+      "asin": "B0F5WJ5DBM",
+      "name": "Live Like Someone Left The Gate Open Vintage Highland Cow Wall Decor for Home Farm Fence Kitchen Bathroom Bar 8x8 Inch R",
+      "price": 7.49,
+      "reviews": 61,
+      "rating": 4.7,
+      "rank": 33,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "61 reviews, 4.7★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0F5WJ5DBM",
+      "image_url": "https://m.media-amazon.com/images/I/71tYTiRD8QL._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "scottish decor",
+      "festival_event": "彭斯之夜",
+      "festival_icon": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+      "festival_deadline": "2026-12-09",
+      "is_event": false,
+      "sources": [
+        "📅 彭斯之夜",
+        "TikTok趋势",
+        "Google趋势",
+        "Etsy趋势",
+        "HotUKDeals热帖",
+        "Temu热销",
+        "YouTube种草"
+      ],
+      "google_trend": "rising",
+      "profit_margin": 0.261,
+      "net_profit": 1.96,
+      "cost_breakdown": {
+        "vat": 1.25,
+        "commission": 1.12,
+        "fba": 1.46,
+        "ads": 0.75,
+        "returns": 0.15,
+        "sourcing": 0.8,
+        "total_cost": 5.53
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "Google",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 155,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "📊 Google↑": 15,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(kitchen)": 23,
+        "🟡 中等竞争": 5,
+        "⭐ 高评分": 5,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "🌴 当季(winter)": 10,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-08",
+      "is_multi": true,
+      "channel_tags": [
+        "multi_source",
+        "keyword_search",
+        "youtube_review",
+        "etsy_trending",
+        "hotukdeals",
+        "temu_trending",
+        "tiktok_verified",
+        "google_trends"
+      ]
+    },
+    {
+      "asin": "B0GWDC5XB7",
+      "name": "Scotland Flag and Scottish Flag 2-Pack Set, Large 3x5ft Saltire Flag for Outdoor Events and Indoor Decor, Durable Polyes",
+      "price": 7.99,
+      "reviews": 10,
+      "rating": 5.0,
+      "rank": 35,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "10 reviews, 5.0★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0GWDC5XB7",
+      "image_url": "https://m.media-amazon.com/images/I/61kTn54ZWqL._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "scottish decor",
+      "festival_event": "彭斯之夜",
+      "festival_icon": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+      "festival_deadline": "2026-12-09",
+      "is_event": false,
+      "sources": [
+        "📅 彭斯之夜",
+        "TikTok趋势",
+        "Google趋势",
+        "Reddit需求",
+        "Etsy趋势",
+        "HotUKDeals热帖",
+        "Temu热销",
+        "YouTube种草"
+      ],
+      "google_trend": "rising",
+      "profit_margin": 0.28,
+      "net_profit": 2.24,
+      "cost_breakdown": {
+        "vat": 1.33,
+        "commission": 1.2,
+        "fba": 1.46,
+        "ads": 0.8,
+        "returns": 0.16,
+        "sourcing": 0.8,
+        "total_cost": 5.75
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "Google",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube",
+        "Reddit"
+      ],
+      "internal_sources": [],
+      "score": 160,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "📊 Google↑": 15,
+        "💬 Reddit": 5,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(garden)": 23,
+        "🌊 蓝海": 15,
+        "⭐ 高评分": 5,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "🌴 当季(winter)": 10,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10
+      },
+      "stars": 5,
+      "is_new": false,
+      "first_seen": "2026-12-02",
+      "is_multi": true,
+      "channel_tags": [
+        "multi_source",
+        "keyword_search",
+        "youtube_review",
+        "etsy_trending",
+        "hotukdeals",
+        "temu_trending",
+        "tiktok_verified",
+        "google_trends"
+      ]
+    },
+    {
+      "asin": "B0FMJB8TNP",
+      "name": "Xmas Eve Box Fillers,Highland Cow Gifts Handmade Mini Scottish Coo Crochet | Christmas Party Bag Fillers, Emotional Supp",
+      "price": 6.62,
+      "reviews": 29,
+      "rating": 4.8,
+      "rank": 31,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "29 reviews, 4.8★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0FMJB8TNP",
+      "image_url": "https://m.media-amazon.com/images/I/81uxkV6sgGL._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "scottish gift",
+      "festival_event": "彭斯之夜",
+      "festival_icon": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+      "festival_deadline": "2026-12-09",
+      "is_event": true,
+      "sources": [
+        "📅 彭斯之夜",
+        "Google趋势",
+        "Reddit需求",
+        "Etsy趋势",
+        "HotUKDeals热帖",
+        "TikTok趋势",
+        "Temu热销",
+        "YouTube种草"
+      ],
+      "google_trend": "rising",
+      "profit_margin": 0.222,
+      "net_profit": 1.47,
+      "cost_breakdown": {
+        "vat": 1.11,
+        "commission": 0.99,
+        "fba": 1.46,
+        "ads": 0.66,
+        "returns": 0.13,
+        "sourcing": 0.8,
+        "total_cost": 5.15
+      },
+      "off_season": false,
+      "verify_status": "verified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "Google",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube",
+        "Reddit"
+      ],
+      "internal_sources": [],
+      "score": 151,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "📊 Google↑": 15,
+        "💬 Reddit": 5,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(storage)": 23,
+        "🟢 低竞争": 10,
+        "⭐ 高评分": 5,
+        "❓ 品类存疑": -5,
+        "🌴 当季(winter)": 10,
+        "⚠️ 品类过密": -10,
+        "🎯 事件过密": -8
+      },
+      "stars": 5,
+      "is_new": false,
+      "first_seen": "2026-12-05",
+      "is_multi": true,
+      "channel_tags": [
+        "multi_source",
+        "event_product",
+        "keyword_search",
+        "youtube_review",
+        "etsy_trending",
+        "hotukdeals",
+        "temu_trending",
+        "tiktok_verified",
+        "google_trends"
+      ]
+    },
+    {
+      "asin": "B0H9M94MJ3",
+      "name": "Artmag Plaid Cushion Covers 40x40cm Set of 2 Scottish Tartan Vintage Farmhouse Rustic Cushion Case Pillow Covers for Win",
+      "price": 9.99,
+      "reviews": 26,
+      "rating": 4.2,
+      "rank": 44,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "26 reviews, 4.2★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0H9M94MJ3",
+      "image_url": "https://m.media-amazon.com/images/I/812IhXE+f9L._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "scottish decor",
+      "festival_event": "彭斯之夜",
+      "festival_icon": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+      "festival_deadline": "2026-12-09",
+      "is_event": false,
+      "sources": [
+        "📅 彭斯之夜",
+        "Google趋势",
+        "Etsy趋势",
+        "HotUKDeals热帖",
+        "TikTok趋势",
+        "Temu热销",
+        "YouTube种草"
+      ],
+      "google_trend": "rising",
+      "profit_margin": 0.337,
+      "net_profit": 3.36,
+      "cost_breakdown": {
+        "vat": 1.67,
+        "commission": 1.5,
+        "fba": 1.46,
+        "ads": 1.0,
+        "returns": 0.2,
+        "sourcing": 0.8,
+        "total_cost": 6.63
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "Google",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 149,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "📊 Google↑": 15,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(crafts)": 23,
+        "🟢 低竞争": 10,
+        "💰 高利润": 8,
+        "❓ 品类存疑": -5,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-08",
+      "is_multi": true,
+      "channel_tags": [
+        "multi_source",
+        "keyword_search",
+        "youtube_review",
+        "etsy_trending",
+        "hotukdeals",
+        "temu_trending",
+        "tiktok_verified",
+        "google_trends"
+      ]
+    },
+    {
+      "asin": "B0DP81BV2H",
+      "name": "2-Pack Strong and Durable Shoe Laundry Bag for Washing Machine, Zippered & Reusable Mesh Cleaning Bags, Protects All Sho",
+      "price": 10.92,
+      "reviews": 142,
+      "rating": 4.3,
+      "rank": 38,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "142 reviews, 4.3★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0DP81BV2H",
+      "image_url": "https://m.media-amazon.com/images/I/71-byOAUSRL._AC_UL320_.jpg",
+      "keyword_source": "discovery",
+      "matched_keyword": "washing machine shoe wash bag",
+      "sources": [
+        "趋势发现",
+        "TikTok趋势",
+        "Google趋势",
+        "Reddit需求",
+        "Etsy趋势",
+        "HotUKDeals热帖",
+        "Temu热销",
+        "YouTube种草"
+      ],
+      "google_trend": "rising",
+      "profit_margin": 0.356,
+      "net_profit": 3.89,
+      "cost_breakdown": {
+        "vat": 1.82,
+        "commission": 1.64,
+        "fba": 1.46,
+        "ads": 1.09,
+        "returns": 0.22,
+        "sourcing": 0.8,
+        "total_cost": 7.03
+      },
+      "off_season": false,
+      "verify_status": "verified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "Google",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube",
+        "Reddit"
+      ],
+      "internal_sources": [],
+      "score": 146,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "📊 Google↑": 15,
+        "💬 Reddit": 5,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "📈 趋势(cleaning)": 8,
+        "🟡 中等竞争": 5,
+        "💰 超高利润": 12,
+        "❓ 品类存疑": -5,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-08",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "multi_source",
+        "keyword_search",
+        "youtube_review",
+        "etsy_trending",
+        "hotukdeals",
+        "temu_trending",
+        "tiktok_verified",
+        "google_trends"
+      ]
+    },
+    {
+      "asin": "B0HKYD7FJF",
+      "name": "AZTOO 2Pcs Shoe Trainer Washing Machine Bag, 40x20cm Mesh Design Reusable Shoe Washing Bag with Secure Zipper for Sneake",
+      "price": 7.64,
+      "reviews": 28,
+      "rating": 4.3,
+      "rank": 24,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "28 reviews, 4.3★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0HKYD7FJF",
+      "image_url": "https://m.media-amazon.com/images/I/71ur1EmPfoL._AC_UL320_.jpg",
+      "keyword_source": "discovery",
+      "matched_keyword": "washing machine shoe wash bag",
+      "sources": [
+        "趋势发现",
+        "TikTok趋势",
+        "Reddit需求",
+        "Etsy趋势",
+        "HotUKDeals热帖",
+        "Temu热销",
+        "YouTube种草"
+      ],
+      "profit_margin": 0.267,
+      "net_profit": 2.04,
+      "cost_breakdown": {
+        "vat": 1.28,
+        "commission": 1.15,
+        "fba": 1.46,
+        "ads": 0.76,
+        "returns": 0.15,
+        "sourcing": 0.8,
+        "total_cost": 5.6
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube",
+        "Reddit"
+      ],
+      "internal_sources": [],
+      "score": 135,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "💬 Reddit": 5,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(eco)": 23,
+        "🟢 低竞争": 10,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-08",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "multi_source",
+        "keyword_search",
+        "youtube_review",
+        "etsy_trending",
+        "hotukdeals",
+        "temu_trending",
+        "tiktok_verified"
+      ]
+    },
+    {
+      "asin": "B0F9VDT47T",
+      "name": "6 Pcs Shoe Washing Machine Bag Set - Trainer Shoe Bag Laundry with Zips 360° Cleaning Reusable Shoe Cleaner for Sneakers",
+      "price": 7.24,
+      "reviews": 137,
+      "rating": 4.2,
+      "rank": 39,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "137 reviews, 4.2★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0F9VDT47T",
+      "image_url": "https://m.media-amazon.com/images/I/81YzEXTp1bL._AC_UL320_.jpg",
+      "keyword_source": "discovery",
+      "matched_keyword": "washing machine shoe wash bag",
+      "sources": [
+        "趋势发现",
+        "TikTok趋势",
+        "Reddit需求",
+        "Etsy趋势",
+        "HotUKDeals热帖",
+        "Temu热销",
+        "YouTube种草"
+      ],
+      "profit_margin": 0.251,
+      "net_profit": 1.82,
+      "cost_breakdown": {
+        "vat": 1.21,
+        "commission": 1.09,
+        "fba": 1.46,
+        "ads": 0.72,
+        "returns": 0.14,
+        "sourcing": 0.8,
+        "total_cost": 5.42
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube",
+        "Reddit"
+      ],
+      "internal_sources": [],
+      "score": 115,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "💬 Reddit": 5,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "📈 趋势(cleaning)": 8,
+        "🟡 中等竞争": 5,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-08",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "multi_source",
+        "keyword_search",
+        "youtube_review",
+        "etsy_trending",
+        "hotukdeals",
+        "temu_trending",
+        "tiktok_verified"
+      ]
+    },
+    {
+      "asin": "B0FHJSPSHP",
+      "name": "KINGLAKE Tartan Wired Ribbon, 10M 2.5 Inch Wide Green Red Plaid Christmas Burlap Ribbon, Xmas Wired Ribbons for Wreath B",
+      "price": 12.49,
+      "reviews": 180,
+      "rating": 4.5,
+      "rank": 11,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "180 reviews, 4.5★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0FHJSPSHP",
+      "image_url": "https://m.media-amazon.com/images/I/815EGnvn2IL._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "tartan",
+      "festival_event": "彭斯之夜",
+      "festival_icon": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+      "festival_deadline": "2026-12-09",
+      "is_event": true,
+      "sources": [
+        "📅 彭斯之夜",
+        "Google趋势",
+        "Etsy趋势",
+        "HotUKDeals热帖",
+        "TikTok趋势",
+        "Temu热销",
+        "YouTube种草"
+      ],
+      "google_trend": "rising",
+      "profit_margin": 0.382,
+      "net_profit": 4.77,
+      "cost_breakdown": {
+        "vat": 2.09,
+        "commission": 1.87,
+        "fba": 1.46,
+        "ads": 1.25,
+        "returns": 0.25,
+        "sourcing": 0.8,
+        "total_cost": 7.72
+      },
+      "off_season": false,
+      "verify_status": "verified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "Google",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 158,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "📊 Google↑": 15,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(crafts)": 23,
+        "⭐ 高评分": 5,
+        "💰 超高利润": 12,
+        "❓ 品类存疑": -5,
+        "🌴 当季(winter)": 10,
+        "⚠️ 品类过密": -10,
+        "🎯 事件过密": -8,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-08",
+      "is_multi": true,
+      "channel_tags": [
+        "multi_source",
+        "event_product",
+        "keyword_search",
+        "youtube_review",
+        "etsy_trending",
+        "hotukdeals",
+        "temu_trending",
+        "tiktok_verified",
+        "google_trends"
+      ]
+    },
+    {
+      "asin": "B0DS2WF71S",
+      "name": "Men's Cotton Tartan Socks | Black Watch, Royal Stewart, Lindsay, Wallace, Stewart Modern - Gift for Him",
+      "price": 9.95,
+      "reviews": 54,
+      "rating": 4.6,
+      "rank": 12,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "54 reviews, 4.6★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0DS2WF71S",
+      "image_url": "https://m.media-amazon.com/images/I/71ypFx7nNkL._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "tartan",
+      "festival_event": "彭斯之夜",
+      "festival_icon": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+      "festival_deadline": "2026-12-09",
+      "is_event": false,
+      "sources": [
+        "📅 彭斯之夜",
+        "Google趋势",
+        "Reddit需求",
+        "Etsy趋势",
+        "HotUKDeals热帖",
+        "TikTok趋势",
+        "Temu热销",
+        "YouTube种草"
+      ],
+      "google_trend": "rising",
+      "profit_margin": 0.336,
+      "net_profit": 3.34,
+      "cost_breakdown": {
+        "vat": 1.66,
+        "commission": 1.49,
+        "fba": 1.46,
+        "ads": 0.99,
+        "returns": 0.2,
+        "sourcing": 0.8,
+        "total_cost": 6.61
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "Google",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube",
+        "Reddit"
+      ],
+      "internal_sources": [],
+      "score": 144,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "📊 Google↑": 15,
+        "💬 Reddit": 5,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(crafts)": 23,
+        "🟡 中等竞争": 5,
+        "⭐ 高评分": 5,
+        "💰 高利润": 8,
+        "❓ 品类存疑": -5,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10
+      },
+      "stars": 5,
+      "is_new": false,
+      "first_seen": "2026-12-07",
+      "is_multi": true,
+      "channel_tags": [
+        "multi_source",
+        "keyword_search",
+        "youtube_review",
+        "etsy_trending",
+        "hotukdeals",
+        "temu_trending",
+        "tiktok_verified",
+        "google_trends"
+      ]
+    },
+    {
+      "asin": "B0DMWJ3HWM",
+      "name": "Lesser & Pavey Happy Highland, Highland Cow Scarf Tartan Figurines Statues For Home Decor | Ideal Ornaments Friendship G",
+      "price": 7.24,
+      "reviews": 151,
+      "rating": 4.6,
+      "rank": 40,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "151 reviews, 4.6★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0DMWJ3HWM",
+      "image_url": "https://m.media-amazon.com/images/I/71qS8Y3t1aL._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "scottish decor",
+      "festival_event": "彭斯之夜",
+      "festival_icon": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+      "festival_deadline": "2026-12-09",
+      "is_event": false,
+      "sources": [
+        "📅 彭斯之夜",
+        "TikTok趋势",
+        "Etsy趋势",
+        "HotUKDeals热帖",
+        "Temu热销",
+        "YouTube种草"
+      ],
+      "profit_margin": 0.251,
+      "net_profit": 1.82,
+      "cost_breakdown": {
+        "vat": 1.21,
+        "commission": 1.09,
+        "fba": 1.46,
+        "ads": 0.72,
+        "returns": 0.14,
+        "sourcing": 0.8,
+        "total_cost": 5.42
+      },
+      "off_season": false,
+      "verify_status": "verified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 128,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "📈 趋势(car)": 8,
+        "⭐ 高评分": 5,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "🌴 当季(winter)": 10,
+        "📈 排名上升": 10,
+        "⚠️ 品类过密": -10
+      },
+      "stars": 5,
+      "is_new": false,
+      "first_seen": "2026-12-02",
+      "is_multi": true,
+      "channel_tags": [
+        "multi_source",
+        "keyword_search",
+        "youtube_review",
+        "etsy_trending",
+        "hotukdeals",
+        "temu_trending",
+        "tiktok_verified"
+      ]
+    },
+    {
+      "asin": "B0GS4YQFFC",
+      "name": "JEKUGOT Personalised Whiskey Glass Set, Personalised Gifts for Men, 10oz Whisky Glass Gift, Birthday Gifts for Men, Dad,",
+      "price": 11.62,
+      "reviews": 66,
+      "rating": 4.4,
+      "rank": 23,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "66 reviews, 4.4★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0GS4YQFFC",
+      "image_url": "https://m.media-amazon.com/images/I/81Gc9EHafoL._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "whisky glass",
+      "festival_event": "彭斯之夜",
+      "festival_icon": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+      "festival_deadline": "2026-12-09",
+      "is_event": false,
+      "sources": [
+        "📅 彭斯之夜",
+        "Google趋势",
+        "Etsy趋势",
+        "HotUKDeals热帖",
+        "TikTok趋势",
+        "Temu热销",
+        "YouTube种草"
+      ],
+      "google_trend": "rising",
+      "profit_margin": 0.369,
+      "net_profit": 4.28,
+      "cost_breakdown": {
+        "vat": 1.94,
+        "commission": 1.74,
+        "fba": 1.46,
+        "ads": 1.16,
+        "returns": 0.23,
+        "sourcing": 0.8,
+        "total_cost": 7.34
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "Google",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 138,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "📊 Google↑": 15,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(seasonal)": 23,
+        "🟡 中等竞争": 5,
+        "💰 超高利润": 12,
+        "❓ 品类存疑": -5,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10
+      },
+      "stars": 5,
+      "is_new": false,
+      "first_seen": "2026-12-07",
+      "is_multi": true,
+      "channel_tags": [
+        "multi_source",
+        "keyword_search",
+        "youtube_review",
+        "etsy_trending",
+        "hotukdeals",
+        "temu_trending",
+        "tiktok_verified",
+        "google_trends"
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "keyword": "kitchen",
+      "category": "kitchen",
+      "heat": 98,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "spice",
+        "cooking",
+        "baking",
+        "gadget",
+        "mug"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "spice rack",
+        "spice jar set",
+        "spice organizer",
+        "cooking",
+        "baking set",
+        "baking tray",
+        "cake mould",
+        "gadget"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 98,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=spice+rack",
+      "url_google": "https://trends.google.com/trends/explore?q=spice+rack&geo=GB"
+    },
+    {
+      "keyword": "garden",
+      "category": "garden",
+      "heat": 100,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "garden",
+        "solar",
+        "outdoor",
+        "bbq",
+        "flower"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "garden tool set",
+        "garden light",
+        "garden decor",
+        "solar light",
+        "solar garden light",
+        "solar lamp",
+        "outdoor",
+        "flower"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=garden+tool+set",
+      "url_google": "https://trends.google.com/trends/explore?q=garden+tool+set&geo=GB"
+    },
+    {
+      "keyword": "office",
+      "category": "office",
+      "heat": 100,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "stationery",
+        "pen",
+        "mouse",
+        "laptop",
+        "desk"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "stationery set",
+        "notebook",
+        "pen set",
+        "pen holder",
+        "fountain pen",
+        "mouse",
+        "laptop stand",
+        "laptop sleeve"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=stationery+set",
+      "url_google": "https://trends.google.com/trends/explore?q=stationery+set&geo=GB"
+    },
+    {
+      "keyword": "pets",
+      "category": "pets",
+      "heat": 100,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "pet",
+        "leash",
+        "grooming",
+        "toy",
+        "cat"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "pet grooming",
+        "pet bed",
+        "pet feeder",
+        "dog lead",
+        "retractable leash",
+        "training lead",
+        "pet grooming brush",
+        "dog grooming kit"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=pet+grooming",
+      "url_google": "https://trends.google.com/trends/explore?q=pet+grooming&geo=GB"
+    },
+    {
+      "keyword": "crafts",
+      "category": "crafts",
+      "heat": 91,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "stickers",
+        "art",
+        "sewing",
+        "paint",
+        "brush"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "stickers",
+        "art supplies",
+        "paint set",
+        "drawing kit",
+        "sewing",
+        "acrylic paint set",
+        "paint brush set",
+        "paint by numbers"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 91,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=stickers",
+      "url_google": "https://trends.google.com/trends/explore?q=stickers&geo=GB"
+    },
+    {
+      "keyword": "phone",
+      "category": "phone",
+      "heat": 100,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "ring light",
+        "charger",
+        "stand",
+        "case",
+        "holder"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "ring light",
+        "phone charger",
+        "wireless charger",
+        "car charger",
+        "stand",
+        "case",
+        "holder",
+        "phone case"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=ring+light",
+      "url_google": "https://trends.google.com/trends/explore?q=ring+light&geo=GB"
+    },
+    {
+      "keyword": "home decor",
+      "category": "home decor",
+      "heat": 92,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "wall art",
+        "vase",
+        "mirror",
+        "decor",
+        "candle"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "wall art print",
+        "wall hanging",
+        "wall decal",
+        "flower vase",
+        "decorative vase",
+        "makeup mirror",
+        "vanity mirror",
+        "LED mirror"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 92,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=wall+art+print",
+      "url_google": "https://trends.google.com/trends/explore?q=wall+art+print&geo=GB"
+    },
+    {
+      "keyword": "seasonal",
+      "category": "seasonal",
+      "heat": 95,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "gift",
+        "easter",
+        "christmas",
+        "halloween",
+        "valentine"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "gift ideas",
+        "gift set",
+        "gift box",
+        "easter egg",
+        "easter decoration",
+        "christmas decoration",
+        "christmas gift",
+        "christmas stocking"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 95,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=gift+ideas",
+      "url_google": "https://trends.google.com/trends/explore?q=gift+ideas&geo=GB"
+    },
+    {
+      "keyword": "bedding",
+      "category": "bedding",
+      "heat": 89,
+      "score": 74,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "cushion",
+        "pillow",
+        "blanket",
+        "throw",
+        "sheet"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "cushion",
+        "pillow",
+        "blanket",
+        "throw",
+        "sheet",
+        "bedding"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 89,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=cushion",
+      "url_google": "https://trends.google.com/trends/explore?q=cushion&geo=GB"
+    },
+    {
+      "keyword": "eco",
+      "category": "eco",
+      "heat": 86,
+      "score": 73,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "organic",
+        "reusable",
+        "eco",
+        "bamboo",
+        "sustainable"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "organic products",
+        "organic cotton",
+        "reusable food wrap",
+        "reusable straws",
+        "reusable bags",
+        "eco products",
+        "reusable bag",
+        "bamboo products"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 86,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=organic+products",
+      "url_google": "https://trends.google.com/trends/explore?q=organic+products&geo=GB"
+    },
+    {
+      "keyword": "storage",
+      "category": "storage",
+      "heat": 83,
+      "score": 72,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "container",
+        "drawer",
+        "storage",
+        "shelf",
+        "organiser"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "container",
+        "drawer",
+        "food storage",
+        "kitchen storage",
+        "container set",
+        "floating shelf",
+        "wall shelf",
+        "corner shelf"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 83,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=container",
+      "url_google": "https://trends.google.com/trends/explore?q=container&geo=GB"
+    },
+    {
+      "keyword": "beauty",
+      "category": "beauty",
+      "heat": 81,
+      "score": 72,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "makeup",
+        "mirror",
+        "skincare",
+        "brush",
+        "organiser"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "makeup brush set",
+        "makeup bag",
+        "makeup organizer",
+        "makeup mirror",
+        "vanity mirror",
+        "LED mirror",
+        "face roller",
+        "gua sha"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 81,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=makeup+brush+set",
+      "url_google": "https://trends.google.com/trends/explore?q=makeup+brush+set&geo=GB"
+    },
+    {
+      "keyword": "bathroom",
+      "category": "bathroom",
+      "heat": 67,
+      "score": 67,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "shower",
+        "toilet",
+        "mirror",
+        "towel",
+        "soap"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "shower caddy",
+        "shower head",
+        "shower curtain",
+        "toilet",
+        "makeup mirror",
+        "vanity mirror",
+        "LED mirror",
+        "towel rail"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 67,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=shower+caddy",
+      "url_google": "https://trends.google.com/trends/explore?q=shower+caddy&geo=GB"
+    },
+    {
+      "keyword": "cleaning",
+      "category": "cleaning",
+      "heat": 64,
+      "score": 66,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "sponge",
+        "duster",
+        "brush",
+        "cleaning",
+        "cleaner"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "sponge",
+        "duster",
+        "brush",
+        "cleaning",
+        "cleaner",
+        "vacuum"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 64,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=sponge",
+      "url_google": "https://trends.google.com/trends/explore?q=sponge&geo=GB"
+    },
+    {
+      "keyword": "baby",
+      "category": "baby",
+      "heat": 63,
+      "score": 66,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "toddler",
+        "kids",
+        "child",
+        "nursery",
+        "baby"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "toddler",
+        "kids",
+        "child",
+        "nursery",
+        "baby"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 63,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=toddler",
+      "url_google": "https://trends.google.com/trends/explore?q=toddler&geo=GB"
+    },
+    {
+      "keyword": "car",
+      "category": "car",
+      "heat": 61,
+      "score": 65,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "phone holder",
+        "dashboard",
+        "automotive",
+        "vehicle",
+        "car"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "phone holder",
+        "dashboard",
+        "automotive",
+        "vehicle",
+        "car accessories",
+        "car organizer",
+        "car phone holder",
+        "organiser"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 61,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=phone+holder",
+      "url_google": "https://trends.google.com/trends/explore?q=phone+holder&geo=GB"
+    },
+    {
+      "keyword": "travel",
+      "category": "travel",
+      "heat": 53,
+      "score": 62,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "luggage",
+        "toiletry",
+        "passport",
+        "travel",
+        "packing"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "luggage",
+        "toiletry",
+        "passport",
+        "travel",
+        "packing"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 53,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=luggage",
+      "url_google": "https://trends.google.com/trends/explore?q=luggage&geo=GB"
+    },
+    {
+      "keyword": "sports",
+      "category": "sports",
+      "heat": 66,
+      "score": 47,
+      "gap_level": "weak",
+      "amazon_count": 7,
+      "amazon_reviews": 439,
+      "evidence": [
+        "resistance",
+        "water bottle",
+        "yoga",
+        "sport",
+        "gym"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "resistance",
+        "water bottle",
+        "yoga mat",
+        "yoga block",
+        "yoga strap",
+        "sport",
+        "gym bag",
+        "gym gloves"
+      ],
+      "sd_info": {
+        "ratio": 10.8,
+        "demand": 66,
+        "supply": 439,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=resistance",
+      "url_google": "https://trends.google.com/trends/explore?q=resistance&geo=GB"
+    }
+  ],
+  "trend_summary": {
+    "top_categories": [
+      [
+        "garden",
+        100
+      ],
+      [
+        "office",
+        100
+      ],
+      [
+        "pets",
+        100
+      ],
+      [
+        "phone",
+        100
+      ],
+      [
+        "kitchen",
+        98
+      ],
+      [
+        "lighting",
+        97
+      ]
+    ],
+    "cross_validated": [
+      "kitchen",
+      "garden",
+      "bathroom",
+      "cleaning",
+      "car",
+      "office",
+      "storage",
+      "lighting",
+      "pets",
+      "sports",
+      "crafts",
+      "bedding",
+      "travel",
+      "phone",
+      "beauty",
+      "home decor",
+      "baby",
+      "kitchen_gadgets",
+      "eco",
+      "seasonal"
+    ],
+    "demand_keywords": [
+      "#samarbete",
+      "${this.params.keyword}",
+      "${this.sensitivekeyword}",
+      "- leigh bardugo, author of shadow and bone",
+      "- leigh bardugo, author of shadow and bone \\",
+      "/> if i love your stuff",
+      "7×24-hour",
+      "according to the report",
+      "acne treatments",
+      "add to cart."
+    ],
+    "season": "winter",
+    "sources_scanned": [
+      "tiktok",
+      "hotukdeals",
+      "temu",
+      "etsy",
+      "youtube",
+      "google_trends",
+      "reddit",
+      "market_intel"
+    ]
+  }
+}
