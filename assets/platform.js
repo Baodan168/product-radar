@@ -101,6 +101,7 @@ document.querySelector('.main-tabs').addEventListener('click', e => {
   curTab = t.dataset.tab;
   
   if (t.dataset.tab === 'festival') loadFestivalTab();   // 12-03: 首开时拉取外置片段
+  if (t.dataset.tab === 'snapshot') renderSnapshot();     // 12-08: 榜单快照板块
   renderAll();
 });
 document.querySelector('.main-tab.active').style.background='var(--tc)';
@@ -321,6 +322,43 @@ function exportCSV(){
   (radarData.products||[]).forEach(p=>{rows.push(['雷达',p.asin||'',p.name||'',(p.price||0).toFixed(2),((p.profit_margin||0)*100).toFixed(1)+'%',p.score||0,p.amazon_url||''])});
   const csv=rows.map(r=>r.map(c=>'"'+String(c).replace(/"/g,'""')+'"').join(',')).join('\\n');
   const b=new Blob(['\\ufeff'+csv],{type:'text/csv;charset=utf-8;'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='选品平台_'+curDate+'.csv';a.click();
+}
+
+
+// ===== 榜单快照趋势板块（2026-12-08） =====
+function renderSnapshot() {
+  const S = window.SNAP_ALL || {};
+  const elNew = document.getElementById('snapNewGrid');
+  const elStreak = document.getElementById('snapStreakGrid');
+  const empty = document.getElementById('emptySnap');
+  const msg = document.getElementById('emptySnapMsg');
+  document.getElementById('snapDate').textContent = S.date ? `快照 ${S.date} · 对比 ${S.prev_date || '-'}` : '';
+  const news = S.new_entries || [], streaks = S.streak_entries || [];
+  document.getElementById('snapCnt').textContent = news.length + streaks.length;
+  document.getElementById('snapNewCnt').textContent = news.length;
+  document.getElementById('snapStreakCnt').textContent = streaks.length;
+  if (!news.length && !streaks.length) {
+    elNew.innerHTML = ''; elStreak.innerHTML = '';
+    empty.style.display = 'block';
+    msg.textContent = S.note || '暂无榜单快照数据';
+    return;
+  }
+  empty.style.display = 'none';
+  const card = (p, badge) => {
+    const img = p.image_url
+      ? `<div class="pc-img"><img src="${safeUrl(p.image_url)}" alt="${esc(p.title)}" loading="lazy"/></div>`
+      : '<div class="pc-img"><div class="ph">📦</div></div>';
+    const url = p.asin ? `https://www.amazon.co.uk/dp/${p.asin}` : '#';
+    return `<div class="pc">
+      ${badge}
+      <div class="card-hd"><span class="src-badge">📊 快照</span><span class="rank-badge">#${p.rank || '-'}</span><span class="cat-badge">${esc(p.cat || '')}</span></div>
+      ${img}
+      <div class="pc-name"><a href="${safeUrl(url)}" target="_blank" rel="noopener noreferrer">${esc(p.title)}</a></div>
+      <div class="pc-meta"><span>ASIN ${p.asin || '-'}</span></div>
+    </div>`;
+  };
+  elNew.innerHTML = news.map(p => card(p, '<span class="badge-new">🆕 新上榜</span>')).join('');
+  elStreak.innerHTML = streaks.map(p => card(p, `<span class="badge-new">🔥 连续${p.streak || 2}天</span>`)).join('');
 }
 
 // ===== Global Search =====

@@ -32,6 +32,7 @@
 
 <div class="main-tabs">
   <button class="main-tab active" data-tab="discovery" style="--tc:var(--purple)">🔍 趋势发现 <span class="cnt" id="discCnt">0</span></button>
+  <button class="main-tab" data-tab="snapshot" style="--tc:var(--green)">📊 榜单快照 <span class="cnt" id="snapCnt">0</span></button>
   <button class="main-tab" data-tab="radar" style="--tc:var(--blue)">📡 雷达扫描 <span class="cnt" id="radarCnt">0</span></button>
   <button class="main-tab" data-tab="festival" style="--tc:var(--orange)">📅 节日选品 <span class="cnt">${festival_count}</span></button>
   </div>
@@ -44,6 +45,19 @@
   <div class="empty" id="emptyDisc" style="display:none">
     <div style="font-size:48px;margin-bottom:12px">🔍</div>
     <p>该日期无趋势发现数据</p>
+  </div>
+</div>
+
+<!-- SNAPSHOT 榜单快照趋势（2026-12-08） -->
+<div class="section" id="sec-snapshot">
+  <div class="sec-head"><h2>📊 榜单快照趋势</h2><span class="sec-sub" id="snapDate"></span></div>
+  <h3 class="group-title">🆕 新上榜 <span class="gcnt" id="snapNewCnt">0</span></h3>
+  <div class="product-grid" id="snapNewGrid"></div>
+  <h3 class="group-title">🔥 连续上榜 <span class="gcnt" id="snapStreakCnt">0</span></h3>
+  <div class="product-grid" id="snapStreakGrid"></div>
+  <div class="empty" id="emptySnap" style="display:none">
+    <div style="font-size:48px;margin-bottom:12px">📊</div>
+    <p id="emptySnapMsg">暂无榜单快照数据</p>
   </div>
 </div>
 
@@ -81,6 +95,7 @@
 
 <script src="data/radar-all.js?v=${asset_version}"></script>
 <script src="data/disc-all.js?v=${asset_version}"></script>
+<script src="data/snapshot-all.js?v=${asset_version}"></script>
 <script src="data/festivals.js?v=${asset_version}"></script>
 <script>window.PLATFORM_DATA = ${platform_data};</script>
 <script src="assets/platform.js?v=${asset_version}"></script>

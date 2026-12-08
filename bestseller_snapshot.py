@@ -50,7 +50,13 @@ def parse_bestsellers(html):
         title = str(img.get("alt") or "").strip() if img else ""
         if not title:
             continue
-        items.append((len(items) + 1, asin, title))
+        # 2026-12-08: 顺带提取主图 URL（榜单页自带，零额外请求，供平台页快照板块展示）
+        img_url = ""
+        if img:
+            src = img.get("src") or img.get("data-src") or ""
+            if src.startswith("http") and "amazon" in src:
+                img_url = src
+        items.append((len(items) + 1, asin, title, img_url))
         if len(items) >= TOP_N:
             break
     return items
@@ -119,7 +125,7 @@ def main():
                     break
             if attempt < 1:
                 time.sleep(random.uniform(20, 30))
-        snapshot["categories"][cat] = [{"rank": r, "asin": a, "title": t} for r, a, t in items]
+        snapshot["categories"][cat] = [{"rank": r, "asin": a, "title": t, "image_url": i} for r, a, t, i in items]
         if items:
             print(f"  ✅ {cat}: {len(items)} 个 ASIN")
         else:
@@ -171,6 +177,23 @@ def main():
     if digest.get("note"):
         print(digest["note"])
     print(f"✅ 摘要已保存: {dfn}")
+
+    # 2026-12-08: 榜单快照板块——数据落盘后同步生成平台页并增量部署
+    # （github_api_push 是 hash 增量，platform.html 变了才推；失败不致命，扫描 cron 会补推）
+    try:
+        import subprocess as sp
+        r1 = sp.run(["python3", "generate_platform.py"], capture_output=True, text=True, timeout=180)
+        if r1.returncode == 0:
+            r2 = sp.run(["python3", "github_api_push.py", f"snapshot-trends {today_str}"],
+                        capture_output=True, text=True, timeout=240)
+            if r2.returncode == 0:
+                print("✅ 榜单快照板块已生成并部署", file=sys.stderr)
+            else:
+                print(f"⚠️ 快照板块部署失败（扫描cron会补推）: {r2.stderr[-150:]}", file=sys.stderr)
+        else:
+            print(f"⚠️ 快照板块平台页生成失败（数据已存）: {r1.stderr[-150:]}", file=sys.stderr)
+    except Exception as e:
+        print(f"⚠️ 快照板块管道异常（不影响快照数据）: {str(e)[:100]}", file=sys.stderr)
 
 
 if __name__ == "__main__":
