@@ -176,6 +176,17 @@ if __name__ == '__main__':
             if f.endswith('.html'):
                 files.append((f'output/analysis/{f}', os.path.join(ana_dir, f)))
 
+    # 榜单快照（2026-12-08）：快照 JSON 按日期取近12个，trend_digest.json 恒推
+    snap_dir = os.path.join(base, 'data/bestseller_snapshots')
+    if os.path.isdir(snap_dir):
+        snap_files = [f for f in sorted(os.listdir(snap_dir))
+                      if re.match(r'\d{4}-\d{2}-\d{2}\.json$', f)]
+        for f in snap_files[-12:]:
+            files.append((f'data/bestseller_snapshots/{f}', os.path.join(snap_dir, f)))
+        digest = os.path.join(snap_dir, 'trend_digest.json')
+        if os.path.exists(digest):
+            files.append(('data/bestseller_snapshots/trend_digest.json', digest))
+
     # Always-push files（2026-08-29 起不再含 output/*：门户 HTML/数据 JS 由 CI 生成）
     for f in ('status.json',
               # 顶层 assets/ 是生成器的源文件（模板从仓库根路径引用），
