@@ -32,9 +32,10 @@
 
 <div class="main-tabs">
   <button class="main-tab active" data-tab="discovery" style="--tc:var(--purple)">🔍 趋势发现 <span class="cnt" id="discCnt">0</span></button>
-  <button class="main-tab" data-tab="snapshot" style="--tc:var(--green)">📊 榜单快照 <span class="cnt" id="snapCnt">0</span></button>
   <button class="main-tab" data-tab="radar" style="--tc:var(--blue)">📡 雷达扫描 <span class="cnt" id="radarCnt">0</span></button>
-  <button class="main-tab" data-tab="festival" style="--tc:var(--orange)">📅 节日选品 <span class="cnt">${festival_count}</span></button>
+  <button class="main-tab" data-tab="snapshot" style="--tc:var(--green)">🏆 畅销榜单 <span class="cnt" id="snapCnt">0</span></button>
+  <button class="main-tab" data-tab="newreleases" style="--tc:var(--teal,var(--green))">🆕 新品榜单 <span class="cnt" id="nrCnt">0</span></button>
+  <button class="main-tab" data-tab="festival" style="--tc:var(--orange)">🎉 活动/节日 <span class="cnt">${festival_count}</span></button>
   </div>
 
 <!-- DISCOVERY -->
@@ -51,17 +52,26 @@
 <!-- SNAPSHOT 榜单快照趋势（2026-12-08） -->
 <div class="section" id="sec-snapshot">
   <div class="sec-head"><h2>📊 榜单快照趋势</h2><span class="sec-sub" id="snapDate"></span></div>
-  <h3 class="group-title">🏆 畅销榜 · 新上榜 <span class="gcnt" id="snapNewCnt">0</span></h3>
+  <h3 class="group-title">🆕 新上榜 <span class="gcnt" id="snapNewCnt">0</span></h3>
   <div class="product-grid" id="snapNewGrid"></div>
-  <h3 class="group-title">🔥 连续上榜 <span class="gcnt" id="snapStreakCnt">0</span></h3>
+  <h3 class="group-title">🔥 连续上榜（真实趋势候选） <span class="gcnt" id="snapStreakCnt">0</span></h3>
   <div class="product-grid" id="snapStreakGrid"></div>
-  <h3 class="group-title">🆕 新品榜 · 新上榜 <span class="gcnt" id="snapNewNrCnt">0</span></h3>
-  <div class="product-grid" id="snapNewNrGrid"></div>
-  <h3 class="group-title">🔥 连续上榜 <span class="gcnt" id="snapStreakNrCnt">0</span></h3>
-  <div class="product-grid" id="snapStreakNrGrid"></div>
   <div class="empty" id="emptySnap" style="display:none">
-    <div style="font-size:48px;margin-bottom:12px">📊</div>
-    <p id="emptySnapMsg">暂无榜单快照数据</p>
+    <div style="font-size:48px;margin-bottom:12px">🏆</div>
+    <p id="emptySnapMsg">暂无畅销榜快照数据</p>
+  </div>
+</div>
+
+<!-- NEWRELEASES 新品榜单（2026-12-08） -->
+<div class="section" id="sec-newreleases">
+  <div class="sec-head"><h2>🆕 新品榜单趋势</h2><span class="sec-sub" id="nrDate"></span></div>
+  <h3 class="group-title">🆕 新上榜 <span class="gcnt" id="nrNewCnt">0</span></h3>
+  <div class="product-grid" id="nrNewGrid"></div>
+  <h3 class="group-title">🔥 连续上榜 <span class="gcnt" id="nrStreakCnt">0</span></h3>
+  <div class="product-grid" id="nrStreakGrid"></div>
+  <div class="empty" id="emptyNr" style="display:none">
+    <div style="font-size:48px;margin-bottom:12px">🆕</div>
+    <p id="emptyNrMsg">暂无新品榜数据</p>
   </div>
 </div>
 
