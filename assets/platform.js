@@ -128,7 +128,16 @@ function renderDiscovery() {
   const list = document.getElementById('insightList');
   const empty = document.getElementById('emptyDisc');
   const forecastArea = document.getElementById('forecastArea');
-  const discData = DISC_ALL[curDate];
+  // 2026-12-09 修复：上午窗口雷达先更新(curDate=今天)而发现cron未产出时,
+  // 回退到最近一个有 insights 的日期,避免发现板块每天 09:02-09:25 空态
+  let discData = DISC_ALL[curDate];
+  let _discFb = '';
+  if (!discData || !(discData.insights || []).length) {
+    const _fb = Object.keys(DISC_ALL).filter(isDayKey)
+      .filter(d => (DISC_ALL[d].insights || []).length)
+      .sort().reverse()[0];
+    if (_fb) { discData = DISC_ALL[_fb]; _discFb = _fb; }
+  }
   const insights = discData ? discData.insights || [] : [];
   const _rawFc = discData ? (discData.trend_forecast || '') : '';
   const forecast = _rawFc && typeof _rawFc === 'object' ? (_rawFc.forecast_text || '') : _rawFc;
@@ -139,6 +148,7 @@ function renderDiscovery() {
 
   if (!insights.length) { list.innerHTML=''; empty.style.display='block'; forecastArea.innerHTML=''; return; }
   empty.style.display='none';
+  if (_discFb) forecastArea.innerHTML = `<div class="disc-note" style="padding:8px 14px;margin-bottom:10px;background:#fff7e6;border:1px solid #ffd591;border-radius:8px;font-size:13px;color:#ad6800">\u2139\uFE0F ${esc(curDate)} \u53D1\u73B0\u5185\u5BB9\u751F\u6210\u4E2D\uFF0C\u5F53\u524D\u663E\u793A ${esc(_discFb)} \u6570\u636E</div>`;
 
   // Forecast
   // 2026-09-17 排版优化：整段预测文字按 ①②③ 编号点拆成卡片列表
