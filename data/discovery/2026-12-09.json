@@ -1,9 +1,9 @@
 {
   "date": "2026-12-09",
-  "updated_at": "2026-12-09 09:40",
+  "updated_at": "2026-12-09 13:55",
   "scan_date": "2026-12-09",
-  "scan_time": "09:10",
-  "summary": "本日扫描5个机会：3个buy（免打孔拖把夹套装、黄麻绳多卷装、A4自封袋）+1个buy待核价（屋檐落叶防护网）+1个watch（圣诞花环扎带，今年空运窗口已过）。全部5项均未与近14天已推品类重复，无复扫。数据源：Amazon UK厨房/DIY新品榜与畅销榜、TikTok UK第三方追踪（TokConnect/Deviantly 11/29-12/05周报）、eBay UK交叉验证、1688核价、ABA关键词验证（5/5 PASS）。电子类新上榜品（充电暖手宝、egg cooker、湿度计等）已按红线全部排除。",
+  "scan_time": "13:40",
+  "summary": "本日两轮合并共9个机会：早间5个（3 buy+1 buy待核价+1 watch圣诞花环扎带）+午间追加4个（3 buy+1 watch）。午间方向转向1月-2月窗口：扭扭棒手工套装、自粘包书膜、针织positive potato礼物（3 buy）+荧光棒派对套装（watch，红海）。全部9项均未与近14天已推品类重复，无复扫。数据源：UK类目需求库（Crafts/Office/Home类目环比强升）、ABA关键词验证（午间6词PASS 5/6，NO_DATA词已剔除）、Amazon UK畅销榜与竞品页、1688核价、英媒趋势报道交叉。电子类（充电暖手宝/湿度计/candle warmer等）、超200g树脂摆件已按红线排除；花环制作材料包环比+1405%为最强信号但空运到仓≈12/30、圣诞需求12/25结束，窗口已过不追（见趋势预测）。",
   "insights": [
     {
       "keyword": "self adhesive mop broom holder",
@@ -129,7 +129,108 @@
         "recommendation": "watch",
         "profit_window": "预估售价£5.99扣VAT净收≈£4.99，扣佣金8%£0.40+FBA£1.46+采购≈£0.45+空运£0.55，净利≈£2.13/包，毛利率≈36%（仅2027季有效，本季窗口关闭）"
       }
+    },
+    {
+      "keyword": "pipe cleaners for craft",
+      "keyword_cn": "彩色扭扭棒手工套装（200支装）",
+      "amazon_keyword": "pipe cleaners for craft 200 pack",
+      "search_1688": "扭扭棒毛根手工材料200支 48小时发货",
+      "demand_signals": [
+        "ABA验证PASS：pipe cleaners for craft 月搜索17097，购买率9.96%（本轮全部候选词中最高），排名环比+0.5%（keyword_validate 2026-12-09）",
+        "类目库Crafts类目：pipe cleaners for craft mom+1.70，pipe cleaners 主词月搜索61449（类目库 2026-12-09）",
+        "Amazon UK手工类目头部Ainiv 200PC扭扭棒、SOL 120支装常驻，月销千级（类目库头部产品）",
+        "1月亲子手工+返校手工课需求高峰：UK学校1月开学后手工课与家长寻料集中释放（Pinterest手工板块12月起热度上行）"
+      ],
+      "trend_score": 78,
+      "trend_direction": "up",
+      "reason": "购买率9.96%说明搜索即购买意图极强，Top3点击集中度仅23%（分散竞争=新品有流量入口）；1月手工月窗口刚好卡在空运到仓时间（12/19下单→1月初入仓），节后无圣诞竞品挤占广告位。",
+      "action": "027测品店先试单100-150套；定价£6.99（对标均价）；1688采购关键词「扭扭棒毛根手工材料200支装」，目标采购价≤¥12/套（约£1.3）；节奏：最晚12/19空运下单，1/5前入仓赶上1月手工月；主图强调数量200支+配色数",
+      "competition": "头部竞品review 857-1826条（Ainiv 200PC/SOL 120支），Top3点击集中度23%说明长尾页面可分流；无品牌垄断，义乌货源同质但主图/配色组合可差异化",
+      "signal_scores": {
+        "trend": 78,
+        "gap": 72,
+        "profit": 74,
+        "final": 75,
+        "recommendation": "buy",
+        "profit_window": "£6.99售价-采购£1.3-头程£0.4-FBA Small Standard£1.9-佣金15%£1.05≈毛利£2.3（33%）"
+      }
+    },
+    {
+      "keyword": "sticky back plastic book covering",
+      "keyword_cn": "自粘透明包书膜（PVC卷装）",
+      "amazon_keyword": "sticky back plastic book covering roll clear",
+      "search_1688": "自粘PVC透明包书膜 45cm卷装",
+      "demand_signals": [
+        "ABA验证PASS：sticky back plastic 月搜索13889，均价£6.99（keyword_validate 2026-12-09）",
+        "类目库Office类目：sticky back plastic mom+0.73（近3月环比上升），类目3个月总搜索59.7万（类目库 2026-12-09）",
+        "UK传统：1月开学季家长集中购买包书膜包课本，返校周为全年峰值（Amazon UK Office类目季节规律）",
+        "现有头部竞品以Duck Tape/Gorilla等品牌膜为主，透明自粘专用于包书的平价卷装供给相对少（搜索结果页竞品结构观察）"
+      ],
+      "trend_score": 72,
+      "trend_direction": "up",
+      "reason": "1月开学是硬时间窗，空运12/19下单→1/3前入仓刚好赶上返校周；类目环比+73%处于上升段；卷装产品克重轻（约150g）、包装薄，完美契合小件空运。",
+      "action": "007测品店试单100卷；定价£6.99-7.99（2卷组合装可试£9.99）；1688采购关键词「自粘PVC透明包书膜45cm」，目标采购价≤¥5/卷；节奏：最晚12/19空运下单，1/3前入仓卡1月开学第一周",
+      "competition": "头部竞品review 500-2000条区间（文具老品牌为主），Top3点击集中度43%中等偏集中；差异化机会在「透明无痕+宽度45cm+2卷组合」，品牌平替策略可行",
+      "signal_scores": {
+        "trend": 72,
+        "gap": 65,
+        "profit": 76,
+        "final": 71,
+        "recommendation": "buy",
+        "profit_window": "£6.99售价-采购£0.55-头程£0.35-FBA£1.9-佣金15%£1.05≈毛利£3.1（45%）"
+      }
+    },
+    {
+      "keyword": "positive potato",
+      "keyword_cn": "手工针织 Positive Potato 情感支持礼物",
+      "amazon_keyword": "positive potato crochet handmade gift",
+      "search_1688": "手工针织positive potato土豆玩偶 钩织礼物",
+      "demand_signals": [
+        "ABA验证PASS：positive potato 月搜索6489，均价£7.55，排名环比+0.3%（keyword_validate 2026-12-09）",
+        "类目库Home类目：personalised gifts 月搜索70262、mom+2.43；sister gifts mom+0.68；头部ASIN手工针织星星礼物月销2436、情感支持水晶礼物月销1627（类目库 2026-12-09）",
+        "positive potato自2024年起在TikTok/Etsy持续走红，2026年5月仍有英媒专题报道（Manchester Reporter 2026-05、Mojo Nation 2025-07访谈），趋势生命周期未见衰退",
+        "UK搜索词「gifts for him」mom+0.66、「gifts for dad」mom+0.39（类目库），12月-2月礼物搜索整体抬升，情人节为下一峰"
+      ],
+      "trend_score": 76,
+      "trend_direction": "up",
+      "reason": "单价低（1688针织土豆玩偶约¥3-8）、克重约50-80g、纯手工质感壁垒高于塑料件；第一批蹭圣诞stocking filler+同事礼物流量，第二批卡2月情人节礼品窗；ABA均价£7.55留足定价空间。",
+      "action": "027测品店首批60-80个试单；定价£7.99（附英文励志小卡片提升客单）；1688采购关键词「手工钩织positive potato玩偶带卡片」，目标采购价≤¥8/个；节奏：第一批最晚12/16空运下单抢圣诞尾窗，第二批1/15前下单卡情人节（2/5前入仓）",
+      "competition": "UK站头部多为Etsy转Amazon手工卖家，review多在50-400条，Top3点击集中度32%；无大品牌垄断，但「Positive Potato」为Bex Coster注册品牌词，listing标题避免直接用品牌名，用描述性「crochet potato handmade」组合规避商标风险",
+      "signal_scores": {
+        "trend": 82,
+        "gap": 74,
+        "profit": 70,
+        "final": 77,
+        "recommendation": "buy",
+        "profit_window": "£7.99售价-采购£0.9-头程£0.3-FBA£1.9-佣金15%£1.20≈毛利£3.7（46%）"
+      }
+    },
+    {
+      "keyword": "glow sticks party pack",
+      "keyword_cn": "荧光棒派对套装（100支+连接器）",
+      "amazon_keyword": "glow sticks party pack with connectors",
+      "search_1688": "发光手环荧光棒100支套装连接器",
+      "demand_signals": [
+        "ABA验证PASS：glow sticks party pack 月搜索6832，购买率7.94%，均价£11.89（keyword_validate 2026-12-09）",
+        "类目库Party类目：glow sticks 月搜索50399、mom+0.44（近3月上升），party bag fillers 月搜索24843（类目库 2026-12-09）",
+        "Amazon UK儿童派对Favor榜：Ammy Glow 205件装£7.99居类目第2-3名（BSR 620 Toys & Games），JOYIN 100支装BSR 2282，跨年+圣诞派对双峰叠加（畅销榜 2026-12-09抓取）",
+        "跨年派对（NYE）+1月生日季+2月情人节舞会接力，场景连续不落"
+      ],
+      "trend_score": 70,
+      "trend_direction": "up",
+      "reason": "需求大且场景全年连续，但头部Ammy 11353条review+类目Top5中3席是荧光棒——成熟红海，新店广告成本高。列为watch：仅当1688拿货价压到¥6/100支以下且做「150支+造型眼镜连接器」差异组合时才值得小步测试。",
+      "action": "本轮只watch不下单；若027想测：等1月中派对回落期低价小批50套试水，定价£5.99抢单量，1688采购关键词「荧光棒手环100支+连接器+眼镜框」，节奏死线12/16（赶跨年尾窗，过线即等1月生日季再评估）",
+      "competition": "诚实评估：强竞争红海。Ammy Glow 11353条review、JOYIN 8537条、Vicloon 4698条，£5.99-9.99价格带拥挤；Top3点击集中度42%，新品靠差异件数组合+低价才有机会",
+      "signal_scores": {
+        "trend": 70,
+        "gap": 40,
+        "profit": 55,
+        "final": 52,
+        "recommendation": "watch",
+        "profit_window": "£5.99售价-采购£0.7-头程£0.4-FBA£1.9-佣金15%£0.90≈毛利£2.0（33%）"
+      }
     }
   ],
-  "trend_forecast": "① 第4周（12/30-01/05）新年整理季：元旦后英国'New Year reset'搜索进入高峰，1月是UK home organisation全年第二高峰月，社媒home organisation内容集中爆发。品类方向：免打孔收纳件（拖把架/扫把夹）、抽屉与台面收纳、挂钩类。本条窗口从12/30开始，按空运10-15天+入仓上架约3周倒推，最晚空运下单死线12/09（今天）——今天下单才能赶上窗口开门，过今天此窗口视为关闭。② 第5周（01/06-01/12）一月深度清洁月：英国'January clean'文化（深度扫除+衣橱断舍离）驱动清洁工具与收纳件复购，TikTok cleaning内容1月为全年高点之一。品类方向：拖把夹/扫把固定夹追加、清洁工具壁挂收纳、缝隙刷收纳（非液体）。死线12/16。③ 第6周（01/13-01/19）室内播种季启动：UK园丁1月中下旬开始indoor seed sowing（番茄/辣椒/香草育苗），园艺绑扎与标签类需求抬头，园艺类目1月搜索环比走强。品类方向：黄麻绳/园艺扎带、可复用植物标签、小型温室夹。死线12/23。④ 第7周（01/20-01/26）情人节礼品包装前置：2/14前3周礼品包装类进入采购高峰，选非美妆类礼品配件方向安全（缎带/礼品袋/自封袋），A4自封袋可直接承接。死线12/30。⑤ 第8周（01/27-02/02）返工开学收纳：办公桌面与文具收纳、理线需求回温；注意理线夹/魔术贴理线带12月已推过，方向上选桌面立式收纳与文具分格，避开重复品类。死线01/06。注：以上窗口均按空运10-15天+备货上架3周倒推死线，过线窗口已剔除；圣诞装饰类（花环扎带等）需求峰值在12/22前，采购窗口已过，标记2027-09备货期重扫。"
+  "trend_forecast": "未来4-8周（2027/1/6-2/9）UK需求窗口预测（均按空运10-15天+入仓上架约3周倒推死线）：① 1月开学季文具回补窗（1/6-1/17）：UK学校1月第一周返校，家长集中采购包书膜、手工材料、标签贴，Office类目sticky back plastic当前环比+73%且返校周为全年峰值；品类方向=透明自粘膜卷装、200支级扭扭棒、A4标签贴；最晚空运下单死线12/16，过线到仓即错过返校第一周。② 1月深度清洁+亲子手工双月（1/6-1/31）：元旦后'New Year reset'与'January clean'搜索进入高峰（home organisation全年第二高峰月），同时圣诞结束后家庭娱乐预算转向手工DIY，Crafts类目pipe cleaners for craft环比+170%、购买率9.96%转化极强；品类方向=免打孔收纳件（拖把架/扫把夹追加）、扭扭棒套装、儿童手工材料包（不含电池款）；死线12/16-12/19（收纳件12/16、手工类12/19）。③ 1月中下旬室内播种季启动（1/13-1/31）：UK园丁开始indoor seed sowing（番茄/辣椒/香草育苗），园艺绑扎与标签需求抬头；品类方向=黄麻绳/园艺扎带、可复用植物标签、小型温室夹；死线12/23。④ 情人节礼品窗（1/27-2/9搜索爬坡，2/10-2/14爆发）：Home类目personalised gifts环比+243%、sister gifts+0.68、「gifts for him」+0.66，手工针织情感礼物（crochet positive potato/星星/向日葵）是现成爆款路径，礼品属性完美匹配；品类方向=针织礼物玩偶+励志卡片、心形配件小物、非美妆类礼品包装（A4自封袋/缎带承接）；最晚空运下单死线1/15（到仓1/25-1/30，2/3前入仓赶上爬坡期，绝不能拖到1月下旬下单）。⑤ 情人节烘焙周边窗（1/27-2/10）：UK情人节在家烘焙习惯稳定，心形饼干模具、裱花嘴小套装（与圣诞模具同供应链换款）克重轻、产线复用；品类方向=不锈钢心形模具6件套、情人节纸杯蛋糕装饰插件（非食品）；死线1/15。⑥ 风险提示：当前wreath making supplies环比+1405%为圣诞前置脉冲，需求12/25即结束——任何1月前不能入仓的花环货都不要追，空运10-15天意味着现在下单1/2-1/7才到仓，圣诞花环窗口已关闭，标记2027-09备货期重扫（与花环扎带同清单）。整体节奏：12/16与12/19两个空运节点先锁开学季+清洁/手工月货，12/23锁播种季，1/15锁情人节货，全部空运不发海运。",
+  "notes": "早间09:10轮（5项）+午间13:40轮（4项）合并；keyword_validate 2026-12-09共11词PASS 5/NO_DATA 6（NO_DATA词已剔除或换词重验）；sheep toilet roll holder验证PASS但因树脂材质普遍超200g克重红线未入选。"
 }
