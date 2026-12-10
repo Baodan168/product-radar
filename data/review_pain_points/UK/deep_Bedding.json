@@ -1,0 +1,132 @@
+{
+ "site": "UK",
+ "category": "Bedding",
+ "fetched_at": "2026-12-09T15:19:33",
+ "targets": {
+  "B0FK5C6SK3": {
+   "title": "Self Tan Sleep Sack Set – Disposable Tanning Sheet Protector for Bed – Breathabl",
+   "sales": 38,
+   "count": 3,
+   "allStarsDone": true
+  }
+ },
+ "review_count": 3,
+ "pain_clusters": {},
+ "reviews": [
+  {
+   "asin": "B0FK5C6SK3",
+   "attributesOriginal": [
+    {
+     "Colour Name": "WHITE"
+    },
+    {
+     "Size": "Pack 4"
+    }
+   ],
+   "author": "Georgia",
+   "authorId": "AFA7ZQYKXA2WFNL3I3W7HCF2ZKZA",
+   "authorLink": "/gp/profile/amzn1.account.AFA7ZQYKXA2WFNL3I3W7HCF2ZKZA/ref=cm_cr_arp_d_gw_btm",
+   "authorVerified": false,
+   "content": "Horrible. Made the tanning process a waste of time because they make you sweat that much it all runs off. Laid in a puddle of tan. Not the vibe",
+   "country": "United Kingdom",
+   "createTime": "2026-12-09T05:33:52.423Z",
+   "date": "2026-06-27T00:00:00.000Z",
+   "dateOriginal": "27 June 2026",
+   "experience": false,
+   "free": false,
+   "helpfulOriginal": "",
+   "image": false,
+   "market": "UK",
+   "parent": "B0FK5BJMVP",
+   "reviewId": "UKR3QEPTVOZB0XRB",
+   "skus": [
+    "Colour Name: WHITE",
+    "Size: Pack 4"
+   ],
+   "source": "pangolinfo",
+   "star": 1,
+   "starOriginal": "1.0 out of 5 stars",
+   "title": "Not good",
+   "verified": true,
+   "video": false,
+   "vine": false
+  },
+  {
+   "asin": "B0FK5C6SK3",
+   "attributesOriginal": [
+    {
+     "Colour Name": "WHITE"
+    },
+    {
+     "Size": "Pack 4"
+    }
+   ],
+   "author": "pinkie8521",
+   "authorId": "AHYXSDVLBRPOXDSLKMLBMXZU27BQ",
+   "authorLink": "/gp/profile/amzn1.account.AHYXSDVLBRPOXDSLKMLBMXZU27BQ/ref=cm_cr_arp_d_gw_btm",
+   "authorVerified": false,
+   "content": "These were horrid - bought for when I hit a spray tan and they didn’t feel breathable, felt like I was cocooned in a plastic bag and they also rustle around so badly with the slightest movement which kept me and the rest of the house awake at night, I gave up half way through the night and pulled it off the bed!",
+   "country": "United Kingdom",
+   "createTime": "2026-12-09T05:33:52.423Z",
+   "date": "2026-05-18T00:00:00.000Z",
+   "dateOriginal": "18 May 2026",
+   "experience": false,
+   "free": false,
+   "helpfulOriginal": "One person found this helpful",
+   "image": false,
+   "likes": 1,
+   "market": "UK",
+   "parent": "B0FK5BJMVP",
+   "reviewId": "UKR2F6IHISO7NU58",
+   "skus": [
+    "Colour Name: WHITE",
+    "Size: Pack 4"
+   ],
+   "source": "pangolinfo",
+   "star": 1,
+   "starOriginal": "1.0 out of 5 stars",
+   "title": "Loud, sweaty, nasty!",
+   "verified": true,
+   "video": false,
+   "vine": false
+  },
+  {
+   "asin": "B0FK5C6SK3",
+   "attributesOriginal": [
+    {
+     "Colour Name": "WHITE"
+    },
+    {
+     "Size": "Pack 4"
+    }
+   ],
+   "author": "K",
+   "authorId": "AE5T3KXD3BRBMAOCR2E7BFCSTX6A",
+   "authorLink": "/gp/profile/amzn1.account.AE5T3KXD3BRBMAOCR2E7BFCSTX6A/ref=cm_cr_arp_d_gw_btm",
+   "authorVerified": false,
+   "content": "Not breathable, noisy whilst sleeping but ok.",
+   "country": "United Kingdom",
+   "createTime": "2026-12-09T05:33:52.423Z",
+   "date": "2026-05-26T00:00:00.000Z",
+   "dateOriginal": "26 May 2026",
+   "experience": false,
+   "free": false,
+   "helpfulOriginal": "",
+   "image": false,
+   "market": "UK",
+   "parent": "B0FK5BJMVP",
+   "reviewId": "UKR1TGAP5K39Z12V",
+   "skus": [
+    "Colour Name: WHITE",
+    "Size: Pack 4"
+   ],
+   "source": "pangolinfo",
+   "star": 3,
+   "starOriginal": "3.0 out of 5 stars",
+   "title": "Noisy",
+   "verified": true,
+   "video": false,
+   "vine": false
+  }
+ ]
+}

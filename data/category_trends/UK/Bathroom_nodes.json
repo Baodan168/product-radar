@@ -1,0 +1,494 @@
+{
+ "site": "UK",
+ "category": "Bathroom",
+ "query": "bathroom accessories",
+ "fetched_at": "2026-12-09T11:20:31",
+ "total_nodes": 100,
+ "picked": {
+  "categoryId": "11052681:66538820031:66538821031",
+  "name": "Home & Kitchen:Bathroom:Bathroom Accessories"
+ },
+ "nodes": [
+  {
+   "categoryId": "11052681:66538820031:66538821031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories"
+   ],
+   "productCount": 17096
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:66538824031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Holders & Dispensers",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Holders & Dispensers"
+   ],
+   "productCount": 6954
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:3178487031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Bathtub Accessories",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Bathtub Accessories"
+   ],
+   "productCount": 3239
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:3306149031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Shower Curtains, Hooks & Liners",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Shower Curtains, Hooks & Liners"
+   ],
+   "productCount": 1815
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:66538824031:378966011",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Holders & Dispensers:Lotion & Soap Dispensers",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Holders & Dispensers:Lotion & Soap Dispensers"
+   ],
+   "productCount": 1760
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:3178507031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Shower Accessories",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Shower Accessories"
+   ],
+   "productCount": 1713
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:3178487031:3178490031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Bathtub Accessories:Drain Stoppers",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Bathtub Accessories:Drain Stoppers"
+   ],
+   "productCount": 1472
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:3178067031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Toilet Accessories",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Toilet Accessories"
+   ],
+   "productCount": 1404
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:66538824031:378965011",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Holders & Dispensers:Soap Dishes",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Holders & Dispensers:Soap Dishes"
+   ],
+   "productCount": 1264
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:66538824031:3178505031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Holders & Dispensers:Toothbrush Holders",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Holders & Dispensers:Toothbrush Holders"
+   ],
+   "productCount": 1106
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:3178507031:3178508031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Shower Accessories:Shower Organiser",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Shower Accessories:Shower Organiser"
+   ],
+   "productCount": 1022
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:66538824031:3178503031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Holders & Dispensers:Tissue Holders",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Holders & Dispensers:Tissue Holders"
+   ],
+   "productCount": 939
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:3178067031:10709171",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Toilet Accessories:Toilet Brushes & Holders",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Toilet Accessories:Toilet Brushes & Holders"
+   ],
+   "productCount": 916
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:3178487031:3178491031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Bathtub Accessories:Drain Protectors",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Bathtub Accessories:Drain Protectors"
+   ],
+   "productCount": 869
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:3306149031:10709161",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Shower Curtains, Hooks & Liners:Shower Curtains",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Shower Curtains, Hooks & Liners:Shower Curtains"
+   ],
+   "productCount": 861
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:378968011",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Bathroom Mirrors",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Bathroom Mirrors"
+   ],
+   "productCount": 725
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:66538824031:3178506031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Holders & Dispensers:Cosmetic Trays",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Holders & Dispensers:Cosmetic Trays"
+   ],
+   "productCount": 594
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:3178348031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Bathroom Bins",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Bathroom Bins"
+   ],
+   "productCount": 459
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:3306149031:3178514031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Shower Curtains, Hooks & Liners:Shower Curtain Rods",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Shower Curtains, Hooks & Liners:Shower Curtain Rods"
+   ],
+   "productCount": 417
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:3306149031:28127435031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Shower Curtains, Hooks & Liners:Shower Curtain Hangers",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Shower Curtains, Hooks & Liners:Shower Curtain Hangers"
+   ],
+   "productCount": 410
+  },
+  {
+   "categoryId": "66538820031:66538821031",
+   "name": "Bathroom:Bathroom Accessories",
+   "nodePath": [
+    "Bathroom:Bathroom Accessories"
+   ],
+   "productCount": 353
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:3178072031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Towel Warmers",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Towel Warmers"
+   ],
+   "productCount": 338
+  },
+  {
+   "categoryId": "66538820031:66538821031:3306149031",
+   "name": "Bathroom:Bathroom Accessories:Shower Curtains, Hooks & Liners",
+   "nodePath": [
+    "Bathroom:Bathroom Accessories:Shower Curtains, Hooks & Liners"
+   ],
+   "productCount": 335
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:378968011:13944225031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Bathroom Mirrors:Wall-Mounted Vanity Mirrors",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Bathroom Mirrors:Wall-Mounted Vanity Mirrors"
+   ],
+   "productCount": 335
+  },
+  {
+   "categoryId": "66538820031:66538821031:3306149031:10709161",
+   "name": "Bathroom:Bathroom Accessories:Shower Curtains, Hooks & Liners:Shower Curtains",
+   "nodePath": [
+    "Bathroom:Bathroom Accessories:Shower Curtains, Hooks & Liners:Shower Curtains"
+   ],
+   "productCount": 332
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:66538824031:3178496031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Holders & Dispensers:Bathroom Trays",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Holders & Dispensers:Bathroom Trays"
+   ],
+   "productCount": 331
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:3178507031:3178509031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Shower Accessories:Shower Mats",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Shower Accessories:Shower Mats"
+   ],
+   "productCount": 329
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:66538824031:3968156031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Holders & Dispensers:Hair Dryer Holders",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Holders & Dispensers:Hair Dryer Holders"
+   ],
+   "productCount": 321
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:378968011:13944224031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Bathroom Mirrors:Countertop Vanity Mirrors",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Bathroom Mirrors:Countertop Vanity Mirrors"
+   ],
+   "productCount": 304
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:3178487031:3178492031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Bathtub Accessories:Splash Guards",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Bathtub Accessories:Splash Guards"
+   ],
+   "productCount": 282
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:3178507031:3178510031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Shower Accessories:Shower Squeegees",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Shower Accessories:Shower Squeegees"
+   ],
+   "productCount": 266
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:3306149031:28127435031:3178513031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Shower Curtains, Hooks & Liners:Shower Curtain Hangers:Shower Curtain Rings",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Shower Curtains, Hooks & Liners:Shower Curtain Hangers:Shower Curtain Rings"
+   ],
+   "productCount": 262
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:3178487031:526254031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Bathtub Accessories:Bathtub Pillows",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Bathtub Accessories:Bathtub Pillows"
+   ],
+   "productCount": 243
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:66538824031:3178498031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Holders & Dispensers:Containers",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Holders & Dispensers:Containers"
+   ],
+   "productCount": 219
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:3178487031:3178488031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Bathtub Accessories:Bathtub Mats",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Bathtub Accessories:Bathtub Mats"
+   ],
+   "productCount": 213
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:3178067031:3178068031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Toilet Accessories:Toilet Lid & Tank Covers",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Toilet Accessories:Toilet Lid & Tank Covers"
+   ],
+   "productCount": 212
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:66538824031:3178497031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Holders & Dispensers:Canisters",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Holders & Dispensers:Canisters"
+   ],
+   "productCount": 209
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:66538823031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Towel Holders",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Towel Holders"
+   ],
+   "productCount": 196
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:66538823031:2850807031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Towel Holders:Towel Racks",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Towel Holders:Towel Racks"
+   ],
+   "productCount": 190
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:3178347031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Bathroom Accessory Sets",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Bathroom Accessory Sets"
+   ],
+   "productCount": 166
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:3178067031:10591459031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Toilet Accessories:Toilet Lid Decals",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Toilet Accessories:Toilet Lid Decals"
+   ],
+   "productCount": 134
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:3306149031:28127435031:3178511031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Shower Curtains, Hooks & Liners:Shower Curtain Hangers:Decorative Shower Curtain Hooks",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Shower Curtains, Hooks & Liners:Shower Curtain Hangers:Decorative Shower Curtain Hooks"
+   ],
+   "productCount": 130
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:3178487031:3178489031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Bathtub Accessories:Bathtub Stickers",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Bathtub Accessories:Bathtub Stickers"
+   ],
+   "productCount": 124
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:66538824031:3178504031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Holders & Dispensers:Toilet Paper Storage Containers",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Holders & Dispensers:Toilet Paper Storage Containers"
+   ],
+   "productCount": 120
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:3178067031:3178069031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Toilet Accessories:Toilet Plungers & Holders",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Toilet Accessories:Toilet Plungers & Holders"
+   ],
+   "productCount": 115
+  },
+  {
+   "categoryId": "11052681:66538820031:3178078031:526253031",
+   "name": "Home & Kitchen:Bathroom:Children's Bath:Children's Bathroom Accessories",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Children's Bath:Children's Bathroom Accessories"
+   ],
+   "productCount": 85
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:3306149031:28967747031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Shower Curtains, Hooks & Liners:Shower Curtain Sets",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Shower Curtains, Hooks & Liners:Shower Curtain Sets"
+   ],
+   "productCount": 83
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:378968011:4005090031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Bathroom Mirrors:Shaving Mirrors",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Bathroom Mirrors:Shaving Mirrors"
+   ],
+   "productCount": 79
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:3178507031:378982011",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Shower Accessories:Shower Rails",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Shower Accessories:Shower Rails"
+   ],
+   "productCount": 63
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:66538824031:3178499031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Holders & Dispensers:Cup Holders",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Holders & Dispensers:Cup Holders"
+   ],
+   "productCount": 45
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:3306149031:3178512031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Shower Curtains, Hooks & Liners:Shower Curtain Liners",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Shower Curtains, Hooks & Liners:Shower Curtain Liners"
+   ],
+   "productCount": 37
+  },
+  {
+   "categoryId": "11052681:66538820031:3178078031:526253031:3178083031",
+   "name": "Home & Kitchen:Bathroom:Children's Bath:Children's Bathroom Accessories:Children's Bathroom Holders & Dispensers",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Children's Bath:Children's Bathroom Accessories:Children's Bathroom Holders & Dispensers"
+   ],
+   "productCount": 32
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:66538824031:378967011",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Holders & Dispensers:Tumblers",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Holders & Dispensers:Tumblers"
+   ],
+   "productCount": 27
+  },
+  {
+   "categoryId": "11052681:66538820031:3178078031:526253031:3178093031",
+   "name": "Home & Kitchen:Bathroom:Children's Bath:Children's Bathroom Accessories:Children's Shower Accessories",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Children's Bath:Children's Bathroom Accessories:Children's Shower Accessories"
+   ],
+   "productCount": 25
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:3178494031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Hand Dryers",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Hand Dryers"
+   ],
+   "productCount": 24
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:3178507031:3178502031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Shower Accessories:Shower Dispensers",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Shower Accessories:Shower Dispensers"
+   ],
+   "productCount": 24
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:66538822031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Bath Stools",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Bath Stools"
+   ],
+   "productCount": 20
+  },
+  {
+   "categoryId": "11052681:66538820031:3178078031:526253031:3178093031:3178094031",
+   "name": "Home & Kitchen:Bathroom:Children's Bath:Children's Bathroom Accessories:Children's Shower Accessories:Children's Shower Caddies",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Children's Bath:Children's Bathroom Accessories:Children's Shower Accessories:Children's Shower Caddies"
+   ],
+   "productCount": 18
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:3306149031:28127435031:3178515031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Shower Curtains, Hooks & Liners:Shower Curtain Hangers:Shower Curtain Roller Balls",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Shower Curtains, Hooks & Liners:Shower Curtain Hangers:Shower Curtain Roller Balls"
+   ],
+   "productCount": 14
+  },
+  {
+   "categoryId": "11052681:66538820031:3178078031:526253031:3178083031:3178086031",
+   "name": "Home & Kitchen:Bathroom:Children's Bath:Children's Bathroom Accessories:Children's Bathroom Holders & Dispensers:Children's Bathroom Tumblers",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Children's Bath:Children's Bathroom Accessories:Children's Bathroom Holders & Dispensers:Children's Bathroom Tumblers"
+   ],
+   "productCount": 13
+  }
+ ],
+ "picked_by": "manual-fix-fullpath-2026-12-09"
+}

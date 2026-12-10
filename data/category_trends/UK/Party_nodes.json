@@ -1,0 +1,497 @@
+{
+ "site": "UK",
+ "category": "Party",
+ "query": "party supplies",
+ "fetched_at": "2026-12-09T11:22:34",
+ "total_nodes": 100,
+ "picked": {
+  "categoryId": "468292:364234031",
+  "name": "Toys & Games:Party Supplies",
+  "nodePath": [
+   "Toys & Games:Party Supplies"
+  ],
+  "productCount": 18391
+ },
+ "nodes": [
+  {
+   "categoryId": "11052681:3063457031:27345384031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies"
+   ],
+   "productCount": 23986
+  },
+  {
+   "categoryId": "468292:364234031",
+   "name": "Toys & Games:Party Supplies",
+   "nodePath": [
+    "Toys & Games:Party Supplies"
+   ],
+   "productCount": 18391
+  },
+  {
+   "categoryId": "468292:364234031:5230718031",
+   "name": "Toys & Games:Party Supplies:Decorations",
+   "nodePath": [
+    "Toys & Games:Party Supplies:Decorations"
+   ],
+   "productCount": 14080
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031:27345385031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies:Decorations",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies:Decorations"
+   ],
+   "productCount": 11353
+  },
+  {
+   "categoryId": "468292:364234031:5230718031:364236031",
+   "name": "Toys & Games:Party Supplies:Decorations:Banners, Stickers & Confetti",
+   "nodePath": [
+    "Toys & Games:Party Supplies:Decorations:Banners, Stickers & Confetti"
+   ],
+   "productCount": 6341
+  },
+  {
+   "categoryId": "468292:364234031:5230718031:364236031:5230720031",
+   "name": "Toys & Games:Party Supplies:Decorations:Banners, Stickers & Confetti:Banners",
+   "nodePath": [
+    "Toys & Games:Party Supplies:Decorations:Banners, Stickers & Confetti:Banners"
+   ],
+   "productCount": 5360
+  },
+  {
+   "categoryId": "468292:364234031:5230718031:3084945031",
+   "name": "Toys & Games:Party Supplies:Decorations:Cake Decorations",
+   "nodePath": [
+    "Toys & Games:Party Supplies:Decorations:Cake Decorations"
+   ],
+   "productCount": 4505
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031:27345385031:3063542031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies:Decorations:Wedding Décor",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies:Decorations:Wedding Décor"
+   ],
+   "productCount": 3915
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031:15345968031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies:Party Packs",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies:Party Packs"
+   ],
+   "productCount": 3714
+  },
+  {
+   "categoryId": "468292:364234031:5230718031:3084945031:22936583031",
+   "name": "Toys & Games:Party Supplies:Decorations:Cake Decorations:Non-Edible Cake Toppers",
+   "nodePath": [
+    "Toys & Games:Party Supplies:Decorations:Cake Decorations:Non-Edible Cake Toppers"
+   ],
+   "productCount": 3376
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031:27345385031:15345975031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies:Decorations:Balloons",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies:Decorations:Balloons"
+   ],
+   "productCount": 2872
+  },
+  {
+   "categoryId": "468292:364234031:5230718031:364235031",
+   "name": "Toys & Games:Party Supplies:Decorations:Balloons",
+   "nodePath": [
+    "Toys & Games:Party Supplies:Decorations:Balloons"
+   ],
+   "productCount": 2350
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031:27345385031:3063542031:3063547031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies:Decorations:Wedding Décor:Reception Décor",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies:Decorations:Wedding Décor:Reception Décor"
+   ],
+   "productCount": 1768
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031:15345973031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies:Tableware",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies:Tableware"
+   ],
+   "productCount": 1732
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031:5230726031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies:Photobooth Props",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies:Photobooth Props"
+   ],
+   "productCount": 1634
+  },
+  {
+   "categoryId": "468292:364234031:5230728031",
+   "name": "Toys & Games:Party Supplies:Party Headwear, Eyewear & Accessories",
+   "nodePath": [
+    "Toys & Games:Party Supplies:Party Headwear, Eyewear & Accessories"
+   ],
+   "productCount": 1624
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031:15345964031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies:Favours",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies:Favours"
+   ],
+   "productCount": 1604
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031:15345967031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies:Party Games & Activities",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies:Party Games & Activities"
+   ],
+   "productCount": 1231
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031:27345385031:3063542031:3063543031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies:Decorations:Wedding Décor:Bridal Accessories",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies:Decorations:Wedding Décor:Bridal Accessories"
+   ],
+   "productCount": 1227
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031:27345385031:5230721031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies:Decorations:Confetti",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies:Decorations:Confetti"
+   ],
+   "productCount": 1202
+  },
+  {
+   "categoryId": "468292:364234031:5230718031:3084945031:22936582031",
+   "name": "Toys & Games:Party Supplies:Decorations:Cake Decorations:Non-Edible Cupcake Toppers",
+   "nodePath": [
+    "Toys & Games:Party Supplies:Decorations:Cake Decorations:Non-Edible Cupcake Toppers"
+   ],
+   "productCount": 1117
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031:27345385031:5230724031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies:Decorations:Streamers",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies:Decorations:Streamers"
+   ],
+   "productCount": 1036
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031:15345973031:15345982031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies:Tableware:Napkins",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies:Tableware:Napkins"
+   ],
+   "productCount": 1006
+  },
+  {
+   "categoryId": "468292:364234031:602169031",
+   "name": "Toys & Games:Party Supplies:Party Favours",
+   "nodePath": [
+    "Toys & Games:Party Supplies:Party Favours"
+   ],
+   "productCount": 987
+  },
+  {
+   "categoryId": "468292:364234031:602169031:26958012031",
+   "name": "Toys & Games:Party Supplies:Party Favours:Multi-Item Party Favour Packs",
+   "nodePath": [
+    "Toys & Games:Party Supplies:Party Favours:Multi-Item Party Favour Packs"
+   ],
+   "productCount": 868
+  },
+  {
+   "categoryId": "468292:364234031:5230718031:5230725031",
+   "name": "Toys & Games:Party Supplies:Decorations:Birthday Candles",
+   "nodePath": [
+    "Toys & Games:Party Supplies:Decorations:Birthday Candles"
+   ],
+   "productCount": 850
+  },
+  {
+   "categoryId": "468292:364234031:5230728031:3084948031",
+   "name": "Toys & Games:Party Supplies:Party Headwear, Eyewear & Accessories:Headwear",
+   "nodePath": [
+    "Toys & Games:Party Supplies:Party Headwear, Eyewear & Accessories:Headwear"
+   ],
+   "productCount": 839
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031:15345965031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies:Headwear",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies:Headwear"
+   ],
+   "productCount": 770
+  },
+  {
+   "categoryId": "468292:364234031:5230718031:364236031:5230722031",
+   "name": "Toys & Games:Party Supplies:Decorations:Banners, Stickers & Confetti:Garlands",
+   "nodePath": [
+    "Toys & Games:Party Supplies:Decorations:Banners, Stickers & Confetti:Garlands"
+   ],
+   "productCount": 763
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031:27345385031:15345980031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies:Decorations:Tissue Pom Poms",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies:Decorations:Tissue Pom Poms"
+   ],
+   "productCount": 727
+  },
+  {
+   "categoryId": "468292:364234031:5230728031:5230729031",
+   "name": "Toys & Games:Party Supplies:Party Headwear, Eyewear & Accessories:Eyewear",
+   "nodePath": [
+    "Toys & Games:Party Supplies:Party Headwear, Eyewear & Accessories:Eyewear"
+   ],
+   "productCount": 701
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031:15345964031:26958028031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies:Favours:Keyring Packs",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies:Favours:Keyring Packs"
+   ],
+   "productCount": 608
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031:27345385031:3063542031:3063545031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies:Decorations:Wedding Décor:Favours",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies:Decorations:Wedding Décor:Favours"
+   ],
+   "productCount": 583
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031:27345385031:15345977031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies:Decorations:Centrepieces",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies:Decorations:Centrepieces"
+   ],
+   "productCount": 571
+  },
+  {
+   "categoryId": "468292:364234031:5230730031",
+   "name": "Toys & Games:Party Supplies:Table Covers & Accessories",
+   "nodePath": [
+    "Toys & Games:Party Supplies:Table Covers & Accessories"
+   ],
+   "productCount": 555
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031:15345970031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies:Place Card Holders",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies:Place Card Holders"
+   ],
+   "productCount": 551
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031:5579498031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies:Place Cards",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies:Place Cards"
+   ],
+   "productCount": 438
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031:27345385031:15345979031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies:Decorations:Table Covers",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies:Decorations:Table Covers"
+   ],
+   "productCount": 415
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031:15345964031:26958027031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies:Favours:Boxes & Bags",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies:Favours:Boxes & Bags"
+   ],
+   "productCount": 387
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031:15345973031:15345981031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies:Tableware:Cups",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies:Tableware:Cups"
+   ],
+   "productCount": 381
+  },
+  {
+   "categoryId": "468292:364234031:14520121031",
+   "name": "Toys & Games:Party Supplies:Toss Games",
+   "nodePath": [
+    "Toys & Games:Party Supplies:Toss Games"
+   ],
+   "productCount": 374
+  },
+  {
+   "categoryId": "468292:364234031:5230730031:3084949031",
+   "name": "Toys & Games:Party Supplies:Table Covers & Accessories:Table Covers",
+   "nodePath": [
+    "Toys & Games:Party Supplies:Table Covers & Accessories:Table Covers"
+   ],
+   "productCount": 350
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031:15345973031:15345983031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies:Tableware:Plates",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies:Tableware:Plates"
+   ],
+   "productCount": 336
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031:15345964031:26958030031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies:Favours:Multi-Item Party Favour Packs",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies:Favours:Multi-Item Party Favour Packs"
+   ],
+   "productCount": 296
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031:27345385031:15345978031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies:Decorations:Luminarias",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies:Decorations:Luminarias"
+   ],
+   "productCount": 290
+  },
+  {
+   "categoryId": "468292:364234031:3084946031",
+   "name": "Toys & Games:Party Supplies:Invitations",
+   "nodePath": [
+    "Toys & Games:Party Supplies:Invitations"
+   ],
+   "productCount": 256
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031:27345385031:3063542031:15345984031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies:Decorations:Wedding Décor:Flower Girl Baskets",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies:Decorations:Wedding Décor:Flower Girl Baskets"
+   ],
+   "productCount": 234
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031:3028656031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies:Guestbooks",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies:Guestbooks"
+   ],
+   "productCount": 231
+  },
+  {
+   "categoryId": "468292:364234031:5230718031:364236031:5230723031",
+   "name": "Toys & Games:Party Supplies:Decorations:Banners, Stickers & Confetti:Stickers",
+   "nodePath": [
+    "Toys & Games:Party Supplies:Decorations:Banners, Stickers & Confetti:Stickers"
+   ],
+   "productCount": 205
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031:15345960031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies:Adult Novelty Party Supplies",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies:Adult Novelty Party Supplies"
+   ],
+   "productCount": 198
+  },
+  {
+   "categoryId": "468292:364234031:364238031",
+   "name": "Toys & Games:Party Supplies:Party Tableware",
+   "nodePath": [
+    "Toys & Games:Party Supplies:Party Tableware"
+   ],
+   "productCount": 191
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031:15345960031:26958025031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies:Adult Novelty Party Supplies:Party Favours",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies:Adult Novelty Party Supplies:Party Favours"
+   ],
+   "productCount": 181
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031:15345964031:26958027031:26958034031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies:Favours:Boxes & Bags:Drawstring Bag Packs",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies:Favours:Boxes & Bags:Drawstring Bag Packs"
+   ],
+   "productCount": 175
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031:15345964031:26958029031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies:Favours:Jewellery Packs",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies:Favours:Jewellery Packs"
+   ],
+   "productCount": 169
+  },
+  {
+   "categoryId": "468292:364234031:3084947031",
+   "name": "Toys & Games:Party Supplies:Noisemakers",
+   "nodePath": [
+    "Toys & Games:Party Supplies:Noisemakers"
+   ],
+   "productCount": 158
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031:15345964031:26958027031:26958032031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies:Favours:Boxes & Bags:Box Packs",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies:Favours:Boxes & Bags:Box Packs"
+   ],
+   "productCount": 156
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031:15345962031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies:Card Boxes",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies:Card Boxes"
+   ],
+   "productCount": 147
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031:15345964031:26958029031:26958036031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies:Favours:Jewellery Packs:Bracelet Packs",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies:Favours:Jewellery Packs:Bracelet Packs"
+   ],
+   "productCount": 147
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031:15345966031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies:Invitations",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies:Invitations"
+   ],
+   "productCount": 134
+  },
+  {
+   "categoryId": "364234031:5230718031:3084945031",
+   "name": "Party Supplies:Decorations:Cake Decorations",
+   "nodePath": [
+    "Party Supplies:Decorations:Cake Decorations"
+   ],
+   "productCount": 96
+  }
+ ]
+}

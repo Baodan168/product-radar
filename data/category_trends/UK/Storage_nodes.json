@@ -1,0 +1,497 @@
+{
+ "site": "UK",
+ "category": "Storage",
+ "query": "storage organisation",
+ "fetched_at": "2026-12-09T11:21:05",
+ "total_nodes": 100,
+ "picked": {
+  "categoryId": "11052681:3313444031",
+  "name": "Home & Kitchen:Storage & Organisation",
+  "nodePath": [
+   "Home & Kitchen:Storage & Organisation"
+  ],
+  "productCount": 32157
+ },
+ "nodes": [
+  {
+   "categoryId": "11052681:392546011:10707781",
+   "name": "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation"
+   ],
+   "productCount": 39065
+  },
+  {
+   "categoryId": "11052681:3313444031",
+   "name": "Home & Kitchen:Storage & Organisation",
+   "nodePath": [
+    "Home & Kitchen:Storage & Organisation"
+   ],
+   "productCount": 32157
+  },
+  {
+   "categoryId": "11052681:392546011:10707781:3313539031",
+   "name": "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Food Storage",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Food Storage"
+   ],
+   "productCount": 15432
+  },
+  {
+   "categoryId": "11052681:3313444031:3313455031",
+   "name": "Home & Kitchen:Storage & Organisation:Clothing & Wardrobe Storage",
+   "nodePath": [
+    "Home & Kitchen:Storage & Organisation:Clothing & Wardrobe Storage"
+   ],
+   "productCount": 11154
+  },
+  {
+   "categoryId": "11052681:392546011:10707781:3313562031",
+   "name": "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Racks & Holders",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Racks & Holders"
+   ],
+   "productCount": 9480
+  },
+  {
+   "categoryId": "11052681:3313444031:3313445031",
+   "name": "Home & Kitchen:Storage & Organisation:Baskets & Bins",
+   "nodePath": [
+    "Home & Kitchen:Storage & Organisation:Baskets & Bins"
+   ],
+   "productCount": 6387
+  },
+  {
+   "categoryId": "11052681:3313444031:3313504031",
+   "name": "Home & Kitchen:Storage & Organisation:Laundry & Cleaning",
+   "nodePath": [
+    "Home & Kitchen:Storage & Organisation:Laundry & Cleaning"
+   ],
+   "productCount": 5386
+  },
+  {
+   "categoryId": "11052681:392546011:10707781:3313539031:3313548031",
+   "name": "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Food Storage:Food Containers",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Food Storage:Food Containers"
+   ],
+   "productCount": 4918
+  },
+  {
+   "categoryId": "11052681:392546011:10707781:3313539031:3313544031",
+   "name": "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Food Storage:Food Carriers",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Food Storage:Food Carriers"
+   ],
+   "productCount": 4147
+  },
+  {
+   "categoryId": "11052681:392546011:10707781:2722825031",
+   "name": "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Shopping Bags & Baskets",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Shopping Bags & Baskets"
+   ],
+   "productCount": 3963
+  },
+  {
+   "categoryId": "11052681:3313444031:3313445031:3313451031",
+   "name": "Home & Kitchen:Storage & Organisation:Baskets & Bins:Storage Boxes",
+   "nodePath": [
+    "Home & Kitchen:Storage & Organisation:Baskets & Bins:Storage Boxes"
+   ],
+   "productCount": 3478
+  },
+  {
+   "categoryId": "11052681:3313444031:3313492031",
+   "name": "Home & Kitchen:Storage & Organisation:Home Storage Hooks",
+   "nodePath": [
+    "Home & Kitchen:Storage & Organisation:Home Storage Hooks"
+   ],
+   "productCount": 3449
+  },
+  {
+   "categoryId": "11052681:392546011:10707781:3313582031",
+   "name": "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Vacuum Flasks",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Vacuum Flasks"
+   ],
+   "productCount": 3324
+  },
+  {
+   "categoryId": "11052681:3313444031:3313517031",
+   "name": "Home & Kitchen:Storage & Organisation:Racks, Shelves & Drawers",
+   "nodePath": [
+    "Home & Kitchen:Storage & Organisation:Racks, Shelves & Drawers"
+   ],
+   "productCount": 3164
+  },
+  {
+   "categoryId": "11052681:392546011:10707781:3313582031:22959826031",
+   "name": "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Vacuum Flasks:Insulated Drinks Containers",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Vacuum Flasks:Insulated Drinks Containers"
+   ],
+   "productCount": 2929
+  },
+  {
+   "categoryId": "11052681:392546011:10707781:3313557031",
+   "name": "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Preserving",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Preserving"
+   ],
+   "productCount": 2684
+  },
+  {
+   "categoryId": "11052681:392546011:10707781:3313539031:3313553031",
+   "name": "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Food Storage:Food & Sandwich Bags",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Food Storage:Food & Sandwich Bags"
+   ],
+   "productCount": 2578
+  },
+  {
+   "categoryId": "11052681:392546011:10707781:3313539031:3313548031:3313552031",
+   "name": "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Food Storage:Food Containers:Containers",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Food Storage:Food Containers:Containers"
+   ],
+   "productCount": 2435
+  },
+  {
+   "categoryId": "11052681:392546011:10707781:3313534031",
+   "name": "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Dressing & Spice Dispensers",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Dressing & Spice Dispensers"
+   ],
+   "productCount": 2247
+  },
+  {
+   "categoryId": "11052681:392546011:10707781:3313539031:3313555031",
+   "name": "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Food Storage:Storage Jars & Canisters",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Food Storage:Storage Jars & Canisters"
+   ],
+   "productCount": 2149
+  },
+  {
+   "categoryId": "11052681:392546011:10707781:2722825031:1769594031",
+   "name": "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Shopping Bags & Baskets:Reusable Shopper Bags",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Shopping Bags & Baskets:Reusable Shopper Bags"
+   ],
+   "productCount": 1978
+  },
+  {
+   "categoryId": "11052681:392546011:10707781:3313539031:3313548031:3313551031",
+   "name": "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Food Storage:Food Containers:Container Sets",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Food Storage:Food Containers:Container Sets"
+   ],
+   "productCount": 1963
+  },
+  {
+   "categoryId": "11052681:3313444031:3313517031:3028629031",
+   "name": "Home & Kitchen:Storage & Organisation:Racks, Shelves & Drawers:Floating Shelves",
+   "nodePath": [
+    "Home & Kitchen:Storage & Organisation:Racks, Shelves & Drawers:Floating Shelves"
+   ],
+   "productCount": 1908
+  },
+  {
+   "categoryId": "11052681:3313444031:3313524031",
+   "name": "Home & Kitchen:Storage & Organisation:Waste & Recycling",
+   "nodePath": [
+    "Home & Kitchen:Storage & Organisation:Waste & Recycling"
+   ],
+   "productCount": 1797
+  },
+  {
+   "categoryId": "11052681:3313444031:3313445031:3028517031",
+   "name": "Home & Kitchen:Storage & Organisation:Baskets & Bins:Baskets",
+   "nodePath": [
+    "Home & Kitchen:Storage & Organisation:Baskets & Bins:Baskets"
+   ],
+   "productCount": 1752
+  },
+  {
+   "categoryId": "11052681:3313444031:3313445031:3028517031:3028520031",
+   "name": "Home & Kitchen:Storage & Organisation:Baskets & Bins:Baskets:Shelf Baskets",
+   "nodePath": [
+    "Home & Kitchen:Storage & Organisation:Baskets & Bins:Baskets:Shelf Baskets"
+   ],
+   "productCount": 1643
+  },
+  {
+   "categoryId": "11052681:392546011:10707781:3313557031:3313561031",
+   "name": "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Preserving:Lids",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Preserving:Lids"
+   ],
+   "productCount": 1641
+  },
+  {
+   "categoryId": "11052681:3313444031:3313492031:3313497031",
+   "name": "Home & Kitchen:Storage & Organisation:Home Storage Hooks:Multi-Purpose Hooks",
+   "nodePath": [
+    "Home & Kitchen:Storage & Organisation:Home Storage Hooks:Multi-Purpose Hooks"
+   ],
+   "productCount": 1623
+  },
+  {
+   "categoryId": "11052681:3313444031:3313455031:27019577031",
+   "name": "Home & Kitchen:Storage & Organisation:Clothing & Wardrobe Storage:Shoe Organisers",
+   "nodePath": [
+    "Home & Kitchen:Storage & Organisation:Clothing & Wardrobe Storage:Shoe Organisers"
+   ],
+   "productCount": 1585
+  },
+  {
+   "categoryId": "11052681:392546011:10707781:28967719031",
+   "name": "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Kitchen Storage Accessories",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Kitchen Storage Accessories"
+   ],
+   "productCount": 1573
+  },
+  {
+   "categoryId": "11052681:3313444031:3313455031:3313457031",
+   "name": "Home & Kitchen:Storage & Organisation:Clothing & Wardrobe Storage:Clothes Covers",
+   "nodePath": [
+    "Home & Kitchen:Storage & Organisation:Clothing & Wardrobe Storage:Clothes Covers"
+   ],
+   "productCount": 1549
+  },
+  {
+   "categoryId": "11052681:3313444031:3313455031:3313461031",
+   "name": "Home & Kitchen:Storage & Organisation:Clothing & Wardrobe Storage:Hangers",
+   "nodePath": [
+    "Home & Kitchen:Storage & Organisation:Clothing & Wardrobe Storage:Hangers"
+   ],
+   "productCount": 1527
+  },
+  {
+   "categoryId": "11052681:392546011:10707781:3313539031:3313544031:3313546031",
+   "name": "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Food Storage:Food Carriers:Lunch Bags",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Food Storage:Food Carriers:Lunch Bags"
+   ],
+   "productCount": 1210
+  },
+  {
+   "categoryId": "11052681:392546011:10707781:3313562031:3313567031",
+   "name": "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Racks & Holders:Dish Drainers",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Racks & Holders:Dish Drainers"
+   ],
+   "productCount": 1193
+  },
+  {
+   "categoryId": "11052681:392546011:10707781:3313582031:22959826031:22959828031",
+   "name": "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Vacuum Flasks:Insulated Drinks Containers:Cups & Mugs",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Vacuum Flasks:Insulated Drinks Containers:Cups & Mugs"
+   ],
+   "productCount": 1185
+  },
+  {
+   "categoryId": "11052681:392546011:10707781:3313539031:3313544031:3000332031",
+   "name": "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Food Storage:Food Carriers:Cake Boxes",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Food Storage:Food Carriers:Cake Boxes"
+   ],
+   "productCount": 1162
+  },
+  {
+   "categoryId": "11052681:3313444031:3313504031:3313510031",
+   "name": "Home & Kitchen:Storage & Organisation:Laundry & Cleaning:Laundry Baskets",
+   "nodePath": [
+    "Home & Kitchen:Storage & Organisation:Laundry & Cleaning:Laundry Baskets"
+   ],
+   "productCount": 1147
+  },
+  {
+   "categoryId": "11052681:3313444031:3313504031:3313506031",
+   "name": "Home & Kitchen:Storage & Organisation:Laundry & Cleaning:Clothes Drying Racks",
+   "nodePath": [
+    "Home & Kitchen:Storage & Organisation:Laundry & Cleaning:Clothes Drying Racks"
+   ],
+   "productCount": 1096
+  },
+  {
+   "categoryId": "11052681:392546011:10707781:2722825031:3313581031",
+   "name": "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Shopping Bags & Baskets:Wine & Bottle Bags",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Shopping Bags & Baskets:Wine & Bottle Bags"
+   ],
+   "productCount": 1081
+  },
+  {
+   "categoryId": "11052681:3313444031:3313492031:3313493031",
+   "name": "Home & Kitchen:Storage & Organisation:Home Storage Hooks:Coat Hooks",
+   "nodePath": [
+    "Home & Kitchen:Storage & Organisation:Home Storage Hooks:Coat Hooks"
+   ],
+   "productCount": 1047
+  },
+  {
+   "categoryId": "11052681:3313444031:3313504031:3313509031",
+   "name": "Home & Kitchen:Storage & Organisation:Laundry & Cleaning:Laundry Bags",
+   "nodePath": [
+    "Home & Kitchen:Storage & Organisation:Laundry & Cleaning:Laundry Bags"
+   ],
+   "productCount": 1021
+  },
+  {
+   "categoryId": "11052681:392546011:10707781:3313582031:22959826031:3313583031",
+   "name": "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Vacuum Flasks:Insulated Drinks Containers:Drink Flasks",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Vacuum Flasks:Insulated Drinks Containers:Drink Flasks"
+   ],
+   "productCount": 965
+  },
+  {
+   "categoryId": "11052681:392546011:10707781:3313562031:3313575031",
+   "name": "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Racks & Holders:Spice Racks",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Racks & Holders:Spice Racks"
+   ],
+   "productCount": 934
+  },
+  {
+   "categoryId": "11052681:3313444031:3313455031:3313474031",
+   "name": "Home & Kitchen:Storage & Organisation:Clothing & Wardrobe Storage:Space Saver Bags",
+   "nodePath": [
+    "Home & Kitchen:Storage & Organisation:Clothing & Wardrobe Storage:Space Saver Bags"
+   ],
+   "productCount": 890
+  },
+  {
+   "categoryId": "11052681:392546011:10707781:3313557031:3313559031",
+   "name": "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Preserving:Jars",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Preserving:Jars"
+   ],
+   "productCount": 840
+  },
+  {
+   "categoryId": "11052681:392546011:10707781:3313562031:3313580031",
+   "name": "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Racks & Holders:Utensil Holders & Organisers",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Racks & Holders:Utensil Holders & Organisers"
+   ],
+   "productCount": 829
+  },
+  {
+   "categoryId": "11052681:3313444031:3313504031:3313513031",
+   "name": "Home & Kitchen:Storage & Organisation:Laundry & Cleaning:Laundry Pegs",
+   "nodePath": [
+    "Home & Kitchen:Storage & Organisation:Laundry & Cleaning:Laundry Pegs"
+   ],
+   "productCount": 740
+  },
+  {
+   "categoryId": "11052681:3313444031:3313455031:3313475031",
+   "name": "Home & Kitchen:Storage & Organisation:Clothing & Wardrobe Storage:Tidy Rails",
+   "nodePath": [
+    "Home & Kitchen:Storage & Organisation:Clothing & Wardrobe Storage:Tidy Rails"
+   ],
+   "productCount": 734
+  },
+  {
+   "categoryId": "11052681:392546011:10707781:3313539031:3313544031:3313547031",
+   "name": "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Food Storage:Food Carriers:Lunch Boxes",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Food Storage:Food Carriers:Lunch Boxes"
+   ],
+   "productCount": 728
+  },
+  {
+   "categoryId": "11052681:392546011:10707781:3313582031:22959826031:22959829031",
+   "name": "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Vacuum Flasks:Insulated Drinks Containers:Tumblers",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Vacuum Flasks:Insulated Drinks Containers:Tumblers"
+   ],
+   "productCount": 720
+  },
+  {
+   "categoryId": "11052681:392546011:10707781:3313562031:13944236031",
+   "name": "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Racks & Holders:Wine Racks & Cabinets",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Racks & Holders:Wine Racks & Cabinets"
+   ],
+   "productCount": 706
+  },
+  {
+   "categoryId": "11052681:392546011:10707781:3313539031:3313544031:3313540031",
+   "name": "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Food Storage:Food Carriers:Bento Boxes",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Food Storage:Food Carriers:Bento Boxes"
+   ],
+   "productCount": 670
+  },
+  {
+   "categoryId": "11052681:3313444031:3313455031:3313481031",
+   "name": "Home & Kitchen:Storage & Organisation:Clothing & Wardrobe Storage:Wardrobe Storage Accessories",
+   "nodePath": [
+    "Home & Kitchen:Storage & Organisation:Clothing & Wardrobe Storage:Wardrobe Storage Accessories"
+   ],
+   "productCount": 666
+  },
+  {
+   "categoryId": "11052681:3313444031:3313455031:3313468031",
+   "name": "Home & Kitchen:Storage & Organisation:Clothing & Wardrobe Storage:Hanging Shelves",
+   "nodePath": [
+    "Home & Kitchen:Storage & Organisation:Clothing & Wardrobe Storage:Hanging Shelves"
+   ],
+   "productCount": 626
+  },
+  {
+   "categoryId": "11052681:392546011:10707781:3313562031:3313572031",
+   "name": "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Racks & Holders:Mug Holders",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Racks & Holders:Mug Holders"
+   ],
+   "productCount": 622
+  },
+  {
+   "categoryId": "11052681:3313444031:3313492031:3313496031",
+   "name": "Home & Kitchen:Storage & Organisation:Home Storage Hooks:Key Hooks",
+   "nodePath": [
+    "Home & Kitchen:Storage & Organisation:Home Storage Hooks:Key Hooks"
+   ],
+   "productCount": 621
+  },
+  {
+   "categoryId": "11052681:392546011:10707781:3313562031:13944236031:3187092031",
+   "name": "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Racks & Holders:Wine Racks & Cabinets:Wine Racks",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Racks & Holders:Wine Racks & Cabinets:Wine Racks"
+   ],
+   "productCount": 614
+  },
+  {
+   "categoryId": "11052681:3313444031:3313455031:3313461031:3313466031",
+   "name": "Home & Kitchen:Storage & Organisation:Clothing & Wardrobe Storage:Hangers:Standard Hangers",
+   "nodePath": [
+    "Home & Kitchen:Storage & Organisation:Clothing & Wardrobe Storage:Hangers:Standard Hangers"
+   ],
+   "productCount": 605
+  },
+  {
+   "categoryId": "11052681:392546011:10707781:3313562031:3313580031:26958020031",
+   "name": "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Racks & Holders:Utensil Holders & Organisers:Utensil Crocks",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Racks & Holders:Utensil Holders & Organisers:Utensil Crocks"
+   ],
+   "productCount": 597
+  },
+  {
+   "categoryId": "11052681:3313444031:3313504031:3313505031",
+   "name": "Home & Kitchen:Storage & Organisation:Laundry & Cleaning:Washing Lines",
+   "nodePath": [
+    "Home & Kitchen:Storage & Organisation:Laundry & Cleaning:Washing Lines"
+   ],
+   "productCount": 597
+  }
+ ]
+}

@@ -1,0 +1,1438 @@
+{
+ "site": "UK",
+ "updated_at": "2026-12-09T15:32:57",
+ "note": "近3月词池搜索量总和排序；mom=近3月环比(1.0=持平)",
+ "rows": [
+  {
+   "category": "Sports",
+   "node": "Sports & Outdoors:Sports & Outdoor Recreation Accessories",
+   "top_keywords": [
+    {
+     "kw": "water bottle",
+     "sv": 244360,
+     "mom": -0.14
+    },
+    {
+     "kw": "camping toilet",
+     "sv": 27575,
+     "mom": -0.35
+    },
+    {
+     "kw": "air up water bottle",
+     "sv": 23355,
+     "mom": -0.11
+    },
+    {
+     "kw": "bottle bottle",
+     "sv": 62178,
+     "mom": -0.39
+    },
+    {
+     "kw": "nike water bottle",
+     "sv": 10075,
+     "mom": -0.2
+    },
+    {
+     "kw": "portable toilets for adults",
+     "sv": 15398,
+     "mom": 0.49
+    },
+    {
+     "kw": "sports water bottle",
+     "sv": 9607,
+     "mom": -0.12
+    },
+    {
+     "kw": "kids water bottles",
+     "sv": 18172,
+     "mom": -0.37
+    },
+    {
+     "kw": "owala water bottle",
+     "sv": 196888,
+     "mom": -0.14
+    },
+    {
+     "kw": "water bottle kids",
+     "sv": 15135,
+     "mom": -0.07
+    }
+   ],
+   "searches_recent_3m": 2251463,
+   "top_asins": [
+    {
+     "asin": "B0CN51YR71",
+     "sales": 1369,
+     "title": "adidas Unisex Tiro 0.5 Litre Bottle, black/white, One Size"
+    },
+    {
+     "asin": "B0CZ15Z7KB",
+     "sales": 918,
+     "title": "adidas TIRO 0.75L Bottle"
+    },
+    {
+     "asin": "B0GPVSTRYJ",
+     "sales": 304,
+     "title": "NTIERA Replacement Lid for Owala Freesip, Compatible with Ow"
+    },
+    {
+     "asin": "B0FKGZDMSQ",
+     "sales": 168,
+     "title": "Digit Clicker Counter,Handheld Counter Hand Mechanical Count"
+    },
+    {
+     "asin": "B0DNZ8YPQS",
+     "sales": 129,
+     "title": "Nuovoware Water Bottle Carrier Bag, 750ml, MilkWhite"
+    }
+   ],
+   "return_ratio": 1.1463,
+   "avg_return_ratio": 2.7315,
+   "official_top_keywords": [
+    "water bottle",
+    "sports water bottle",
+    "nike water bottle",
+    "drinks bottle",
+    "sports bottle"
+   ],
+   "new_sales_ratio": 0.0645,
+   "top3_seller_crn": 0.2776
+  },
+  {
+   "category": "Cleaning",
+   "node": "Home & Kitchen:Cleaning Supplies",
+   "top_keywords": [
+    {
+     "kw": "washing machine cleaner",
+     "sv": 114149,
+     "mom": -0.16
+    },
+    {
+     "kw": "dettol laundry sanitiser",
+     "sv": 25599,
+     "mom": 0.22
+    },
+    {
+     "kw": "suede cleaner",
+     "sv": 15052,
+     "mom": -0.27
+    },
+    {
+     "kw": "dettol washing machine cleaner",
+     "sv": 9537,
+     "mom": -0.12
+    },
+    {
+     "kw": "viakal",
+     "sv": 24686,
+     "mom": -0.0
+    },
+    {
+     "kw": "dettol",
+     "sv": 27402,
+     "mom": -0.07
+    },
+    {
+     "kw": "mr muscle",
+     "sv": 7025,
+     "mom": 0.02
+    },
+    {
+     "kw": "ecover",
+     "sv": 16490,
+     "mom": 0.01
+    },
+    {
+     "kw": "fairy liquid",
+     "sv": 76480,
+     "mom": 0.01
+    },
+    {
+     "kw": "soda crystals",
+     "sv": 16281,
+     "mom": -0.12
+    }
+   ],
+   "searches_recent_3m": 1251358,
+   "top_asins": [
+    {
+     "asin": "B073D1Y4K9",
+     "sales": 10859,
+     "title": "Dettol Washing Machine Cleaner, Lemon, Antibacterial 250ml"
+    },
+    {
+     "asin": "B07V3SF4XG",
+     "sales": 523,
+     "title": "McKLords Hydrogen Peroxide 3%, 500ml"
+    },
+    {
+     "asin": "B0009XXHCQ",
+     "sales": 156,
+     "title": "Aga Enamel Cleaner"
+    },
+    {
+     "asin": "B009K1U65Y",
+     "sales": 141,
+     "title": "2 x 10 kg General Purpose 'Rags-In-A-Bag' Various types of m"
+    },
+    {
+     "asin": "B00VZ6JR98",
+     "sales": 103,
+     "title": "Angelus Easy Cleaner 8 Oz. by USA"
+    }
+   ],
+   "return_ratio": 0.651,
+   "avg_return_ratio": 3.3826,
+   "official_top_keywords": [
+    "vax carpet cleaner solution"
+   ],
+   "new_sales_ratio": 0.0085,
+   "top3_seller_crn": 0.6022
+  },
+  {
+   "category": "Home",
+   "node": "Home & Kitchen:Home Accessories",
+   "top_keywords": [
+    {
+     "kw": "personalised gifts",
+     "sv": 70262,
+     "mom": 2.43
+    },
+    {
+     "kw": "alarm clock",
+     "sv": 80030,
+     "mom": 0.54
+    },
+    {
+     "kw": "photo frame",
+     "sv": 42452,
+     "mom": 0.18
+    },
+    {
+     "kw": "a4 frame",
+     "sv": 37611,
+     "mom": 0.01
+    },
+    {
+     "kw": "alarm clocks bedside",
+     "sv": 31675,
+     "mom": 0.5
+    },
+    {
+     "kw": "digital clock",
+     "sv": 28498,
+     "mom": 0.46
+    },
+    {
+     "kw": "sister gifts",
+     "sv": 20586,
+     "mom": 0.68
+    },
+    {
+     "kw": "clock",
+     "sv": 23809,
+     "mom": 0.3
+    },
+    {
+     "kw": "personalised gifts for women",
+     "sv": 12460,
+     "mom": -0.35
+    },
+    {
+     "kw": "canvas",
+     "sv": 18677,
+     "mom": -0.04
+    }
+   ],
+   "searches_recent_3m": 1031813,
+   "top_asins": [
+    {
+     "asin": "B08T7VWKBS",
+     "sales": 4429,
+     "title": "Personalised Canvas Photo Canvas Custom Birthday Gifts Pictu"
+    },
+    {
+     "asin": "B0GQ39XV51",
+     "sales": 2436,
+     "title": "Thank You Gift, Handmade Crochet Star, Thank You Gifts For W"
+    },
+    {
+     "asin": "B0GWP9NCG1",
+     "sales": 1627,
+     "title": "Graduation Gifts for Hers Him, Handmade Emotional Support Cr"
+    },
+    {
+     "asin": "B083KMCHRH",
+     "sales": 723,
+     "title": "Braun Digital Travel Alarm Clock with Snooze, Compact Size, "
+    },
+    {
+     "asin": "B0BVZV6QQZ",
+     "sales": 682,
+     "title": "Cello Battery Tea Lights - Waterproof Submersible LED Tea Li"
+    }
+   ],
+   "return_ratio": 1.4271,
+   "avg_return_ratio": 2.7774,
+   "official_top_keywords": [
+    "mens aftershave",
+    "hamper basket",
+    "aftershave men",
+    "gift basket",
+    "hamper baskets for gifts empty"
+   ],
+   "new_sales_ratio": 0.0,
+   "top3_seller_crn": 0.6605
+  },
+  {
+   "category": "Party",
+   "node": "Toys & Games:Party Supplies",
+   "top_keywords": [
+    {
+     "kw": "helium balloon canister",
+     "sv": 57318,
+     "mom": 0.05
+    },
+    {
+     "kw": "balloons",
+     "sv": 55516,
+     "mom": 0.0
+    },
+    {
+     "kw": "balloon pump",
+     "sv": 24970,
+     "mom": -0.14
+    },
+    {
+     "kw": "glow sticks",
+     "sv": 50399,
+     "mom": 0.44
+    },
+    {
+     "kw": "balloon arch kit",
+     "sv": 17725,
+     "mom": -0.36
+    },
+    {
+     "kw": "helium",
+     "sv": 15719,
+     "mom": 0.09
+    },
+    {
+     "kw": "balloon pump electric",
+     "sv": 12810,
+     "mom": -0.08
+    },
+    {
+     "kw": "helium gas for balloons",
+     "sv": 8802,
+     "mom": -0.09
+    },
+    {
+     "kw": "helium tank",
+     "sv": 8386,
+     "mom": 0.22
+    },
+    {
+     "kw": "party bag fillers",
+     "sv": 24843,
+     "mom": 0.03
+    }
+   ],
+   "searches_recent_3m": 1029486,
+   "top_asins": [
+    {
+     "asin": "B07ZL3WP3Y",
+     "sales": 5029,
+     "title": "Pack of 30 x 40cm (16\") Giant Party Sparklers - Great for We"
+    },
+    {
+     "asin": "B01H69OP0I",
+     "sales": 4310,
+     "title": "Disposable Helium Gas Canister, 50 x 9 Inch Latex Balloons"
+    },
+    {
+     "asin": "B0CPXQKZ41",
+     "sales": 2132,
+     "title": "Electric Balloon Pump UK, Portable 2 Modes Balloon Inflator "
+    },
+    {
+     "asin": "B0DGY2KR7B",
+     "sales": 1572,
+     "title": "Premium Party Glow Sticks for Kids- 50 Pcs Glow in the Dark "
+    },
+    {
+     "asin": "B08T68KMR9",
+     "sales": 975,
+     "title": "HENBRANDT 10 Boxes of Fun Snaps Party Bangers Bang Snap Fire"
+    }
+   ],
+   "return_ratio": 2.1495,
+   "avg_return_ratio": 1.7515,
+   "official_top_keywords": [
+    "balloon pump",
+    "helium balloon canister",
+    "balloon pump electric",
+    "electric balloon pump",
+    "sparklers"
+   ],
+   "new_sales_ratio": 0.0233,
+   "top3_seller_crn": 0.2155
+  },
+  {
+   "category": "Storage",
+   "node": "Home & Kitchen:Storage & Organisation",
+   "top_keywords": [
+    {
+     "kw": "plastic storage box with lid",
+     "sv": 57728,
+     "mom": 0.13
+    },
+    {
+     "kw": "storage boxes with lids",
+     "sv": 113576,
+     "mom": 0.12
+    },
+    {
+     "kw": "wicker basket",
+     "sv": 24400,
+     "mom": 0.34
+    },
+    {
+     "kw": "bedroom bin",
+     "sv": 17106,
+     "mom": 0.13
+    },
+    {
+     "kw": "really useful box",
+     "sv": 15761,
+     "mom": 0.01
+    },
+    {
+     "kw": "medal display",
+     "sv": 11514,
+     "mom": 0.25
+    },
+    {
+     "kw": "waste paper bin",
+     "sv": 9924,
+     "mom": 0.11
+    },
+    {
+     "kw": "really useful storage box",
+     "sv": 9328,
+     "mom": 0.18
+    },
+    {
+     "kw": "stackable storage boxes",
+     "sv": 9259,
+     "mom": -0.09
+    },
+    {
+     "kw": "wicker",
+     "sv": 5624,
+     "mom": 1.27
+    }
+   ],
+   "searches_recent_3m": 936933,
+   "top_asins": [
+    {
+     "asin": "B0D3FDXRT1",
+     "sales": 1245,
+     "title": "Wrappybag Mattress Bag for Moving - Opaque Storage Cover Dou"
+    },
+    {
+     "asin": "B077MKGHXN",
+     "sales": 584,
+     "title": "BoxLegend V3 Shirt Folding Board T Shirts Folder, Black"
+    },
+    {
+     "asin": "B0DGXY6NS6",
+     "sales": 452,
+     "title": "Really Useful Plastic Storage Box 48 Litre Clear (Pack of 3)"
+    },
+    {
+     "asin": "B0DC1Z8N25",
+     "sales": 357,
+     "title": "Mr. Pen- Sealing Bag Chip Clips, 40 Pack, 4 Sizes (2.5\", 3.3"
+    },
+    {
+     "asin": "B0GTMTSWPZ",
+     "sales": 340,
+     "title": "Rotary Washing Line Cover – Waterproof Heavy Duty Green Aire"
+    }
+   ],
+   "return_ratio": 2.8561,
+   "avg_return_ratio": 2.7774,
+   "official_top_keywords": [
+    "drawer liners",
+    "bicarbonate of soda",
+    "waste paper bin",
+    "bicarbonate of soda for cleaning",
+    "kitchen drawer liner"
+   ],
+   "new_sales_ratio": 0.036,
+   "top3_seller_crn": 0.4426
+  },
+  {
+   "category": "Kitchen",
+   "node": "Home & Kitchen:Cooking & Dining",
+   "top_keywords": [
+    {
+     "kw": "mug warmer",
+     "sv": 21801,
+     "mom": 2.89
+    },
+    {
+     "kw": "gifts for him",
+     "sv": 42459,
+     "mom": 0.66
+    },
+    {
+     "kw": "frying pan",
+     "sv": 43428,
+     "mom": 0.3
+    },
+    {
+     "kw": "desk accessories",
+     "sv": 20861,
+     "mom": 0.21
+    },
+    {
+     "kw": "gifts for dad",
+     "sv": 34247,
+     "mom": 0.39
+    },
+    {
+     "kw": "stainless steel frying pan",
+     "sv": 39709,
+     "mom": 0.57
+    },
+    {
+     "kw": "gadgets for men",
+     "sv": 31558,
+     "mom": 0.5
+    },
+    {
+     "kw": "saucepan set",
+     "sv": 32248,
+     "mom": 0.39
+    },
+    {
+     "kw": "saucepan",
+     "sv": 16738,
+     "mom": 0.33
+    },
+    {
+     "kw": "candle warmer",
+     "sv": 78984,
+     "mom": 2.39
+    }
+   ],
+   "searches_recent_3m": 869829,
+   "top_asins": [
+    {
+     "asin": "B09K82CDFB",
+     "sales": 6475,
+     "title": "Tefal Comfort Max Stainless Steel Frying Pan 26 cm, Thermo-S"
+    },
+    {
+     "asin": "B0H1N29NSB",
+     "sales": 2987,
+     "title": "PYREX Ideal Air Fryer Glass Baking Dish 20 x 14 cm with Deta"
+    },
+    {
+     "asin": "B0HHJZC4B5",
+     "sales": 2482,
+     "title": "Cuisinart Chef’s Classic™ 24cm Stainless Steel Frying Pan"
+    },
+    {
+     "asin": "B0DWNJ6ZVB",
+     "sales": 2288,
+     "title": "Swan Townhouse 18cm Stainless Steel Saucepan with Glass Lid,"
+    },
+    {
+     "asin": "B0B8HRV2T6",
+     "sales": 1480,
+     "title": "Krups Nespresso VERTUO POP XN9201 Capsule Coffee Maker, Espr"
+    }
+   ],
+   "return_ratio": 2.8304,
+   "avg_return_ratio": 3.0557,
+   "official_top_keywords": [
+    "hexclad",
+    "frying pan",
+    "egg poacher",
+    "stainless steel frying pan",
+    "saucepan set"
+   ],
+   "new_sales_ratio": 0.0068,
+   "top3_seller_crn": 0.7541
+  },
+  {
+   "category": "Crafts",
+   "node": "Home & Kitchen:Arts & Crafts",
+   "top_keywords": [
+    {
+     "kw": "wreath making supplies",
+     "sv": 53114,
+     "mom": 14.05
+    },
+    {
+     "kw": "pipe cleaners",
+     "sv": 61449,
+     "mom": 0.25
+    },
+    {
+     "kw": "florist wire",
+     "sv": 37839,
+     "mom": 2.68
+    },
+    {
+     "kw": "paint by numbers for adults",
+     "sv": 72942,
+     "mom": 0.14
+    },
+    {
+     "kw": "oasis floral foam",
+     "sv": 21281,
+     "mom": 0.28
+    },
+    {
+     "kw": "ribbon",
+     "sv": 43536,
+     "mom": 0.34
+    },
+    {
+     "kw": "wreath",
+     "sv": 28718,
+     "mom": 5.1
+    },
+    {
+     "kw": "pipe cleaners for craft",
+     "sv": 17097,
+     "mom": 1.7
+    },
+    {
+     "kw": "wreath ring",
+     "sv": 19155,
+     "mom": 3.99
+    },
+    {
+     "kw": "wreath making kit",
+     "sv": 13205,
+     "mom": 16.62
+    }
+   ],
+   "searches_recent_3m": 807347,
+   "top_asins": [
+    {
+     "asin": "B000TVBC5C",
+     "sales": 3045,
+     "title": "PRÄSENT C.E. Pattberg America Gift Curling Ribbon Pure White"
+    },
+    {
+     "asin": "B0775YV128",
+     "sales": 2034,
+     "title": "Diamante Crafts 2 x Foam Rings with Plastic Back Wreath Ring"
+    },
+    {
+     "asin": "B0CPV3CYJW",
+     "sales": 1932,
+     "title": "Ainiv 200PC Pipe Cleaners for Craft, 30cm x 7mm Crafting Pip"
+    },
+    {
+     "asin": "B08SQSC93P",
+     "sales": 1826,
+     "title": "SOL 120 Pipe Cleaners for Craft Flowers - Multicolour 30cm C"
+    },
+    {
+     "asin": "B0FL7DG7BX",
+     "sales": 1566,
+     "title": "200 Pcs Green Florist Wire Stems, Craft Wire 0.5mm"
+    }
+   ],
+   "return_ratio": 1.1821,
+   "avg_return_ratio": 1.8012,
+   "official_top_keywords": [
+    "pipe cleaners",
+    "pipe cleaners for craft",
+    "pipe cleaners for craft flowers",
+    "dried flowers",
+    "pom poms"
+   ],
+   "new_sales_ratio": 0.0509,
+   "top3_seller_crn": 0.295
+  },
+  {
+   "category": "Bathroom",
+   "node": "Home & Kitchen:Bathroom:Bathroom Accessories",
+   "top_keywords": [
+    {
+     "kw": "bathroom bin",
+     "sv": 36412,
+     "mom": 0.12
+    },
+    {
+     "kw": "bin",
+     "sv": 70597,
+     "mom": 0.13
+    },
+    {
+     "kw": "nappy bin",
+     "sv": 22842,
+     "mom": -0.05
+    },
+    {
+     "kw": "bedroom bin",
+     "sv": 17106,
+     "mom": 0.13
+    },
+    {
+     "kw": "small bin",
+     "sv": 12656,
+     "mom": 0.11
+    },
+    {
+     "kw": "bathroom bin with lid",
+     "sv": 7966,
+     "mom": -0.04
+    },
+    {
+     "kw": "toilet bin",
+     "sv": 7384,
+     "mom": 0.14
+    },
+    {
+     "kw": "shower seal strip",
+     "sv": 9321,
+     "mom": 0.1
+    },
+    {
+     "kw": "dustbin",
+     "sv": 5888,
+     "mom": 0.05
+    },
+    {
+     "kw": "sheep toilet roll holder",
+     "sv": 5000,
+     "mom": 0.33
+    }
+   ],
+   "searches_recent_3m": 773501,
+   "top_asins": [
+    {
+     "asin": "B0F23XQW33",
+     "sales": 1226,
+     "title": "wet room floor barrier for shower,Self-Adhesive shower thres"
+    },
+    {
+     "asin": "B00P4WVQNE",
+     "sales": 726,
+     "title": "Clinique For Men Post-Shave Soother Lotion | Hydrating + Soo"
+    },
+    {
+     "asin": "B09YHQBVLK",
+     "sales": 417,
+     "title": "Brackets for Heated Towel Rail Radiators Set of Universal Fi"
+    },
+    {
+     "asin": "B0GXFRM1Q8",
+     "sales": 249,
+     "title": "STARLEAD Bathroom Mirror with LED Lights 70x100cm, Weather &"
+    },
+    {
+     "asin": "B01N1OUDGF",
+     "sales": 244,
+     "title": "Soap Dispenser Pump Head Replacement 28mm Stainless Steel Br"
+    }
+   ],
+   "return_ratio": 1.4083,
+   "avg_return_ratio": 3.3094,
+   "official_top_keywords": [
+    "grout pen white",
+    "grout pen",
+    "wet room floor barrier",
+    "carex hand wash",
+    "white grout pen"
+   ],
+   "new_sales_ratio": 0.0266,
+   "top3_seller_crn": 0.4003
+  },
+  {
+   "category": "Office",
+   "node": "Stationery & Office Supplies:Office Supplies",
+   "top_keywords": [
+    {
+     "kw": "labels",
+     "sv": 17050,
+     "mom": 0.11
+    },
+    {
+     "kw": "paper cutter",
+     "sv": 15327,
+     "mom": 0.27
+    },
+    {
+     "kw": "laminating pouches a4",
+     "sv": 39247,
+     "mom": 0.07
+    },
+    {
+     "kw": "sticky back plastic",
+     "sv": 13889,
+     "mom": 0.73
+    },
+    {
+     "kw": "whiteboard eraser",
+     "sv": 9660,
+     "mom": 0.12
+    },
+    {
+     "kw": "labels stickers",
+     "sv": 9440,
+     "mom": 0.02
+    },
+    {
+     "kw": "guillotine paper cutter a4",
+     "sv": 8856,
+     "mom": 0.21
+    },
+    {
+     "kw": "desk accessories",
+     "sv": 20861,
+     "mom": 0.21
+    },
+    {
+     "kw": "money box",
+     "sv": 19642,
+     "mom": 0.06
+    },
+    {
+     "kw": "whiteboard cleaner",
+     "sv": 4993,
+     "mom": 0.21
+    }
+   ],
+   "searches_recent_3m": 596699,
+   "top_asins": [
+    {
+     "asin": "B07VD8Q1PS",
+     "sales": 1760,
+     "title": "Amazon Basics Dry Erase Liquid Cleaner for Whiteboards, Unsc"
+    },
+    {
+     "asin": "B0GGP5GCQD",
+     "sales": 1157,
+     "title": "Self-Adhesive Laminating Sheets, A4 Size 20-Pack No Heat No "
+    },
+    {
+     "asin": "B0076FJ7SS",
+     "sales": 553,
+     "title": "New Sunstar Kadomaru Pro, Corner Cutter (S4765036) (Kadomaru"
+    },
+    {
+     "asin": "B0002PRLDW",
+     "sales": 446,
+     "title": "Avery Address Labels 560 pcs – L7163-40 Multipurpose Labels "
+    },
+    {
+     "asin": "B0D8PT7L9Z",
+     "sales": 369,
+     "title": "3 Pcs Paper Cutters A4 Tool for Crafts"
+    }
+   ],
+   "return_ratio": 1.2615,
+   "avg_return_ratio": 1.3023,
+   "official_top_keywords": [
+    "whiteboard eraser",
+    "corner cutter",
+    "whiteboard cleaner",
+    "self adhesive laminating sheets",
+    "whiteboard cleaner spray"
+   ],
+   "new_sales_ratio": 0.0043,
+   "top3_seller_crn": 0.8691
+  },
+  {
+   "category": "DIY",
+   "node": "DIY & Tools:Power, Garden & Hand Tools",
+   "top_keywords": [
+    {
+     "kw": "stanley blades",
+     "sv": 18293,
+     "mom": 0.08
+    },
+    {
+     "kw": "stanley knife",
+     "sv": 61037,
+     "mom": -0.01
+    },
+    {
+     "kw": "stanley knife blades",
+     "sv": 10046,
+     "mom": -0.12
+    },
+    {
+     "kw": "hinge jig",
+     "sv": 7797,
+     "mom": 0.29
+    },
+    {
+     "kw": "door hinges",
+     "sv": 6706,
+     "mom": 0.08
+    },
+    {
+     "kw": "foam",
+     "sv": 14717,
+     "mom": -0.26
+    },
+    {
+     "kw": "karcher window vac",
+     "sv": 58214,
+     "mom": 0.88
+    },
+    {
+     "kw": "door hinge jig",
+     "sv": 4975,
+     "mom": 0.26
+    },
+    {
+     "kw": "shadow foam",
+     "sv": 3430,
+     "mom": 0.24
+    },
+    {
+     "kw": "hatchet",
+     "sv": 6945,
+     "mom": 0.34
+    }
+   ],
+   "searches_recent_3m": 589502,
+   "top_asins": [
+    {
+     "asin": "B001UQ5PCQ",
+     "sales": 224,
+     "title": "Trend Door Stand Carpentry Tool for Hinge & Door Installatio"
+    },
+    {
+     "asin": "B09W8T55CG",
+     "sales": 210,
+     "title": "30 Pcs Replacement Pin and O Ring Set Driver Socket Pins"
+    },
+    {
+     "asin": "B0DGXPKJ3N",
+     "sales": 114,
+     "title": "2 Pcs Replacement Rubber Lips for Karcher Window Vac Blades "
+    },
+    {
+     "asin": "B000EEX5UY",
+     "sales": 105,
+     "title": "IRWIN Door Lock Installation Kit for Wooden Doors (3111001)"
+    },
+    {
+     "asin": "B0DFMCRGV9",
+     "sales": 78,
+     "title": "Axe Head Sheath Cover, Hatchet Cover for 1-1/4lb Axe, Black "
+    }
+   ],
+   "return_ratio": 2.2589,
+   "avg_return_ratio": 2.3906,
+   "official_top_keywords": [
+    "shadow foam",
+    "door stand",
+    "trend",
+    "stair tread template tool",
+    "door holder"
+   ],
+   "new_sales_ratio": 0.1194,
+   "top3_seller_crn": 0.3167
+  },
+  {
+   "category": "Pets",
+   "node": "Pet Supplies:Dogs（最大子类作需求代理）",
+   "top_keywords": [
+    {
+     "kw": "dog lights for night walking",
+     "sv": 23521,
+     "mom": 13.03
+    },
+    {
+     "kw": "hibiscrub",
+     "sv": 18891,
+     "mom": -0.35
+    },
+    {
+     "kw": "carpet scraper",
+     "sv": 16895,
+     "mom": 0.12
+    },
+    {
+     "kw": "dog wipes",
+     "sv": 16885,
+     "mom": 0.13
+    },
+    {
+     "kw": "light up dog collar",
+     "sv": 41340,
+     "mom": 9.7
+    },
+    {
+     "kw": "hibiwash",
+     "sv": 8305,
+     "mom": -0.29
+    },
+    {
+     "kw": "urine test strips",
+     "sv": 18150,
+     "mom": 0.0
+    },
+    {
+     "kw": "clx wipes for dogs",
+     "sv": 6584,
+     "mom": -0.08
+    },
+    {
+     "kw": "dog ear wipes",
+     "sv": 7204,
+     "mom": -0.21
+    },
+    {
+     "kw": "cat puzzle feeder",
+     "sv": 5473,
+     "mom": 0.32
+    }
+   ],
+   "searches_recent_3m": 512387,
+   "top_asins": [
+    {
+     "asin": "B08MF672HL",
+     "sales": 3466,
+     "title": "DOUXO S3 PYO Pads, Antibacterial & Anti-Yeast Dog And Cat Wi"
+    },
+    {
+     "asin": "B000NE2UH4",
+     "sales": 1456,
+     "title": "Dog Rocks - Urine Patch Preventer (200g) / Natural Dog Urine"
+    },
+    {
+     "asin": "B00LRKJV1Q",
+     "sales": 822,
+     "title": "Grannick's Bitter Apple Liquid 1, 8 oz Chewing Deterrent Spr"
+    },
+    {
+     "asin": "B085VNJ2Z7",
+     "sales": 653,
+     "title": "Hibiwash Health Care, 500 Millilitres - 2 Pack"
+    },
+    {
+     "asin": "B00357M8S2",
+     "sales": 603,
+     "title": "Catit Cat Treat Ball, Cat Treat Dispenser Toy for Indoor Cat"
+    }
+   ],
+   "return_ratio": 0.8986,
+   "avg_return_ratio": 1.5437,
+   "official_top_keywords": [
+    "dog lights for night walking",
+    "hibiscrub",
+    "carpet scraper",
+    "hibiwash",
+    "dog rocks"
+   ],
+   "new_sales_ratio": 0.0,
+   "top3_seller_crn": 0.9385
+  },
+  {
+   "category": "Travel",
+   "node": "Fashion:Luggage & Travel Gear:Accessories:Travel Accessories",
+   "top_keywords": [
+    {
+     "kw": "luggage tags",
+     "sv": 21756,
+     "mom": -0.34
+    },
+    {
+     "kw": "soap holder",
+     "sv": 9130,
+     "mom": -0.02
+    },
+    {
+     "kw": "bum bag",
+     "sv": 13885,
+     "mom": -0.61
+    },
+    {
+     "kw": "luggage tags for suitcases",
+     "sv": 7184,
+     "mom": -0.24
+    },
+    {
+     "kw": "cruise luggage tag holder",
+     "sv": 5665,
+     "mom": -0.34
+    },
+    {
+     "kw": "soap dish",
+     "sv": 22081,
+     "mom": -0.0
+    },
+    {
+     "kw": "cruise essentials",
+     "sv": 6623,
+     "mom": -0.32
+    },
+    {
+     "kw": "bumbag",
+     "sv": 7555,
+     "mom": -0.47
+    },
+    {
+     "kw": "soap box",
+     "sv": 3586,
+     "mom": -0.14
+    },
+    {
+     "kw": "travel soap case",
+     "sv": 3616,
+     "mom": -0.28
+    }
+   ],
+   "searches_recent_3m": 435140,
+   "top_asins": [
+    {
+     "asin": "B0FG7GTXXD",
+     "sales": 636,
+     "title": "Alyvisun 2pcs Travel Soap Case, Portable Soap Box"
+    },
+    {
+     "asin": "B0FF1DZT1H",
+     "sales": 277,
+     "title": "Alyvisun 2Pcs Travel Soap Case with for Shower Travel Outdoo"
+    },
+    {
+     "asin": "B07BTX247B",
+     "sales": 215,
+     "title": "RFID/NFC Blocking Card - Signal Blocker, Contactless Cards P"
+    },
+    {
+     "asin": "B0FM3X8GFT",
+     "sales": 215,
+     "title": "WHATOOK Portable Mini Handheld Fan, 18500 RPM Small Personal"
+    },
+    {
+     "asin": "B075465YMF",
+     "sales": 185,
+     "title": "Airplane Extender with E11 SAFETY CERTIFIED 6-32 inches Adju"
+    }
+   ],
+   "return_ratio": 2.7372,
+   "avg_return_ratio": 4.9455,
+   "official_top_keywords": [
+    "seat belt extender",
+    "soap box",
+    "soap dish",
+    "soap holder",
+    "travel soap case"
+   ],
+   "new_sales_ratio": 0.0,
+   "top3_seller_crn": 0.3394
+  },
+  {
+   "category": "Tech",
+   "node": "Computers & Accessories:Accessories",
+   "top_keywords": [
+    {
+     "kw": "thermal paste",
+     "sv": 26214,
+     "mom": -0.16
+    },
+    {
+     "kw": "stream deck",
+     "sv": 18476,
+     "mom": 0.09
+    },
+    {
+     "kw": "keychain",
+     "sv": 13411,
+     "mom": -0.11
+    },
+    {
+     "kw": "mouse jiggler",
+     "sv": 13892,
+     "mom": -0.05
+    },
+    {
+     "kw": "steam deck",
+     "sv": 26911,
+     "mom": 0.15
+    },
+    {
+     "kw": "yubikey",
+     "sv": 9891,
+     "mom": 0.43
+    },
+    {
+     "kw": "elgato",
+     "sv": 9886,
+     "mom": 0.36
+    },
+    {
+     "kw": "gpu support bracket",
+     "sv": 4908,
+     "mom": 0.01
+    },
+    {
+     "kw": "switch 2 memory card",
+     "sv": 7137,
+     "mom": 0.84
+    },
+    {
+     "kw": "thermal paste cpu",
+     "sv": 5893,
+     "mom": 0.2
+    }
+   ],
+   "searches_recent_3m": 413723,
+   "top_asins": [
+    {
+     "asin": "B0BVNRXFHT",
+     "sales": 1502,
+     "title": "Yubico - Security Key C NFC - Basic compatibility - Multi-fa"
+    },
+    {
+     "asin": "B07MZ45X9G",
+     "sales": 977,
+     "title": "Noctua NT-H2 3.5g, High-Performance Thermal Paste and 3 Clea"
+    },
+    {
+     "asin": "B0D9GM3NLV",
+     "sales": 448,
+     "title": "UGREEN 10Gbps M.2 NVMe & SATA Enclosure, USB 3.2 Gen 2 SSD E"
+    },
+    {
+     "asin": "B07DYRS1WH",
+     "sales": 428,
+     "title": "Elgato Stream Deck Mini, 6 Customizable LCD Macro Keys"
+    },
+    {
+     "asin": "B0GMZ74B2X",
+     "sales": 235,
+     "title": "Amazon Basics 256 GB microSD Express Memory Card, Up to 880 "
+    }
+   ],
+   "return_ratio": 2.6798,
+   "avg_return_ratio": 2.6078,
+   "official_top_keywords": [
+    "thermal paste",
+    "starlink mini",
+    "yubikey",
+    "security key",
+    "fido2 security key"
+   ],
+   "new_sales_ratio": 0.0047,
+   "top3_seller_crn": 0.4799
+  },
+  {
+   "category": "Garden",
+   "node": "Garden:Garden Décor",
+   "top_keywords": [
+    {
+     "kw": "artificial grass",
+     "sv": 10063,
+     "mom": -0.62
+    },
+    {
+     "kw": "fake grass",
+     "sv": 6341,
+     "mom": -0.46
+    },
+    {
+     "kw": "resin animals",
+     "sv": 20494,
+     "mom": -0.03
+    },
+    {
+     "kw": "astro turf",
+     "sv": 3380,
+     "mom": -0.6
+    },
+    {
+     "kw": "mini resin animals",
+     "sv": 7952,
+     "mom": -0.01
+    },
+    {
+     "kw": "signs",
+     "sv": 4216,
+     "mom": -0.3
+    },
+    {
+     "kw": "glass animals",
+     "sv": 4130,
+     "mom": 0.02
+    },
+    {
+     "kw": "mini animals",
+     "sv": 3784,
+     "mom": 0.09
+    },
+    {
+     "kw": "garden gifts",
+     "sv": 8046,
+     "mom": -0.1
+    },
+    {
+     "kw": "make it mini animals",
+     "sv": 2767,
+     "mom": 3.54
+    }
+   ],
+   "searches_recent_3m": 239046,
+   "top_asins": [
+    {
+     "asin": "B0FMNQFYCP",
+     "sales": 253,
+     "title": "130 pcs Mini Resin Animals over 20 styles Tiny Plastic Anima"
+    },
+    {
+     "asin": "B0CF9JPF3B",
+     "sales": 165,
+     "title": "Antalya Artificial Grass 30mm Pile - 2m x 3m (6ft6 x 9ft10)"
+    },
+    {
+     "asin": "B0F1N6TTPV",
+     "sales": 158,
+     "title": "WALPLUS 4m x 1m Artificial Grass - UV Protection Fake Grass "
+    },
+    {
+     "asin": "B09QYCZMKW",
+     "sales": 124,
+     "title": "Metal Bumble Bee Garden Decorations 3D Sculpture Garden Orna"
+    },
+    {
+     "asin": "B001ECC240",
+     "sales": 91,
+     "title": "PondKraft 10m x 8.5mPond Liner | 25 YEAR GUARANTEE | Flexibl"
+    }
+   ],
+   "return_ratio": 1.022,
+   "avg_return_ratio": 1.9946,
+   "official_top_keywords": [
+    "artificial grass",
+    "halloween decorations",
+    "fake grass",
+    "resin animals",
+    "astro turf"
+   ],
+   "new_sales_ratio": 0.0421,
+   "top3_seller_crn": 0.4324
+  },
+  {
+   "category": "Bedding",
+   "node": "Home & Kitchen:Home Textiles:Bedding",
+   "top_keywords": [
+    {
+     "kw": "headboard cover",
+     "sv": 15766,
+     "mom": 0.16
+    },
+    {
+     "kw": "headboard cover king size",
+     "sv": 2956,
+     "mom": 0.33
+    },
+    {
+     "kw": "valance sheet double bed",
+     "sv": 5192,
+     "mom": 0.0
+    },
+    {
+     "kw": "bed skirt",
+     "sv": 4810,
+     "mom": 0.07
+    },
+    {
+     "kw": "headboard",
+     "sv": 13339,
+     "mom": 0.17
+    },
+    {
+     "kw": "bed frame cover",
+     "sv": 1826,
+     "mom": 0.34
+    },
+    {
+     "kw": "bed gap filler",
+     "sv": 3035,
+     "mom": 0.17
+    },
+    {
+     "kw": "single headboard",
+     "sv": 3068,
+     "mom": 0.19
+    },
+    {
+     "kw": "headboard cover double",
+     "sv": 2433,
+     "mom": 0.34
+    },
+    {
+     "kw": "bed base cover",
+     "sv": 2087,
+     "mom": 0.22
+    }
+   ],
+   "searches_recent_3m": 188259,
+   "top_asins": [
+    {
+     "asin": "B0FK5C6SK3",
+     "sales": 38,
+     "title": "Self Tan Sleep Sack Set – Disposable Tanning Sheet Protector"
+    },
+    {
+     "asin": "B0DNFSG8G7",
+     "sales": 37,
+     "title": "LUXUCURE Custom Bed Gap Filler, Foam Mattress Extender with "
+    },
+    {
+     "asin": "B07BH1GCPB",
+     "sales": 5,
+     "title": "Voice7 Luxury Satin Silk Sequin Shimmer DUVET COVER SET with"
+    },
+    {
+     "asin": "B0GJ6XQX4Y",
+     "sales": 4,
+     "title": "Cooling Comforter for Hot Sleepers, Safe for Babies, All Sea"
+    },
+    {
+     "asin": "B0D9PSRGB9",
+     "sales": 2,
+     "title": "Cottolester Brown Quilt Set Full Size 3 Pieces,Boho Striped "
+    }
+   ],
+   "return_ratio": 7.2921,
+   "avg_return_ratio": 3.3094,
+   "official_top_keywords": [
+    "headboard cover",
+    "bed frame cover",
+    "bed base cover",
+    "divan base cover",
+    "headboard cover king size"
+   ],
+   "new_sales_ratio": 0.0698,
+   "top3_seller_crn": 0.6453
+  },
+  {
+   "category": "Phone",
+   "node": "Electronics Accessories:Mobile Phone Accessories",
+   "top_keywords": [],
+   "searches_recent_3m": 0,
+   "top_asins": [],
+   "return_ratio": 0.0,
+   "avg_return_ratio": 1.8595,
+   "official_top_keywords": []
+  }
+ ]
+}

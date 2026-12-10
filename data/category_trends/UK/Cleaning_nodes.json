@@ -1,0 +1,265 @@
+{
+ "site": "UK",
+ "category": "Cleaning",
+ "query": "cleaning supplies",
+ "fetched_at": "2026-12-09T11:20:44",
+ "total_nodes": 31,
+ "picked": {
+  "categoryId": "11052681:3576360031",
+  "name": "Home & Kitchen:Cleaning Supplies",
+  "nodePath": [
+   "Home & Kitchen:Cleaning Supplies"
+  ],
+  "productCount": 3166
+ },
+ "nodes": [
+  {
+   "categoryId": "11052681:3576360031",
+   "name": "Home & Kitchen:Cleaning Supplies",
+   "nodePath": [
+    "Home & Kitchen:Cleaning Supplies"
+   ],
+   "productCount": 3166
+  },
+  {
+   "categoryId": "11052681:3576360031:3576361031",
+   "name": "Home & Kitchen:Cleaning Supplies:Cleaning Tools",
+   "nodePath": [
+    "Home & Kitchen:Cleaning Supplies:Cleaning Tools"
+   ],
+   "productCount": 3142
+  },
+  {
+   "categoryId": "11052681:3576360031:3576361031:3576364031",
+   "name": "Home & Kitchen:Cleaning Supplies:Cleaning Tools:Squeegees",
+   "nodePath": [
+    "Home & Kitchen:Cleaning Supplies:Cleaning Tools:Squeegees"
+   ],
+   "productCount": 1852
+  },
+  {
+   "categoryId": "11052681:3576360031:3576361031:22249383031",
+   "name": "Home & Kitchen:Cleaning Supplies:Cleaning Tools:Cleaning Cloths",
+   "nodePath": [
+    "Home & Kitchen:Cleaning Supplies:Cleaning Tools:Cleaning Cloths"
+   ],
+   "productCount": 1159
+  },
+  {
+   "categoryId": "5866054031:6408768031:6408777031:6408778031",
+   "name": "Business, Industry & Science:Janitorial & Sanitation Supplies:Floor Care:Floor & Carpet Cleaning Supplies",
+   "nodePath": [
+    "Business, Industry & Science:Janitorial & Sanitation Supplies:Floor Care:Floor & Carpet Cleaning Supplies"
+   ],
+   "productCount": 83
+  },
+  {
+   "categoryId": "5866054031:6408768031:6408777031:6408778031:6408783031",
+   "name": "Business, Industry & Science:Janitorial & Sanitation Supplies:Floor Care:Floor & Carpet Cleaning Supplies:Oil Absorbents",
+   "nodePath": [
+    "Business, Industry & Science:Janitorial & Sanitation Supplies:Floor Care:Floor & Carpet Cleaning Supplies:Oil Absorbents"
+   ],
+   "productCount": 54
+  },
+  {
+   "categoryId": "11052681:391784011:10706431:3576368031:3576371031",
+   "name": "Home & Kitchen:Kitchen & Home Appliances:Irons, Steamers & Accessories:Ironing Accessories:Cleaning Supplies",
+   "nodePath": [
+    "Home & Kitchen:Kitchen & Home Appliances:Irons, Steamers & Accessories:Ironing Accessories:Cleaning Supplies"
+   ],
+   "productCount": 43
+  },
+  {
+   "categoryId": "11052681:3576360031:3576361031:22938526031",
+   "name": "Home & Kitchen:Cleaning Supplies:Cleaning Tools:Sweeping Parts & Accessories",
+   "nodePath": [
+    "Home & Kitchen:Cleaning Supplies:Cleaning Tools:Sweeping Parts & Accessories"
+   ],
+   "productCount": 33
+  },
+  {
+   "categoryId": "11052681:3576360031:3576361031:3576365031",
+   "name": "Home & Kitchen:Cleaning Supplies:Cleaning Tools:Sweepers",
+   "nodePath": [
+    "Home & Kitchen:Cleaning Supplies:Cleaning Tools:Sweepers"
+   ],
+   "productCount": 32
+  },
+  {
+   "categoryId": "11052681:3576360031:3576361031:22938526031:3576363031",
+   "name": "Home & Kitchen:Cleaning Supplies:Cleaning Tools:Sweeping Parts & Accessories:Shovels",
+   "nodePath": [
+    "Home & Kitchen:Cleaning Supplies:Cleaning Tools:Sweeping Parts & Accessories:Shovels"
+   ],
+   "productCount": 28
+  },
+  {
+   "categoryId": "318949011:25953821031:3076655031:3076712031:3076789031:3076790031",
+   "name": "Sports & Outdoors:Sports:Winter Sports:Skiing:Maintenance & Care:Cleaning Supplies",
+   "nodePath": [
+    "Sports & Outdoors:Sports:Winter Sports:Skiing:Maintenance & Care:Cleaning Supplies"
+   ],
+   "productCount": 14
+  },
+  {
+   "categoryId": "5866054031:6408768031:6408777031:6408778031:6408781031",
+   "name": "Business, Industry & Science:Janitorial & Sanitation Supplies:Floor Care:Floor & Carpet Cleaning Supplies:Floor Machine Pads",
+   "nodePath": [
+    "Business, Industry & Science:Janitorial & Sanitation Supplies:Floor Care:Floor & Carpet Cleaning Supplies:Floor Machine Pads"
+   ],
+   "productCount": 12
+  },
+  {
+   "categoryId": "5866054031:6408768031:6408777031:6408778031:6408784031",
+   "name": "Business, Industry & Science:Janitorial & Sanitation Supplies:Floor Care:Floor & Carpet Cleaning Supplies:Rotary Floor Brushes & Pad Drivers",
+   "nodePath": [
+    "Business, Industry & Science:Janitorial & Sanitation Supplies:Floor Care:Floor & Carpet Cleaning Supplies:Rotary Floor Brushes & Pad Drivers"
+   ],
+   "productCount": 7
+  },
+  {
+   "categoryId": "3576360031",
+   "name": "Cleaning Supplies",
+   "nodePath": [
+    "Cleaning Supplies"
+   ],
+   "productCount": 6
+  },
+  {
+   "categoryId": "3576360031:3576361031",
+   "name": "Cleaning Supplies:Cleaning Tools",
+   "nodePath": [
+    "Cleaning Supplies:Cleaning Tools"
+   ],
+   "productCount": 6
+  },
+  {
+   "categoryId": "5866054031:6408768031:6408777031:6408778031:6408782031",
+   "name": "Business, Industry & Science:Janitorial & Sanitation Supplies:Floor Care:Floor & Carpet Cleaning Supplies:Floor Polishers",
+   "nodePath": [
+    "Business, Industry & Science:Janitorial & Sanitation Supplies:Floor Care:Floor & Carpet Cleaning Supplies:Floor Polishers"
+   ],
+   "productCount": 5
+  },
+  {
+   "categoryId": "5866054031:6408768031:6408777031:6408778031:6408779031",
+   "name": "Business, Industry & Science:Janitorial & Sanitation Supplies:Floor Care:Floor & Carpet Cleaning Supplies:Carpet Steamer Accessories",
+   "nodePath": [
+    "Business, Industry & Science:Janitorial & Sanitation Supplies:Floor Care:Floor & Carpet Cleaning Supplies:Carpet Steamer Accessories"
+   ],
+   "productCount": 4
+  },
+  {
+   "categoryId": "5866054031:15698621031:15698628031",
+   "name": "Business, Industry & Science:Agricultural Equipment & Supplies:Cleaning Supplies",
+   "nodePath": [
+    "Business, Industry & Science:Agricultural Equipment & Supplies:Cleaning Supplies"
+   ],
+   "productCount": 3
+  },
+  {
+   "categoryId": "5866054031:15698621031:15698628031:15698629031",
+   "name": "Business, Industry & Science:Agricultural Equipment & Supplies:Cleaning Supplies:Cleaners & Solvents",
+   "nodePath": [
+    "Business, Industry & Science:Agricultural Equipment & Supplies:Cleaning Supplies:Cleaners & Solvents"
+   ],
+   "productCount": 3
+  },
+  {
+   "categoryId": "3576360031:3576361031:22249383031",
+   "name": "Cleaning Supplies:Cleaning Tools:Cleaning Cloths",
+   "nodePath": [
+    "Cleaning Supplies:Cleaning Tools:Cleaning Cloths"
+   ],
+   "productCount": 2
+  },
+  {
+   "categoryId": "3576360031:3576361031:3576365031",
+   "name": "Cleaning Supplies:Cleaning Tools:Sweepers",
+   "nodePath": [
+    "Cleaning Supplies:Cleaning Tools:Sweepers"
+   ],
+   "productCount": 2
+  },
+  {
+   "categoryId": "6408768031:6408777031:6408778031",
+   "name": "Janitorial & Sanitation Supplies:Floor Care:Floor & Carpet Cleaning Supplies",
+   "nodePath": [
+    "Janitorial & Sanitation Supplies:Floor Care:Floor & Carpet Cleaning Supplies"
+   ],
+   "productCount": 2
+  },
+  {
+   "categoryId": "15698621031:15698628031",
+   "name": "Agricultural Equipment & Supplies:Cleaning Supplies",
+   "nodePath": [
+    "Agricultural Equipment & Supplies:Cleaning Supplies"
+   ],
+   "productCount": 1
+  },
+  {
+   "categoryId": "15698621031:15698628031:15698629031",
+   "name": "Agricultural Equipment & Supplies:Cleaning Supplies:Cleaners & Solvents",
+   "nodePath": [
+    "Agricultural Equipment & Supplies:Cleaning Supplies:Cleaners & Solvents"
+   ],
+   "productCount": 1
+  },
+  {
+   "categoryId": "5866054031:6408768031:6408777031:6408778031:6408780031",
+   "name": "Business, Industry & Science:Janitorial & Sanitation Supplies:Floor Care:Floor & Carpet Cleaning Supplies:Carpet Steamers",
+   "nodePath": [
+    "Business, Industry & Science:Janitorial & Sanitation Supplies:Floor Care:Floor & Carpet Cleaning Supplies:Carpet Steamers"
+   ],
+   "productCount": 1
+  },
+  {
+   "categoryId": "3576360031:3576361031:3576364031",
+   "name": "Cleaning Supplies:Cleaning Tools:Squeegees",
+   "nodePath": [
+    "Cleaning Supplies:Cleaning Tools:Squeegees"
+   ],
+   "productCount": 1
+  },
+  {
+   "categoryId": "11052591:11052681:3576360031",
+   "name": "Home & Garden:Home & Kitchen:Cleaning Supplies",
+   "nodePath": [
+    "Home & Garden:Home & Kitchen:Cleaning Supplies"
+   ],
+   "productCount": 1
+  },
+  {
+   "categoryId": "11052591:11052681:3576360031:3576361031",
+   "name": "Home & Garden:Home & Kitchen:Cleaning Supplies:Cleaning Tools",
+   "nodePath": [
+    "Home & Garden:Home & Kitchen:Cleaning Supplies:Cleaning Tools"
+   ],
+   "productCount": 1
+  },
+  {
+   "categoryId": "6408768031:6408777031:6408778031:6408784031",
+   "name": "Janitorial & Sanitation Supplies:Floor Care:Floor & Carpet Cleaning Supplies:Rotary Floor Brushes & Pad Drivers",
+   "nodePath": [
+    "Janitorial & Sanitation Supplies:Floor Care:Floor & Carpet Cleaning Supplies:Rotary Floor Brushes & Pad Drivers"
+   ],
+   "productCount": 1
+  },
+  {
+   "categoryId": "300703:26864522031:26864525031:13978160031:13978161031:13978175031",
+   "name": "PC & Video Games:Legacy Systems:Nintendo Systems:Nintendo 3DS & 2DS:Accessories:Cleaning Supplies",
+   "nodePath": [
+    "PC & Video Games:Legacy Systems:Nintendo Systems:Nintendo 3DS & 2DS:Accessories:Cleaning Supplies"
+   ],
+   "productCount": 1
+  },
+  {
+   "categoryId": "300703:13978348031:13978349031:13978364031",
+   "name": "PC & Video Games:PlayStation 4:Accessories:Cleaning Supplies",
+   "nodePath": [
+    "PC & Video Games:PlayStation 4:Accessories:Cleaning Supplies"
+   ],
+   "productCount": 1
+  }
+ ]
+}

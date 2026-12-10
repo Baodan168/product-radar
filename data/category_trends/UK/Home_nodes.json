@@ -1,0 +1,497 @@
+{
+ "site": "UK",
+ "category": "Home",
+ "query": "home accessories",
+ "fetched_at": "2026-12-09T11:21:50",
+ "total_nodes": 100,
+ "picked": {
+  "categoryId": "11052681:376320011",
+  "name": "Home & Kitchen:Home Accessories",
+  "nodePath": [
+   "Home & Kitchen:Home Accessories"
+  ],
+  "productCount": 136940
+ },
+ "nodes": [
+  {
+   "categoryId": "11052681:376320011",
+   "name": "Home & Kitchen:Home Accessories",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories"
+   ],
+   "productCount": 136940
+  },
+  {
+   "categoryId": "11052681:376320011:3028681031",
+   "name": "Home & Kitchen:Home Accessories:Seasonal Décor",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Seasonal Décor"
+   ],
+   "productCount": 35552
+  },
+  {
+   "categoryId": "11052681:376320011:3028681031:3028683031",
+   "name": "Home & Kitchen:Home Accessories:Seasonal Décor:Christmas",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Seasonal Décor:Christmas"
+   ],
+   "productCount": 27648
+  },
+  {
+   "categoryId": "11052681:376320011:3028615031",
+   "name": "Home & Kitchen:Home Accessories:Decorative Accessories",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Decorative Accessories"
+   ],
+   "productCount": 26804
+  },
+  {
+   "categoryId": "11052681:376320011:3028508031",
+   "name": "Home & Kitchen:Home Accessories:Artificial Flora",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Artificial Flora"
+   ],
+   "productCount": 13528
+  },
+  {
+   "categoryId": "11052681:376320011:3028681031:3028683031:3028692031",
+   "name": "Home & Kitchen:Home Accessories:Seasonal Décor:Christmas:Novelty Decorations",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Seasonal Décor:Christmas:Novelty Decorations"
+   ],
+   "productCount": 7700
+  },
+  {
+   "categoryId": "11052681:376320011:3028508031:3028509031",
+   "name": "Home & Kitchen:Home Accessories:Artificial Flora:Artificial Flowers",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Artificial Flora:Artificial Flowers"
+   ],
+   "productCount": 7633
+  },
+  {
+   "categoryId": "11052681:376320011:3028635031",
+   "name": "Home & Kitchen:Home Accessories:Signs & Plaques",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Signs & Plaques"
+   ],
+   "productCount": 7209
+  },
+  {
+   "categoryId": "11052681:376320011:3028522031",
+   "name": "Home & Kitchen:Home Accessories:Candles & Holders",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Candles & Holders"
+   ],
+   "productCount": 7134
+  },
+  {
+   "categoryId": "11052681:376320011:26287610031",
+   "name": "Home & Kitchen:Home Accessories:Photo Albums, Frames & Accessories",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Photo Albums, Frames & Accessories"
+   ],
+   "productCount": 6313
+  },
+  {
+   "categoryId": "11052681:376320011:3028681031:3028706031",
+   "name": "Home & Kitchen:Home Accessories:Seasonal Décor:Halloween",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Seasonal Décor:Halloween"
+   ],
+   "productCount": 6120
+  },
+  {
+   "categoryId": "11052681:376320011:3028681031:3028683031:3028694031",
+   "name": "Home & Kitchen:Home Accessories:Seasonal Décor:Christmas:Tree Decorations",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Seasonal Décor:Christmas:Tree Decorations"
+   ],
+   "productCount": 6038
+  },
+  {
+   "categoryId": "11052681:376320011:3028615031:3028634031",
+   "name": "Home & Kitchen:Home Accessories:Decorative Accessories:Hanging Ornaments",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Decorative Accessories:Hanging Ornaments"
+   ],
+   "productCount": 5979
+  },
+  {
+   "categoryId": "11052681:376320011:30754514031",
+   "name": "Home & Kitchen:Home Accessories:Cushions & Accessories",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Cushions & Accessories"
+   ],
+   "productCount": 5615
+  },
+  {
+   "categoryId": "11052681:376320011:3028615031:3028620031",
+   "name": "Home & Kitchen:Home Accessories:Decorative Accessories:Collectibles",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Decorative Accessories:Collectibles"
+   ],
+   "productCount": 5265
+  },
+  {
+   "categoryId": "11052681:376320011:26287610031:11712681",
+   "name": "Home & Kitchen:Home Accessories:Photo Albums, Frames & Accessories:Photo Frames",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Photo Albums, Frames & Accessories:Photo Frames"
+   ],
+   "productCount": 4867
+  },
+  {
+   "categoryId": "11052681:376320011:3028615031:3028620031:3028624031",
+   "name": "Home & Kitchen:Home Accessories:Decorative Accessories:Collectibles:Figurines",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Decorative Accessories:Collectibles:Figurines"
+   ],
+   "productCount": 4558
+  },
+  {
+   "categoryId": "11052681:376320011:3028580031",
+   "name": "Home & Kitchen:Home Accessories:Curtain & Blind Accessories",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Curtain & Blind Accessories"
+   ],
+   "productCount": 4504
+  },
+  {
+   "categoryId": "11052681:376320011:3028592031",
+   "name": "Home & Kitchen:Home Accessories:Window Treatments",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Window Treatments"
+   ],
+   "productCount": 4399
+  },
+  {
+   "categoryId": "11052681:376320011:3028553031",
+   "name": "Home & Kitchen:Home Accessories:Carpets & Rugs",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Carpets & Rugs"
+   ],
+   "productCount": 4207
+  },
+  {
+   "categoryId": "11052681:376320011:3028657031",
+   "name": "Home & Kitchen:Home Accessories:Home Fragrance",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Home Fragrance"
+   ],
+   "productCount": 3907
+  },
+  {
+   "categoryId": "11052681:376320011:3028615031:3028642031",
+   "name": "Home & Kitchen:Home Accessories:Decorative Accessories:Stickers",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Decorative Accessories:Stickers"
+   ],
+   "productCount": 3734
+  },
+  {
+   "categoryId": "11052681:376320011:26287610031:11712681:16233693031",
+   "name": "Home & Kitchen:Home Accessories:Photo Albums, Frames & Accessories:Photo Frames:Wall & Tabletop Frames",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Photo Albums, Frames & Accessories:Photo Frames:Wall & Tabletop Frames"
+   ],
+   "productCount": 3690
+  },
+  {
+   "categoryId": "11052681:376320011:3028522031:3028535031",
+   "name": "Home & Kitchen:Home Accessories:Candles & Holders:Candleholders",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Candles & Holders:Candleholders"
+   ],
+   "productCount": 3653
+  },
+  {
+   "categoryId": "11052681:376320011:30754514031:3028612031",
+   "name": "Home & Kitchen:Home Accessories:Cushions & Accessories:Cushion Covers",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Cushions & Accessories:Cushion Covers"
+   ],
+   "productCount": 3447
+  },
+  {
+   "categoryId": "11052681:376320011:10709231",
+   "name": "Home & Kitchen:Home Accessories:Clocks",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Clocks"
+   ],
+   "productCount": 3367
+  },
+  {
+   "categoryId": "11052681:376320011:3028707031",
+   "name": "Home & Kitchen:Home Accessories:Slipcovers",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Slipcovers"
+   ],
+   "productCount": 3289
+  },
+  {
+   "categoryId": "11052681:376320011:3028681031:3028683031:3028704031",
+   "name": "Home & Kitchen:Home Accessories:Seasonal Décor:Christmas:Wreaths & Garlands",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Seasonal Décor:Christmas:Wreaths & Garlands"
+   ],
+   "productCount": 3173
+  },
+  {
+   "categoryId": "11052681:376320011:3028508031:3028512031",
+   "name": "Home & Kitchen:Home Accessories:Artificial Flora:Artificial Plants",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Artificial Flora:Artificial Plants"
+   ],
+   "productCount": 3090
+  },
+  {
+   "categoryId": "11052681:376320011:3028615031:3028636031",
+   "name": "Home & Kitchen:Home Accessories:Decorative Accessories:Sculptures",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Decorative Accessories:Sculptures"
+   ],
+   "productCount": 2959
+  },
+  {
+   "categoryId": "11052681:376320011:3028553031:3028556031",
+   "name": "Home & Kitchen:Home Accessories:Rugs, Pads & Protectors:Area Rugs",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Rugs, Pads & Protectors:Area Rugs"
+   ],
+   "productCount": 2797
+  },
+  {
+   "categoryId": "11052681:376320011:3028681031:3028683031:3028694031:3028695031",
+   "name": "Home & Kitchen:Home Accessories:Seasonal Décor:Christmas:Tree Decorations:Baubles",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Seasonal Décor:Christmas:Tree Decorations:Baubles"
+   ],
+   "productCount": 2719
+  },
+  {
+   "categoryId": "11052681:376320011:3028681031:3028683031:3028686031",
+   "name": "Home & Kitchen:Home Accessories:Seasonal Décor:Christmas:Bows & Ribbons",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Seasonal Décor:Christmas:Bows & Ribbons"
+   ],
+   "productCount": 2563
+  },
+  {
+   "categoryId": "11052681:376320011:3028718031",
+   "name": "Home & Kitchen:Home Accessories:Vases",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Vases"
+   ],
+   "productCount": 2495
+  },
+  {
+   "categoryId": "11052681:376320011:3028681031:3028683031:3028694031:3028697031",
+   "name": "Home & Kitchen:Home Accessories:Seasonal Décor:Christmas:Tree Decorations:Pendants",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Seasonal Décor:Christmas:Tree Decorations:Pendants"
+   ],
+   "productCount": 2191
+  },
+  {
+   "categoryId": "11052681:376320011:3028681031:3028683031:3028684031",
+   "name": "Home & Kitchen:Home Accessories:Seasonal Décor:Christmas:Advent Calendars",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Seasonal Décor:Christmas:Advent Calendars"
+   ],
+   "productCount": 2187
+  },
+  {
+   "categoryId": "11052681:376320011:3028681031:3028683031:3028684031:49980969031",
+   "name": "Home & Kitchen:Home Accessories:Seasonal Décor:Christmas:Advent Calendars:Decorative Advent Calendars",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Seasonal Décor:Christmas:Advent Calendars:Decorative Advent Calendars"
+   ],
+   "productCount": 2008
+  },
+  {
+   "categoryId": "11052681:376320011:3028681031:3028683031:3028704031:26958022031",
+   "name": "Home & Kitchen:Home Accessories:Seasonal Décor:Christmas:Wreaths & Garlands:Garlands",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Seasonal Décor:Christmas:Wreaths & Garlands:Garlands"
+   ],
+   "productCount": 1926
+  },
+  {
+   "categoryId": "11052681:376320011:3028615031:3028628031",
+   "name": "Home & Kitchen:Home Accessories:Decorative Accessories:Display Stands",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Decorative Accessories:Display Stands"
+   ],
+   "productCount": 1780
+  },
+  {
+   "categoryId": "11052681:376320011:3028592031:3028602031",
+   "name": "Home & Kitchen:Home Accessories:Window Treatments:Curtains & Drapes",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Window Treatments:Curtains & Drapes"
+   ],
+   "productCount": 1748
+  },
+  {
+   "categoryId": "11052681:376320011:3028592031:3028593031",
+   "name": "Home & Kitchen:Home Accessories:Window Treatments:Blinds",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Window Treatments:Blinds"
+   ],
+   "productCount": 1703
+  },
+  {
+   "categoryId": "11052681:376320011:10709231:376322011",
+   "name": "Home & Kitchen:Home Accessories:Clocks:Wall Clocks",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Clocks:Wall Clocks"
+   ],
+   "productCount": 1695
+  },
+  {
+   "categoryId": "11052681:376320011:3028615031:3028636031:3028639031",
+   "name": "Home & Kitchen:Home Accessories:Decorative Accessories:Sculptures:Statues",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Decorative Accessories:Sculptures:Statues"
+   ],
+   "productCount": 1683
+  },
+  {
+   "categoryId": "11052681:376320011:3028615031:3028642031:3028645031",
+   "name": "Home & Kitchen:Home Accessories:Decorative Accessories:Stickers:Window Stickers",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Decorative Accessories:Stickers:Window Stickers"
+   ],
+   "productCount": 1678
+  },
+  {
+   "categoryId": "11052681:376320011:10709261",
+   "name": "Home & Kitchen:Home Accessories:Mirrors",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Mirrors"
+   ],
+   "productCount": 1633
+  },
+  {
+   "categoryId": "11052681:376320011:3028522031:3028549031",
+   "name": "Home & Kitchen:Home Accessories:Candles & Holders:Candles",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Candles & Holders:Candles"
+   ],
+   "productCount": 1594
+  },
+  {
+   "categoryId": "11052681:376320011:3028681031:3028683031:3028703031",
+   "name": "Home & Kitchen:Home Accessories:Seasonal Décor:Christmas:Trees",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Seasonal Décor:Christmas:Trees"
+   ],
+   "productCount": 1558
+  },
+  {
+   "categoryId": "11052681:376320011:10709251",
+   "name": "Home & Kitchen:Home Accessories:Doormats",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Doormats"
+   ],
+   "productCount": 1553
+  },
+  {
+   "categoryId": "11052681:376320011:3028681031:3028705031",
+   "name": "Home & Kitchen:Home Accessories:Seasonal Décor:Easter",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Seasonal Décor:Easter"
+   ],
+   "productCount": 1491
+  },
+  {
+   "categoryId": "11052681:376320011:3028508031:3028515031",
+   "name": "Home & Kitchen:Home Accessories:Artificial Flora:Artificial Trees",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Artificial Flora:Artificial Trees"
+   ],
+   "productCount": 1391
+  },
+  {
+   "categoryId": "11052681:376320011:3028522031:3028535031:3028541031",
+   "name": "Home & Kitchen:Home Accessories:Candles & Holders:Candleholders:Candlestick Holders",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Candles & Holders:Candleholders:Candlestick Holders"
+   ],
+   "productCount": 1325
+  },
+  {
+   "categoryId": "11052681:376320011:601877031",
+   "name": "Home & Kitchen:Home Accessories:Magnets",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Magnets"
+   ],
+   "productCount": 1309
+  },
+  {
+   "categoryId": "11052681:376320011:3028615031:3028617031",
+   "name": "Home & Kitchen:Home Accessories:Decorative Accessories:Boxes",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Decorative Accessories:Boxes"
+   ],
+   "productCount": 1263
+  },
+  {
+   "categoryId": "11052681:376320011:3028615031:3028636031:3028640031",
+   "name": "Home & Kitchen:Home Accessories:Decorative Accessories:Sculptures:Wall Sculptures",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Decorative Accessories:Sculptures:Wall Sculptures"
+   ],
+   "productCount": 1160
+  },
+  {
+   "categoryId": "11052681:376320011:10709231:376321011",
+   "name": "Home & Kitchen:Home Accessories:Clocks:Alarm Clocks",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Clocks:Alarm Clocks"
+   ],
+   "productCount": 1155
+  },
+  {
+   "categoryId": "11052681:376320011:3028657031:3028663031",
+   "name": "Home & Kitchen:Home Accessories:Home Fragrance:Incense Holders",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Home Fragrance:Incense Holders"
+   ],
+   "productCount": 1152
+  },
+  {
+   "categoryId": "11052681:376320011:3028522031:3028535031:3028547031",
+   "name": "Home & Kitchen:Home Accessories:Candles & Holders:Candleholders:Tea Light Holders",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Candles & Holders:Candleholders:Tea Light Holders"
+   ],
+   "productCount": 1145
+  },
+  {
+   "categoryId": "11052681:376320011:30754514031:3028614031",
+   "name": "Home & Kitchen:Home Accessories:Cushions & Accessories:Cushions",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Cushions & Accessories:Cushions"
+   ],
+   "productCount": 1129
+  },
+  {
+   "categoryId": "11052681:376320011:3028560031",
+   "name": "Home & Kitchen:Home Accessories:Children's Room Décor",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Children's Room Décor"
+   ],
+   "productCount": 1113
+  },
+  {
+   "categoryId": "11052681:376320011:3028615031:3028642031:5382010031",
+   "name": "Home & Kitchen:Home Accessories:Decorative Accessories:Stickers:Tile Stickers",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Decorative Accessories:Stickers:Tile Stickers"
+   ],
+   "productCount": 1097
+  }
+ ]
+}

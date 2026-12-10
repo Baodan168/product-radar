@@ -1,0 +1,34 @@
+{
+ "site": "UK",
+ "category": "Phone",
+ "query": "phone accessories",
+ "fetched_at": "2026-12-09T11:22:00",
+ "total_nodes": 2,
+ "picked": {
+  "categoryId": "10293739031:10293776031",
+  "name": "Electronics Accessories:Mobile Phone Accessories",
+  "nodePath": [
+   "Electronics Accessories:Mobile Phone Accessories"
+  ],
+  "productCount": 1
+ },
+ "nodes": [
+  {
+   "categoryId": "318949011:319539011:26165302031",
+   "name": "Sports & Outdoors:Supporters' Gear:Cell Phone Accessories",
+   "nodePath": [
+    "Sports & Outdoors:Supporters' Gear:Cell Phone Accessories"
+   ],
+   "productCount": 2
+  },
+  {
+   "categoryId": "10293739031:10293776031",
+   "name": "Electronics Accessories:Mobile Phone Accessories",
+   "nodePath": [
+    "Electronics Accessories:Mobile Phone Accessories"
+   ],
+   "productCount": 1
+  }
+ ],
+ "note": "2026-12-09: 一级类目 Electronics Accessories 为 2025 新拆分，卖家精灵数据未覆盖，demand/top 查空。Phone UK 无类目库数据，发现cron按缺失处理。"
+}

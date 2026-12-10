@@ -1,0 +1,497 @@
+{
+ "site": "UK",
+ "category": "Office",
+ "query": "stationery office",
+ "fetched_at": "2026-12-09T11:20:54",
+ "total_nodes": 100,
+ "picked": {
+  "categoryId": "192413031:197743031",
+  "name": "Stationery & Office Supplies:Office Supplies",
+  "nodePath": [
+   "Stationery & Office Supplies:Office Supplies"
+  ],
+  "productCount": 42998
+ },
+ "nodes": [
+  {
+   "categoryId": "192413031",
+   "name": "Stationery & Office Supplies",
+   "nodePath": [
+    "Stationery & Office Supplies"
+   ],
+   "productCount": 105891
+  },
+  {
+   "categoryId": "192413031:197743031",
+   "name": "Stationery & Office Supplies:Office Supplies",
+   "nodePath": [
+    "Stationery & Office Supplies:Office Supplies"
+   ],
+   "productCount": 42998
+  },
+  {
+   "categoryId": "192413031:197745031",
+   "name": "Stationery & Office Supplies:Office Paper Products",
+   "nodePath": [
+    "Stationery & Office Supplies:Office Paper Products"
+   ],
+   "productCount": 27916
+  },
+  {
+   "categoryId": "192413031:197745031:200999031",
+   "name": "Stationery & Office Supplies:Office Paper Products:Cards & Card Stock",
+   "nodePath": [
+    "Stationery & Office Supplies:Office Paper Products:Cards & Card Stock"
+   ],
+   "productCount": 18059
+  },
+  {
+   "categoryId": "192413031:197745031:200999031:217147031",
+   "name": "Stationery & Office Supplies:Office Paper Products:Cards & Card Stock:Greeting Cards",
+   "nodePath": [
+    "Stationery & Office Supplies:Office Paper Products:Cards & Card Stock:Greeting Cards"
+   ],
+   "productCount": 17202
+  },
+  {
+   "categoryId": "192413031:197749031",
+   "name": "Stationery & Office Supplies:Envelopes & Mailing Supplies",
+   "nodePath": [
+    "Stationery & Office Supplies:Envelopes & Mailing Supplies"
+   ],
+   "productCount": 13964
+  },
+  {
+   "categoryId": "192413031:197749031:201089031",
+   "name": "Stationery & Office Supplies:Envelopes & Mailing Supplies:Packing Materials",
+   "nodePath": [
+    "Stationery & Office Supplies:Envelopes & Mailing Supplies:Packing Materials"
+   ],
+   "productCount": 10493
+  },
+  {
+   "categoryId": "192413031:197748031",
+   "name": "Stationery & Office Supplies:Pens, Pencils & Writing Supplies",
+   "nodePath": [
+    "Stationery & Office Supplies:Pens, Pencils & Writing Supplies"
+   ],
+   "productCount": 10177
+  },
+  {
+   "categoryId": "192413031:197743031:200896031",
+   "name": "Stationery & Office Supplies:Office Supplies:Labels, Index Dividers & Stamps",
+   "nodePath": [
+    "Stationery & Office Supplies:Office Supplies:Labels, Index Dividers & Stamps"
+   ],
+   "productCount": 10034
+  },
+  {
+   "categoryId": "192413031:197743031:200839031",
+   "name": "Stationery & Office Supplies:Office Supplies:Desk Accessories & Storage Products",
+   "nodePath": [
+    "Stationery & Office Supplies:Office Supplies:Desk Accessories & Storage Products"
+   ],
+   "productCount": 9930
+  },
+  {
+   "categoryId": "192413031:197749031:201089031:9469079031",
+   "name": "Stationery & Office Supplies:Envelopes & Mailing Supplies:Packing Materials:Gift Wrapping Supplies",
+   "nodePath": [
+    "Stationery & Office Supplies:Envelopes & Mailing Supplies:Packing Materials:Gift Wrapping Supplies"
+   ],
+   "productCount": 9927
+  },
+  {
+   "categoryId": "192413031:197745031:200999031:217147031:332146031",
+   "name": "Stationery & Office Supplies:Office Paper Products:Cards & Card Stock:Greeting Cards:Birthday",
+   "nodePath": [
+    "Stationery & Office Supplies:Office Paper Products:Cards & Card Stock:Greeting Cards:Birthday"
+   ],
+   "productCount": 6961
+  },
+  {
+   "categoryId": "192413031:197743031:200896031:200900031",
+   "name": "Stationery & Office Supplies:Office Supplies:Labels, Index Dividers & Stamps:Labels & Stickers",
+   "nodePath": [
+    "Stationery & Office Supplies:Office Supplies:Labels, Index Dividers & Stamps:Labels & Stickers"
+   ],
+   "productCount": 6317
+  },
+  {
+   "categoryId": "192413031:197749031:201089031:9469079031:9469105031",
+   "name": "Stationery & Office Supplies:Envelopes & Mailing Supplies:Packing Materials:Gift Wrapping Supplies:Gift Bags",
+   "nodePath": [
+    "Stationery & Office Supplies:Envelopes & Mailing Supplies:Packing Materials:Gift Wrapping Supplies:Gift Bags"
+   ],
+   "productCount": 6154
+  },
+  {
+   "categoryId": "192413031:197748031:201072031",
+   "name": "Stationery & Office Supplies:Pens, Pencils & Writing Supplies:Pens & Refills",
+   "nodePath": [
+    "Stationery & Office Supplies:Pens, Pencils & Writing Supplies:Pens & Refills"
+   ],
+   "productCount": 5745
+  },
+  {
+   "categoryId": "192413031:197750031",
+   "name": "Stationery & Office Supplies:Calendars, Planners & Personal Organisers",
+   "nodePath": [
+    "Stationery & Office Supplies:Calendars, Planners & Personal Organisers"
+   ],
+   "productCount": 5691
+  },
+  {
+   "categoryId": "192413031:197743031:200839031:200846031",
+   "name": "Stationery & Office Supplies:Office Supplies:Desk Accessories & Storage Products:Desk Supplies Organisers & Dispensers",
+   "nodePath": [
+    "Stationery & Office Supplies:Office Supplies:Desk Accessories & Storage Products:Desk Supplies Organisers & Dispensers"
+   ],
+   "productCount": 5417
+  },
+  {
+   "categoryId": "192413031:197745031:201004031",
+   "name": "Stationery & Office Supplies:Office Paper Products:Notebooks, Writing Pads & Diaries",
+   "nodePath": [
+    "Stationery & Office Supplies:Office Paper Products:Notebooks, Writing Pads & Diaries"
+   ],
+   "productCount": 5211
+  },
+  {
+   "categoryId": "192413031:197745031:201015031",
+   "name": "Stationery & Office Supplies:Office Paper Products:Paper",
+   "nodePath": [
+    "Stationery & Office Supplies:Office Paper Products:Paper"
+   ],
+   "productCount": 4639
+  },
+  {
+   "categoryId": "192413031:197745031:200999031:217147031:332149031",
+   "name": "Stationery & Office Supplies:Office Paper Products:Cards & Card Stock:Greeting Cards:Seasonal",
+   "nodePath": [
+    "Stationery & Office Supplies:Office Paper Products:Cards & Card Stock:Greeting Cards:Seasonal"
+   ],
+   "productCount": 4437
+  },
+  {
+   "categoryId": "192413031:197743031:200932031",
+   "name": "Stationery & Office Supplies:Office Supplies:Presentation Supplies",
+   "nodePath": [
+    "Stationery & Office Supplies:Office Supplies:Presentation Supplies"
+   ],
+   "productCount": 4084
+  },
+  {
+   "categoryId": "192413031:197743031:200864031",
+   "name": "Stationery & Office Supplies:Office Supplies:Filing Products",
+   "nodePath": [
+    "Stationery & Office Supplies:Office Supplies:Filing Products"
+   ],
+   "productCount": 3983
+  },
+  {
+   "categoryId": "192413031:197743031:200948031",
+   "name": "Stationery & Office Supplies:Office Supplies:Tape, Adhesives & Fasteners",
+   "nodePath": [
+    "Stationery & Office Supplies:Office Supplies:Tape, Adhesives & Fasteners"
+   ],
+   "productCount": 3852
+  },
+  {
+   "categoryId": "192413031:197743031:200892031",
+   "name": "Stationery & Office Supplies:Office Supplies:Identification Badges & Supplies",
+   "nodePath": [
+    "Stationery & Office Supplies:Office Supplies:Identification Badges & Supplies"
+   ],
+   "productCount": 3693
+  },
+  {
+   "categoryId": "192413031:197743031:200839031:200846031:8556818031",
+   "name": "Stationery & Office Supplies:Office Supplies:Desk Accessories & Storage Products:Desk Supplies Organisers & Dispensers:Pencil Cases",
+   "nodePath": [
+    "Stationery & Office Supplies:Office Supplies:Desk Accessories & Storage Products:Desk Supplies Organisers & Dispensers:Pencil Cases"
+   ],
+   "productCount": 3021
+  },
+  {
+   "categoryId": "192413031:197743031:200892031:200893031",
+   "name": "Stationery & Office Supplies:Office Supplies:Identification Badges & Supplies:Badge Holders",
+   "nodePath": [
+    "Stationery & Office Supplies:Office Supplies:Identification Badges & Supplies:Badge Holders"
+   ],
+   "productCount": 2996
+  },
+  {
+   "categoryId": "192413031:197745031:201015031:201033031",
+   "name": "Stationery & Office Supplies:Office Paper Products:Paper:Gift Wrapping Paper",
+   "nodePath": [
+    "Stationery & Office Supplies:Office Paper Products:Paper:Gift Wrapping Paper"
+   ],
+   "productCount": 2542
+  },
+  {
+   "categoryId": "192413031:197747031",
+   "name": "Stationery & Office Supplies:School & Educational Supplies",
+   "nodePath": [
+    "Stationery & Office Supplies:School & Educational Supplies"
+   ],
+   "productCount": 2422
+  },
+  {
+   "categoryId": "192413031:197743031:200896031:200897031",
+   "name": "Stationery & Office Supplies:Office Supplies:Labels, Index Dividers & Stamps:Bookmarks",
+   "nodePath": [
+    "Stationery & Office Supplies:Office Supplies:Labels, Index Dividers & Stamps:Bookmarks"
+   ],
+   "productCount": 2294
+  },
+  {
+   "categoryId": "192413031:197743031:200896031:200900031:200902031",
+   "name": "Stationery & Office Supplies:Office Supplies:Labels, Index Dividers & Stamps:Labels & Stickers:All-Purpose Labels",
+   "nodePath": [
+    "Stationery & Office Supplies:Office Supplies:Labels, Index Dividers & Stamps:Labels & Stickers:All-Purpose Labels"
+   ],
+   "productCount": 2290
+  },
+  {
+   "categoryId": "192413031:197746031",
+   "name": "Stationery & Office Supplies:Office Electronics",
+   "nodePath": [
+    "Stationery & Office Supplies:Office Electronics"
+   ],
+   "productCount": 2207
+  },
+  {
+   "categoryId": "192413031:197749031:201089031:9469079031:9469106031",
+   "name": "Stationery & Office Supplies:Envelopes & Mailing Supplies:Packing Materials:Gift Wrapping Supplies:Gift Boxes",
+   "nodePath": [
+    "Stationery & Office Supplies:Envelopes & Mailing Supplies:Packing Materials:Gift Wrapping Supplies:Gift Boxes"
+   ],
+   "productCount": 2060
+  },
+  {
+   "categoryId": "192413031:197749031:201082031",
+   "name": "Stationery & Office Supplies:Envelopes & Mailing Supplies:Envelopes",
+   "nodePath": [
+    "Stationery & Office Supplies:Envelopes & Mailing Supplies:Envelopes"
+   ],
+   "productCount": 2036
+  },
+  {
+   "categoryId": "192413031:197750031:201097031",
+   "name": "Stationery & Office Supplies:Calendars, Planners & Personal Organisers:Wall Calendars",
+   "nodePath": [
+    "Stationery & Office Supplies:Calendars, Planners & Personal Organisers:Wall Calendars"
+   ],
+   "productCount": 1810
+  },
+  {
+   "categoryId": "192413031:197743031:200864031:200872031",
+   "name": "Stationery & Office Supplies:Office Supplies:Filing Products:Folders",
+   "nodePath": [
+    "Stationery & Office Supplies:Office Supplies:Filing Products:Folders"
+   ],
+   "productCount": 1785
+  },
+  {
+   "categoryId": "192413031:197743031:200948031:200952031",
+   "name": "Stationery & Office Supplies:Office Supplies:Tape, Adhesives & Fasteners:Clips, Clamps & Rings",
+   "nodePath": [
+    "Stationery & Office Supplies:Office Supplies:Tape, Adhesives & Fasteners:Clips, Clamps & Rings"
+   ],
+   "productCount": 1686
+  },
+  {
+   "categoryId": "192413031:197748031:201068031",
+   "name": "Stationery & Office Supplies:Pens, Pencils & Writing Supplies:Pencils",
+   "nodePath": [
+    "Stationery & Office Supplies:Pens, Pencils & Writing Supplies:Pencils"
+   ],
+   "productCount": 1643
+  },
+  {
+   "categoryId": "192413031:197743031:200824031",
+   "name": "Stationery & Office Supplies:Office Supplies:Binders & Binder Accessories",
+   "nodePath": [
+    "Stationery & Office Supplies:Office Supplies:Binders & Binder Accessories"
+   ],
+   "productCount": 1611
+  },
+  {
+   "categoryId": "192413031:197748031:201062031",
+   "name": "Stationery & Office Supplies:Pens, Pencils & Writing Supplies:Markers & Highlighters",
+   "nodePath": [
+    "Stationery & Office Supplies:Pens, Pencils & Writing Supplies:Markers & Highlighters"
+   ],
+   "productCount": 1608
+  },
+  {
+   "categoryId": "192413031:197750031:201093031",
+   "name": "Stationery & Office Supplies:Calendars, Planners & Personal Organisers:Appointment Books & Planners",
+   "nodePath": [
+    "Stationery & Office Supplies:Calendars, Planners & Personal Organisers:Appointment Books & Planners"
+   ],
+   "productCount": 1594
+  },
+  {
+   "categoryId": "192413031:197743031:200839031:200846031:200850031",
+   "name": "Stationery & Office Supplies:Office Supplies:Desk Accessories & Storage Products:Desk Supplies Organisers & Dispensers:Pencil Holders",
+   "nodePath": [
+    "Stationery & Office Supplies:Office Supplies:Desk Accessories & Storage Products:Desk Supplies Organisers & Dispensers:Pencil Holders"
+   ],
+   "productCount": 1466
+  },
+  {
+   "categoryId": "192413031:197748031:201072031:201079031",
+   "name": "Stationery & Office Supplies:Pens, Pencils & Writing Supplies:Pens & Refills:Retractable Ballpoint Pens",
+   "nodePath": [
+    "Stationery & Office Supplies:Pens, Pencils & Writing Supplies:Pens & Refills:Retractable Ballpoint Pens"
+   ],
+   "productCount": 1299
+  },
+  {
+   "categoryId": "192413031:197745031:201004031:201009031",
+   "name": "Stationery & Office Supplies:Office Paper Products:Notebooks, Writing Pads & Diaries:Memo Books, Notepads & Scratch Pads",
+   "nodePath": [
+    "Stationery & Office Supplies:Office Paper Products:Notebooks, Writing Pads & Diaries:Memo Books, Notepads & Scratch Pads"
+   ],
+   "productCount": 1212
+  },
+  {
+   "categoryId": "192413031:197748031:201072031:201075031",
+   "name": "Stationery & Office Supplies:Pens, Pencils & Writing Supplies:Pens & Refills:Gel Ink Rollerball Pens",
+   "nodePath": [
+    "Stationery & Office Supplies:Pens, Pencils & Writing Supplies:Pens & Refills:Gel Ink Rollerball Pens"
+   ],
+   "productCount": 1210
+  },
+  {
+   "categoryId": "192413031:197743031:9469011031",
+   "name": "Stationery & Office Supplies:Office Supplies:Measuring Tools",
+   "nodePath": [
+    "Stationery & Office Supplies:Office Supplies:Measuring Tools"
+   ],
+   "productCount": 1181
+  },
+  {
+   "categoryId": "192413031:197745031:201004031:201012031",
+   "name": "Stationery & Office Supplies:Office Paper Products:Notebooks, Writing Pads & Diaries:Self-Stick Notes",
+   "nodePath": [
+    "Stationery & Office Supplies:Office Paper Products:Notebooks, Writing Pads & Diaries:Self-Stick Notes"
+   ],
+   "productCount": 1094
+  },
+  {
+   "categoryId": "192413031:197745031:201004031:9469066031",
+   "name": "Stationery & Office Supplies:Office Paper Products:Notebooks, Writing Pads & Diaries:Diaries",
+   "nodePath": [
+    "Stationery & Office Supplies:Office Paper Products:Notebooks, Writing Pads & Diaries:Diaries"
+   ],
+   "productCount": 1067
+  },
+  {
+   "categoryId": "192413031:197749031:201085031",
+   "name": "Stationery & Office Supplies:Envelopes & Mailing Supplies:Mailers",
+   "nodePath": [
+    "Stationery & Office Supplies:Envelopes & Mailing Supplies:Mailers"
+   ],
+   "productCount": 1030
+  },
+  {
+   "categoryId": "192413031:197743031:200896031:200914031",
+   "name": "Stationery & Office Supplies:Office Supplies:Labels, Index Dividers & Stamps:Stamps & Stamp Supplies",
+   "nodePath": [
+    "Stationery & Office Supplies:Office Supplies:Labels, Index Dividers & Stamps:Stamps & Stamp Supplies"
+   ],
+   "productCount": 1009
+  },
+  {
+   "categoryId": "192413031:197745031:200999031:217147031:332144031",
+   "name": "Stationery & Office Supplies:Office Paper Products:Cards & Card Stock:Greeting Cards:Anniversary",
+   "nodePath": [
+    "Stationery & Office Supplies:Office Paper Products:Cards & Card Stock:Greeting Cards:Anniversary"
+   ],
+   "productCount": 986
+  },
+  {
+   "categoryId": "192413031:197750031:201094031",
+   "name": "Stationery & Office Supplies:Calendars, Planners & Personal Organisers:Desktop Calendars & Supplies",
+   "nodePath": [
+    "Stationery & Office Supplies:Calendars, Planners & Personal Organisers:Desktop Calendars & Supplies"
+   ],
+   "productCount": 955
+  },
+  {
+   "categoryId": "192413031:197743031:200942031",
+   "name": "Stationery & Office Supplies:Office Supplies:Staplers & Punches",
+   "nodePath": [
+    "Stationery & Office Supplies:Office Supplies:Staplers & Punches"
+   ],
+   "productCount": 947
+  },
+  {
+   "categoryId": "192413031:197743031:200948031:200954031",
+   "name": "Stationery & Office Supplies:Office Supplies:Tape, Adhesives & Fasteners:Pins & Tacks",
+   "nodePath": [
+    "Stationery & Office Supplies:Office Supplies:Tape, Adhesives & Fasteners:Pins & Tacks"
+   ],
+   "productCount": 912
+  },
+  {
+   "categoryId": "192413031:197743031:200839031:200859031",
+   "name": "Stationery & Office Supplies:Office Supplies:Desk Accessories & Storage Products:Magnifying Glasses",
+   "nodePath": [
+    "Stationery & Office Supplies:Office Supplies:Desk Accessories & Storage Products:Magnifying Glasses"
+   ],
+   "productCount": 886
+  },
+  {
+   "categoryId": "192413031:197745031:201004031:201014031",
+   "name": "Stationery & Office Supplies:Office Paper Products:Notebooks, Writing Pads & Diaries:Wirebound Notebooks",
+   "nodePath": [
+    "Stationery & Office Supplies:Office Paper Products:Notebooks, Writing Pads & Diaries:Wirebound Notebooks"
+   ],
+   "productCount": 879
+  },
+  {
+   "categoryId": "192413031:197743031:200932031:200938031",
+   "name": "Stationery & Office Supplies:Office Supplies:Presentation Supplies:Message Boards & Signs",
+   "nodePath": [
+    "Stationery & Office Supplies:Office Supplies:Presentation Supplies:Message Boards & Signs"
+   ],
+   "productCount": 878
+  },
+  {
+   "categoryId": "192413031:197743031:9469011031:9469061031",
+   "name": "Stationery & Office Supplies:Office Supplies:Measuring Tools:Rulers",
+   "nodePath": [
+    "Stationery & Office Supplies:Office Supplies:Measuring Tools:Rulers"
+   ],
+   "productCount": 864
+  },
+  {
+   "categoryId": "192413031:197745031:201015031:9469065031",
+   "name": "Stationery & Office Supplies:Office Paper Products:Paper:Copy & Printing Paper",
+   "nodePath": [
+    "Stationery & Office Supplies:Office Paper Products:Paper:Copy & Printing Paper"
+   ],
+   "productCount": 846
+  },
+  {
+   "categoryId": "192413031:197749031:201089031:9469079031:49989675031",
+   "name": "Stationery & Office Supplies:Envelopes & Mailing Supplies:Packing Materials:Gift Wrapping Supplies:Gift Wrap Tags",
+   "nodePath": [
+    "Stationery & Office Supplies:Envelopes & Mailing Supplies:Packing Materials:Gift Wrapping Supplies:Gift Wrap Tags"
+   ],
+   "productCount": 829
+  },
+  {
+   "categoryId": "192413031:197743031:200839031:200846031:200847031",
+   "name": "Stationery & Office Supplies:Office Supplies:Desk Accessories & Storage Products:Desk Supplies Organisers & Dispensers:Desk Supplies Organisers",
+   "nodePath": [
+    "Stationery & Office Supplies:Office Supplies:Desk Accessories & Storage Products:Desk Supplies Organisers & Dispensers:Desk Supplies Organisers"
+   ],
+   "productCount": 812
+  }
+ ]
+}

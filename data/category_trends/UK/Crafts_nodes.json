@@ -1,0 +1,497 @@
+{
+ "site": "UK",
+ "category": "Crafts",
+ "query": "arts crafts",
+ "fetched_at": "2026-12-09T11:21:17",
+ "total_nodes": 100,
+ "picked": {
+  "categoryId": "11052681:3063457031",
+  "name": "Home & Kitchen:Arts & Crafts",
+  "nodePath": [
+   "Home & Kitchen:Arts & Crafts"
+  ],
+  "productCount": 130531
+ },
+ "nodes": [
+  {
+   "categoryId": "11052681:3063457031",
+   "name": "Home & Kitchen:Arts & Crafts",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts"
+   ],
+   "productCount": 130531
+  },
+  {
+   "categoryId": "11052681:3063457031:3063845031",
+   "name": "Home & Kitchen:Arts & Crafts:Sewing",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Sewing"
+   ],
+   "productCount": 24692
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies"
+   ],
+   "productCount": 23986
+  },
+  {
+   "categoryId": "11052681:3063457031:3063458031",
+   "name": "Home & Kitchen:Arts & Crafts:Art & Craft Supplies",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Art & Craft Supplies"
+   ],
+   "productCount": 16264
+  },
+  {
+   "categoryId": "11052681:3063457031:3063559031",
+   "name": "Home & Kitchen:Arts & Crafts:Beading & Jewellery-Making",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Beading & Jewellery-Making"
+   ],
+   "productCount": 15113
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031:27345385031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies:Decorations",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies:Decorations"
+   ],
+   "productCount": 11353
+  },
+  {
+   "categoryId": "11052681:3063457031:3063845031:3063894031",
+   "name": "Home & Kitchen:Arts & Crafts:Sewing:Trim & Embellishments",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Sewing:Trim & Embellishments"
+   ],
+   "productCount": 10914
+  },
+  {
+   "categoryId": "11052681:3063457031:213888031",
+   "name": "Home & Kitchen:Arts & Crafts:Scrapbooking & Stamping",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Scrapbooking & Stamping"
+   ],
+   "productCount": 9599
+  },
+  {
+   "categoryId": "468292:364046031",
+   "name": "Toys & Games:Arts & Crafts",
+   "nodePath": [
+    "Toys & Games:Arts & Crafts"
+   ],
+   "productCount": 9106
+  },
+  {
+   "categoryId": "11052681:3063457031:3063845031:3063850031",
+   "name": "Home & Kitchen:Arts & Crafts:Sewing:Haberdashery",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Sewing:Haberdashery"
+   ],
+   "productCount": 7204
+  },
+  {
+   "categoryId": "11052681:3063457031:28188703031",
+   "name": "Home & Kitchen:Arts & Crafts:Paper & Paper Crafts",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Paper & Paper Crafts"
+   ],
+   "productCount": 6135
+  },
+  {
+   "categoryId": "11052681:3063457031:213888031:3084965031",
+   "name": "Home & Kitchen:Arts & Crafts:Scrapbooking & Stamping:Stickers",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Scrapbooking & Stamping:Stickers"
+   ],
+   "productCount": 4498
+  },
+  {
+   "categoryId": "11052681:3063457031:3063845031:3063894031:3063902031",
+   "name": "Home & Kitchen:Arts & Crafts:Sewing:Trim & Embellishments:Ribbons",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Sewing:Trim & Embellishments:Ribbons"
+   ],
+   "productCount": 4429
+  },
+  {
+   "categoryId": "11052681:3063457031:3063559031:3084952031",
+   "name": "Home & Kitchen:Arts & Crafts:Beading & Jewellery-Making:Beads & Bead Assortments",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Beading & Jewellery-Making:Beads & Bead Assortments"
+   ],
+   "productCount": 4428
+  },
+  {
+   "categoryId": "11052681:3063457031:28188703031:28188704031",
+   "name": "Home & Kitchen:Arts & Crafts:Paper & Paper Crafts:Paper",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Paper & Paper Crafts:Paper"
+   ],
+   "productCount": 4383
+  },
+  {
+   "categoryId": "11052681:3063457031:3063699031",
+   "name": "Home & Kitchen:Arts & Crafts:Mosaic Making",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Mosaic Making"
+   ],
+   "productCount": 4150
+  },
+  {
+   "categoryId": "11052681:3063457031:3063724031",
+   "name": "Home & Kitchen:Arts & Crafts:Painting",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Painting"
+   ],
+   "productCount": 4044
+  },
+  {
+   "categoryId": "11052681:3063457031:3063623031",
+   "name": "Home & Kitchen:Arts & Crafts:Drawing",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Drawing"
+   ],
+   "productCount": 3963
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031:27345385031:3063542031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies:Decorations:Wedding Décor",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies:Decorations:Wedding Décor"
+   ],
+   "productCount": 3915
+  },
+  {
+   "categoryId": "468292:364046031:364048031",
+   "name": "Toys & Games:Arts & Crafts:Craft Kits",
+   "nodePath": [
+    "Toys & Games:Arts & Crafts:Craft Kits"
+   ],
+   "productCount": 3862
+  },
+  {
+   "categoryId": "11052681:3063457031:3063699031:26410510031",
+   "name": "Home & Kitchen:Arts & Crafts:Mosaic Making:Diamond Painting Kits & Accessories",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Mosaic Making:Diamond Painting Kits & Accessories"
+   ],
+   "productCount": 3804
+  },
+  {
+   "categoryId": "11052681:3063457031:3063669031",
+   "name": "Home & Kitchen:Arts & Crafts:Knitting & Crochet",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Knitting & Crochet"
+   ],
+   "productCount": 3772
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031:15345968031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies:Party Packs",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies:Party Packs"
+   ],
+   "productCount": 3714
+  },
+  {
+   "categoryId": "11052681:3063457031:3063700031",
+   "name": "Home & Kitchen:Arts & Crafts:Needlework",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Needlework"
+   ],
+   "productCount": 3684
+  },
+  {
+   "categoryId": "11052681:3063457031:3063458031:3063518031",
+   "name": "Home & Kitchen:Arts & Crafts:Art & Craft Supplies:Fabric",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Art & Craft Supplies:Fabric"
+   ],
+   "productCount": 3132
+  },
+  {
+   "categoryId": "11052681:3063457031:3063838031",
+   "name": "Home & Kitchen:Arts & Crafts:Sculpting",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Sculpting"
+   ],
+   "productCount": 3090
+  },
+  {
+   "categoryId": "11052681:3063457031:3063699031:26410510031:26410512031",
+   "name": "Home & Kitchen:Arts & Crafts:Mosaic Making:Diamond Painting Kits & Accessories:Diamond Painting Kits",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Mosaic Making:Diamond Painting Kits & Accessories:Diamond Painting Kits"
+   ],
+   "productCount": 2994
+  },
+  {
+   "categoryId": "11052681:3063457031:3063845031:3063850031:3063854031",
+   "name": "Home & Kitchen:Arts & Crafts:Sewing:Haberdashery:Buttons",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Sewing:Haberdashery:Buttons"
+   ],
+   "productCount": 2965
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031:27345385031:15345975031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies:Decorations:Balloons",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies:Decorations:Balloons"
+   ],
+   "productCount": 2872
+  },
+  {
+   "categoryId": "11052681:3063457031:3063845031:3063894031:3063895031",
+   "name": "Home & Kitchen:Arts & Crafts:Sewing:Trim & Embellishments:Applique",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Sewing:Trim & Embellishments:Applique"
+   ],
+   "productCount": 2819
+  },
+  {
+   "categoryId": "11052681:3063457031:3063458031:3063459031",
+   "name": "Home & Kitchen:Arts & Crafts:Art & Craft Supplies:Adhesives",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Art & Craft Supplies:Adhesives"
+   ],
+   "productCount": 2651
+  },
+  {
+   "categoryId": "11052681:3063457031:3063559031:3084954031",
+   "name": "Home & Kitchen:Arts & Crafts:Beading & Jewellery-Making:Charms",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Beading & Jewellery-Making:Charms"
+   ],
+   "productCount": 2337
+  },
+  {
+   "categoryId": "11052681:3063457031:3063845031:3063894031:3063895031:27357888031",
+   "name": "Home & Kitchen:Arts & Crafts:Sewing:Trim & Embellishments:Applique:Embroidered Appliqué",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Sewing:Trim & Embellishments:Applique:Embroidered Appliqué"
+   ],
+   "productCount": 2155
+  },
+  {
+   "categoryId": "11052681:3063457031:3063838031:3063841031",
+   "name": "Home & Kitchen:Arts & Crafts:Sculpting:Moulding & Casting",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Sculpting:Moulding & Casting"
+   ],
+   "productCount": 2129
+  },
+  {
+   "categoryId": "11052681:3063457031:3063845031:3063882031",
+   "name": "Home & Kitchen:Arts & Crafts:Sewing:Tools",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Sewing:Tools"
+   ],
+   "productCount": 1997
+  },
+  {
+   "categoryId": "11052681:3063457031:3063458031:3063487031",
+   "name": "Home & Kitchen:Arts & Crafts:Art & Craft Supplies:Cases, Storage & Transport",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Art & Craft Supplies:Cases, Storage & Transport"
+   ],
+   "productCount": 1996
+  },
+  {
+   "categoryId": "11052681:3063457031:3063700031:3063705031",
+   "name": "Home & Kitchen:Arts & Crafts:Needlework:Embroidery",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Needlework:Embroidery"
+   ],
+   "productCount": 1991
+  },
+  {
+   "categoryId": "11052681:3063457031:3063458031:3063548031",
+   "name": "Home & Kitchen:Arts & Crafts:Art & Craft Supplies:Yarn",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Art & Craft Supplies:Yarn"
+   ],
+   "productCount": 1931
+  },
+  {
+   "categoryId": "11052681:3063457031:3063669031:3063670031",
+   "name": "Home & Kitchen:Arts & Crafts:Knitting & Crochet:Crochet",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Knitting & Crochet:Crochet"
+   ],
+   "productCount": 1889
+  },
+  {
+   "categoryId": "11052681:3063457031:3063700031:3063705031:3063707031",
+   "name": "Home & Kitchen:Arts & Crafts:Needlework:Embroidery:Kits",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Needlework:Embroidery:Kits"
+   ],
+   "productCount": 1803
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031:27345385031:3063542031:3063547031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies:Decorations:Wedding Décor:Reception Décor",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies:Decorations:Wedding Décor:Reception Décor"
+   ],
+   "productCount": 1768
+  },
+  {
+   "categoryId": "11052681:3063457031:3063580031",
+   "name": "Home & Kitchen:Arts & Crafts:Candle Making",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Candle Making"
+   ],
+   "productCount": 1762
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031:15345973031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies:Tableware",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies:Tableware"
+   ],
+   "productCount": 1732
+  },
+  {
+   "categoryId": "11052681:3063457031:3063559031:3063568031",
+   "name": "Home & Kitchen:Arts & Crafts:Beading & Jewellery-Making:Jewellery Findings",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Beading & Jewellery-Making:Jewellery Findings"
+   ],
+   "productCount": 1729
+  },
+  {
+   "categoryId": "11052681:3063457031:3063623031:3063626031",
+   "name": "Home & Kitchen:Arts & Crafts:Drawing:Drawing & Lettering Aids",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Drawing:Drawing & Lettering Aids"
+   ],
+   "productCount": 1712
+  },
+  {
+   "categoryId": "11052681:3063457031:213888031:3063830031",
+   "name": "Home & Kitchen:Arts & Crafts:Scrapbooking & Stamping:Embellishments",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Scrapbooking & Stamping:Embellishments"
+   ],
+   "productCount": 1689
+  },
+  {
+   "categoryId": "468292:364046031:5231661031",
+   "name": "Toys & Games:Arts & Crafts:Drawing & Painting Supplies",
+   "nodePath": [
+    "Toys & Games:Arts & Crafts:Drawing & Painting Supplies"
+   ],
+   "productCount": 1671
+  },
+  {
+   "categoryId": "11052681:3063457031:3063587031",
+   "name": "Home & Kitchen:Arts & Crafts:Ceramics & Pottery",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Ceramics & Pottery"
+   ],
+   "productCount": 1642
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031:5230726031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies:Photobooth Props",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies:Photobooth Props"
+   ],
+   "productCount": 1634
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031:15345964031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies:Favours",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies:Favours"
+   ],
+   "productCount": 1604
+  },
+  {
+   "categoryId": "11052681:3063457031:3063669031:3063673031",
+   "name": "Home & Kitchen:Arts & Crafts:Knitting & Crochet:Knitting",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Knitting & Crochet:Knitting"
+   ],
+   "productCount": 1600
+  },
+  {
+   "categoryId": "11052681:3063457031:3063623031:3063627031",
+   "name": "Home & Kitchen:Arts & Crafts:Drawing:Drawing Media",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Drawing:Drawing Media"
+   ],
+   "productCount": 1599
+  },
+  {
+   "categoryId": "11052681:3063457031:3063559031:3063572031",
+   "name": "Home & Kitchen:Arts & Crafts:Beading & Jewellery-Making:Jewellery-Making Accessories",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Beading & Jewellery-Making:Jewellery-Making Accessories"
+   ],
+   "productCount": 1593
+  },
+  {
+   "categoryId": "468292:364046031:364056031",
+   "name": "Toys & Games:Arts & Crafts:Papeterie & Stickers",
+   "nodePath": [
+    "Toys & Games:Arts & Crafts:Papeterie & Stickers"
+   ],
+   "productCount": 1559
+  },
+  {
+   "categoryId": "11052681:3063457031:3063817031",
+   "name": "Home & Kitchen:Arts & Crafts:Purse Making",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Purse Making"
+   ],
+   "productCount": 1554
+  },
+  {
+   "categoryId": "11052681:3063457031:3063700031:3063711031",
+   "name": "Home & Kitchen:Arts & Crafts:Needlework:Quilting",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Needlework:Quilting"
+   ],
+   "productCount": 1520
+  },
+  {
+   "categoryId": "11052681:3063457031:3063458031:3063487031:3063496031",
+   "name": "Home & Kitchen:Arts & Crafts:Art & Craft Supplies:Cases, Storage & Transport:Storage",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Art & Craft Supplies:Cases, Storage & Transport:Storage"
+   ],
+   "productCount": 1515
+  },
+  {
+   "categoryId": "11052681:3063457031:3063458031:3063537031",
+   "name": "Home & Kitchen:Arts & Crafts:Art & Craft Supplies:Thread",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Art & Craft Supplies:Thread"
+   ],
+   "productCount": 1449
+  },
+  {
+   "categoryId": "11052681:3063457031:3063845031:3063873031",
+   "name": "Home & Kitchen:Arts & Crafts:Sewing:Sewing Machine Parts & Accessories",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Sewing:Sewing Machine Parts & Accessories"
+   ],
+   "productCount": 1428
+  },
+  {
+   "categoryId": "11052681:3063457031:3063458031:3063522031",
+   "name": "Home & Kitchen:Arts & Crafts:Art & Craft Supplies:Pins & Pincushions",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Art & Craft Supplies:Pins & Pincushions"
+   ],
+   "productCount": 1395
+  }
+ ]
+}

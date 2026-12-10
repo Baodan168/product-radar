@@ -1,0 +1,150 @@
+{
+ "site": "UK",
+ "category": "Garden",
+ "query": "garden outdoor",
+ "fetched_at": "2026-12-09T11:19:57",
+ "total_nodes": 17,
+ "picked": {
+  "categoryId": "11052671:27917239031",
+  "name": "Garden:Garden Décor"
+ },
+ "nodes": [
+  {
+   "categoryId": "11052671:4270178031",
+   "name": "Garden:Outdoor Heaters & Fire Pits",
+   "nodePath": [
+    "Garden:Outdoor Heaters & Fire Pits"
+   ],
+   "productCount": 1814
+  },
+  {
+   "categoryId": "11052671:4270178031:4262901031",
+   "name": "Garden:Outdoor Heaters & Fire Pits:Fire Pits & Bowls",
+   "nodePath": [
+    "Garden:Outdoor Heaters & Fire Pits:Fire Pits & Bowls"
+   ],
+   "productCount": 803
+  },
+  {
+   "categoryId": "11052671:4270178031:4270179031",
+   "name": "Garden:Outdoor Heaters & Fire Pits:Outdoor Fireplace Accessories",
+   "nodePath": [
+    "Garden:Outdoor Heaters & Fire Pits:Outdoor Fireplace Accessories"
+   ],
+   "productCount": 222
+  },
+  {
+   "categoryId": "11052671:4270178031:4270184031",
+   "name": "Garden:Outdoor Heaters & Fire Pits:Outdoor Heater Parts & Accessories",
+   "nodePath": [
+    "Garden:Outdoor Heaters & Fire Pits:Outdoor Heater Parts & Accessories"
+   ],
+   "productCount": 207
+  },
+  {
+   "categoryId": "11052671:4270178031:4270179031:4270182031",
+   "name": "Garden:Outdoor Heaters & Fire Pits:Outdoor Fireplace Accessories:Firewood Racks",
+   "nodePath": [
+    "Garden:Outdoor Heaters & Fire Pits:Outdoor Fireplace Accessories:Firewood Racks"
+   ],
+   "productCount": 118
+  },
+  {
+   "categoryId": "11052671:4270178031:4270184031:4270187031",
+   "name": "Garden:Outdoor Heaters & Fire Pits:Outdoor Heater Parts & Accessories:Replacement Parts",
+   "nodePath": [
+    "Garden:Outdoor Heaters & Fire Pits:Outdoor Heater Parts & Accessories:Replacement Parts"
+   ],
+   "productCount": 102
+  },
+  {
+   "categoryId": "11052671:4270178031:4270184031:4270185031",
+   "name": "Garden:Outdoor Heaters & Fire Pits:Outdoor Heater Parts & Accessories:Covers",
+   "nodePath": [
+    "Garden:Outdoor Heaters & Fire Pits:Outdoor Heater Parts & Accessories:Covers"
+   ],
+   "productCount": 89
+  },
+  {
+   "categoryId": "11052671:4270178031:4270179031:4270180031",
+   "name": "Garden:Outdoor Heaters & Fire Pits:Outdoor Fireplace Accessories:Fire Pit Covers",
+   "nodePath": [
+    "Garden:Outdoor Heaters & Fire Pits:Outdoor Fireplace Accessories:Fire Pit Covers"
+   ],
+   "productCount": 85
+  },
+  {
+   "categoryId": "318949011:319539011:26165300031:26165338031",
+   "name": "Sports & Outdoors:Supporters' Gear:Patio, Lawn & Garden:Outdoor Flags",
+   "nodePath": [
+    "Sports & Outdoors:Supporters' Gear:Patio, Lawn & Garden:Outdoor Flags"
+   ],
+   "productCount": 47
+  },
+  {
+   "categoryId": "11052671:4270178031:4270183031",
+   "name": "Garden:Outdoor Heaters & Fire Pits:Outdoor Fireplaces",
+   "nodePath": [
+    "Garden:Outdoor Heaters & Fire Pits:Outdoor Fireplaces"
+   ],
+   "productCount": 25
+  },
+  {
+   "categoryId": "11052671:4270178031:4262898031",
+   "name": "Garden:Outdoor Heaters & Fire Pits:Chimineas",
+   "nodePath": [
+    "Garden:Outdoor Heaters & Fire Pits:Chimineas"
+   ],
+   "productCount": 19
+  },
+  {
+   "categoryId": "11052671:4270178031:4270184031:4270186031",
+   "name": "Garden:Outdoor Heaters & Fire Pits:Outdoor Heater Parts & Accessories:Fuel",
+   "nodePath": [
+    "Garden:Outdoor Heaters & Fire Pits:Outdoor Heater Parts & Accessories:Fuel"
+   ],
+   "productCount": 14
+  },
+  {
+   "categoryId": "11052671:4270178031:4270179031:4270181031",
+   "name": "Garden:Outdoor Heaters & Fire Pits:Outdoor Fireplace Accessories:Fire Pit Spark Screens",
+   "nodePath": [
+    "Garden:Outdoor Heaters & Fire Pits:Outdoor Fireplace Accessories:Fire Pit Spark Screens"
+   ],
+   "productCount": 10
+  },
+  {
+   "categoryId": "318949011:319539011:26165300031:26165349031",
+   "name": "Sports & Outdoors:Supporters' Gear:Patio, Lawn & Garden:Outdoor Statues",
+   "nodePath": [
+    "Sports & Outdoors:Supporters' Gear:Patio, Lawn & Garden:Outdoor Statues"
+   ],
+   "productCount": 10
+  },
+  {
+   "categoryId": "319539011:26165300031:26165338031",
+   "name": "Supporters' Gear:Patio, Lawn & Garden:Outdoor Flags",
+   "nodePath": [
+    "Supporters' Gear:Patio, Lawn & Garden:Outdoor Flags"
+   ],
+   "productCount": 6
+  },
+  {
+   "categoryId": "318949011:319539011:26165300031:26165348031",
+   "name": "Sports & Outdoors:Supporters' Gear:Patio, Lawn & Garden:Outdoor Pennants",
+   "nodePath": [
+    "Sports & Outdoors:Supporters' Gear:Patio, Lawn & Garden:Outdoor Pennants"
+   ],
+   "productCount": 2
+  },
+  {
+   "categoryId": "318949011:319539011:26165300031:26165342031",
+   "name": "Sports & Outdoors:Supporters' Gear:Patio, Lawn & Garden:Outdoor Thermometers",
+   "nodePath": [
+    "Sports & Outdoors:Supporters' Gear:Patio, Lawn & Garden:Outdoor Thermometers"
+   ],
+   "productCount": 1
+  }
+ ],
+ "picked_by": "manual-2026-12-09"
+}

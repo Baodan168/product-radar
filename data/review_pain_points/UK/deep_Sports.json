@@ -1,0 +1,288 @@
+{
+ "site": "UK",
+ "category": "Sports",
+ "fetched_at": "2026-12-09T15:24:10",
+ "targets": {
+  "B0CN51YR71": {
+   "title": "adidas Unisex Tiro 0.5 Litre Bottle, black/white, One Size",
+   "sales": 1369,
+   "count": 7,
+   "allStarsDone": true
+  }
+ },
+ "review_count": 7,
+ "pain_clusters": {
+  "难用": 1,
+  "尺寸偏差": 1
+ },
+ "reviews": [
+  {
+   "asin": "B0CN5166V6",
+   "attributesOriginal": [
+    {
+     "Colour Name": "Team Navy Blue 2/White"
+    },
+    {
+     "Size Name": "5000 ml"
+    }
+   ],
+   "author": "Amazon Customer",
+   "authorId": "AFXIWRRFYS5PX4P7UZ4DNHW3KSLQ",
+   "authorLink": "/gp/profile/amzn1.account.AFXIWRRFYS5PX4P7UZ4DNHW3KSLQ/ref=cm_cr_getr_d_gw_btm",
+   "authorVerified": false,
+   "content": "Lovely bottle, ruined by the label that doesn’t come off!!!",
+   "country": "United Kingdom",
+   "createTime": "2026-12-09T05:50:57.556Z",
+   "date": "2026-11-24T00:00:00.000Z",
+   "dateOriginal": "24 November 2026",
+   "experience": false,
+   "free": false,
+   "helpfulOriginal": "",
+   "image": true,
+   "market": "UK",
+   "parent": "B0HHRRR1VW",
+   "reviewId": "UKR1PKQ3JZKTOKJ2",
+   "skus": [
+    "Colour Name: Team Navy Blue 2/White",
+    "Size Name: 5000 ml"
+   ],
+   "source": "pangolinfo",
+   "star": 1,
+   "starOriginal": "1.0 out of 5 stars",
+   "title": "Label welded on to the bottle! Ruins it!",
+   "verified": true,
+   "video": false,
+   "vine": false
+  },
+  {
+   "asin": "B0CN51YR71",
+   "attributesOriginal": [
+    {
+     "Colour Name": "Black/White"
+    },
+    {
+     "Size Name": "500 ml"
+    }
+   ],
+   "author": "Sophie",
+   "authorId": "AFYSYOAGLLXUYQY2GIZNRWO62QIA",
+   "authorLink": "/gp/profile/amzn1.account.AFYSYOAGLLXUYQY2GIZNRWO62QIA/ref=cm_cr_getr_d_gw_btm",
+   "authorVerified": false,
+   "content": "The stickers on the bottle has left marks. Bought two and done it to both.",
+   "country": "United Kingdom",
+   "createTime": "2026-12-09T05:50:57.556Z",
+   "date": "2025-03-14T00:00:00.000Z",
+   "dateOriginal": "14 March 2025",
+   "experience": false,
+   "free": false,
+   "helpfulOriginal": "",
+   "image": false,
+   "market": "UK",
+   "parent": "B0HHRRR1VW",
+   "reviewId": "UKR1XSXIJI1ALBLS",
+   "skus": [
+    "Colour Name: Black/White",
+    "Size Name: 500 ml"
+   ],
+   "source": "pangolinfo",
+   "star": 2,
+   "starOriginal": "2.0 out of 5 stars",
+   "title": "Ok bottles but price/item stickers on them mark them",
+   "verified": true,
+   "video": false,
+   "vine": false
+  },
+  {
+   "asin": "B0CN5148ZH",
+   "attributesOriginal": [
+    {
+     "Colour Name": "Team Power Red/White"
+    },
+    {
+     "Size Name": "500 ml"
+    }
+   ],
+   "author": "Sowda Moalin",
+   "authorId": "AEHXXNA7H6S34H36FTANKQFK266Q",
+   "authorLink": "/gp/profile/amzn1.account.AEHXXNA7H6S34H36FTANKQFK266Q/ref=cm_cr_getr_d_gw_btm",
+   "authorVerified": false,
+   "content": "good",
+   "country": "United Kingdom",
+   "createTime": "2026-12-09T05:50:57.556Z",
+   "date": "2026-03-11T00:00:00.000Z",
+   "dateOriginal": "11 March 2026",
+   "experience": false,
+   "free": false,
+   "helpfulOriginal": "One person found this helpful",
+   "image": false,
+   "likes": 1,
+   "market": "UK",
+   "parent": "B0HHRRR1VW",
+   "reviewId": "UKR2MWLI6QPQLJ79",
+   "skus": [
+    "Colour Name: Team Power Red/White",
+    "Size Name: 500 ml"
+   ],
+   "source": "pangolinfo",
+   "star": 2,
+   "starOriginal": "2.0 out of 5 stars",
+   "title": "good",
+   "verified": true,
+   "video": false,
+   "vine": false
+  },
+  {
+   "asin": "B0CN51YR71",
+   "attributesOriginal": [
+    {
+     "Colour Name": "Black/White"
+    },
+    {
+     "Size Name": "500 ml"
+    }
+   ],
+   "author": "Sean C",
+   "authorId": "AGY6BJHKPIRGKZFWXVL5NMCPA6PQ",
+   "authorLink": "/gp/profile/amzn1.account.AGY6BJHKPIRGKZFWXVL5NMCPA6PQ/ref=cm_cr_getr_d_gw_btm",
+   "authorVerified": false,
+   "content": "Item comes with about 5 or 6 stickers . Most come off but two don't and leave sticky residue. Have soaked for an hour and sponged to remove but it only scratches the plastic. So new bottle is ruined and haven't even used it !",
+   "country": "United Kingdom",
+   "createTime": "2026-12-09T05:50:57.556Z",
+   "date": "2026-10-27T00:00:00.000Z",
+   "dateOriginal": "27 October 2026",
+   "experience": false,
+   "free": false,
+   "helpfulOriginal": "",
+   "image": true,
+   "market": "UK",
+   "parent": "B0HHRRR1VW",
+   "reviewId": "UKRFAHB37JBOONH",
+   "skus": [
+    "Colour Name: Black/White",
+    "Size Name: 500 ml"
+   ],
+   "source": "pangolinfo",
+   "star": 2,
+   "starOriginal": "2.0 out of 5 stars",
+   "title": "Adidas need to Use better stickers!",
+   "verified": true,
+   "video": false,
+   "vine": false
+  },
+  {
+   "asin": "B0CN522SSW",
+   "attributesOriginal": [
+    {
+     "Colour Name": "Team Green/White"
+    },
+    {
+     "Size Name": "500 ml"
+    }
+   ],
+   "author": "Amazon Customer",
+   "authorId": "AHCMWIRJRZ2DVR5DUT4ORCG46ZYQ",
+   "authorLink": "/gp/profile/amzn1.account.AHCMWIRJRZ2DVR5DUT4ORCG46ZYQ/ref=cm_cr_getr_d_gw_btm",
+   "authorVerified": false,
+   "content": "These water bottles are useable but not great! The water doesn’t come out properly! Like your sucking water and air!",
+   "country": "United Kingdom",
+   "createTime": "2026-12-09T05:50:57.556Z",
+   "date": "2026-02-06T00:00:00.000Z",
+   "dateOriginal": "6 February 2026",
+   "experience": false,
+   "free": false,
+   "helpfulOriginal": "",
+   "image": false,
+   "market": "UK",
+   "parent": "B0HHRRR1VW",
+   "reviewId": "UKRFRO5AGB9YQIE",
+   "skus": [
+    "Colour Name: Team Green/White",
+    "Size Name: 500 ml"
+   ],
+   "source": "pangolinfo",
+   "star": 3,
+   "starOriginal": "3.0 out of 5 stars",
+   "title": "Not great!",
+   "verified": true,
+   "video": false,
+   "vine": false
+  },
+  {
+   "asin": "B0CN5166V6",
+   "attributesOriginal": [
+    {
+     "Colour Name": "Team Navy Blue 2/White"
+    },
+    {
+     "Size Name": "5000 ml"
+    }
+   ],
+   "author": "SEAH",
+   "authorId": "AGOLVM5BAZ2QFB6W26A7MUI4JFHA",
+   "authorLink": "/gp/profile/amzn1.account.AGOLVM5BAZ2QFB6W26A7MUI4JFHA/ref=cm_cr_getr_d_gw_btm",
+   "authorVerified": false,
+   "content": "The bottle is good but they stuck approx 4 stickers directly on the bottle rather than the clear wrap which are difficult to remove.",
+   "country": "United Kingdom",
+   "createTime": "2026-12-09T05:50:57.556Z",
+   "date": "2026-03-07T00:00:00.000Z",
+   "dateOriginal": "7 March 2026",
+   "experience": false,
+   "free": false,
+   "helpfulOriginal": "",
+   "image": false,
+   "market": "UK",
+   "parent": "B0HHRRR1VW",
+   "reviewId": "UKRU4CY5QMTZ4Y6",
+   "skus": [
+    "Colour Name: Team Navy Blue 2/White",
+    "Size Name: 5000 ml"
+   ],
+   "source": "pangolinfo",
+   "star": 3,
+   "starOriginal": "3.0 out of 5 stars",
+   "title": "Covered in hard to remove stickers",
+   "verified": true,
+   "video": false,
+   "vine": false
+  },
+  {
+   "asin": "B0CN5166V6",
+   "attributesOriginal": [
+    {
+     "Colour Name": "Team Navy Blue 2/White"
+    },
+    {
+     "Size Name": "5000 ml"
+    }
+   ],
+   "author": "Kez",
+   "authorId": "AGWIJG37FXJA337KDKKRMCCDBAZQ",
+   "authorLink": "/gp/profile/amzn1.account.AGWIJG37FXJA337KDKKRMCCDBAZQ/ref=cm_cr_arp_d_gw_btm",
+   "authorVerified": false,
+   "content": "These come in a thin clear plastic sleeve (cucumber style) and for some unknown reason they've decided to stick 4 - yes four!! - stickers on various points of the bottle, none of which come off without leaving a horrible sticky residue. Why on earth these stickers couldn't be on the outside of the plastic sleeve I have no idea - ridiculous!There is a way to get this off. White spirit. pour some over, rub it in, wipe off with a paper towel, rinse in hot water. It's a total faff and shouldn't have to do this, but I'm hoping that this saves a few folks from binning the bottles as they would otherwise be disgusting and you won't get it off in the dishwasher etc.Aside from the above, the bottle is excellent for my 5 and 7 year old kids for school. I have bought 2, they are the perfect size for rucksacks and I needed something that wouldn't shatter if dropped. No chance of that, they are nicely squeezable and the plastic tops are soft enough to bounce. Both my kids could open them with their teeth and close so they were leakproof, and these are a lot cooler than most of the other baby bottle options for them! Great value for money also.",
+   "country": "United Kingdom",
+   "createTime": "2026-12-09T05:50:57.556Z",
+   "date": "2025-08-15T00:00:00.000Z",
+   "dateOriginal": "15 August 2025",
+   "experience": false,
+   "free": false,
+   "helpfulOriginal": "2 people found this helpful",
+   "image": false,
+   "likes": 2,
+   "market": "UK",
+   "parent": "B0HHRRR1VW",
+   "reviewId": "UKR2NYMU7DK7H9U3",
+   "skus": [
+    "Colour Name: Team Navy Blue 2/White",
+    "Size Name: 5000 ml"
+   ],
+   "source": "pangolinfo",
+   "star": 3,
+   "starOriginal": "3.0 out of 5 stars",
+   "title": "Great - but what's with the stickers?!!",
+   "verified": true,
+   "video": false,
+   "vine": false
+  }
+ ]
+}

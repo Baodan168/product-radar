@@ -1,0 +1,494 @@
+{
+ "site": "UK",
+ "category": "DIY",
+ "query": "diy tools",
+ "fetched_at": "2026-12-09T11:20:10",
+ "total_nodes": 100,
+ "picked": {
+  "categoryId": "79903031:1938841031",
+  "name": "DIY & Tools:Power, Garden & Hand Tools"
+ },
+ "nodes": [
+  {
+   "categoryId": "79903031",
+   "name": "DIY & Tools",
+   "nodePath": [
+    "DIY & Tools"
+   ],
+   "productCount": 227252
+  },
+  {
+   "categoryId": "79903031:1938353031",
+   "name": "DIY & Tools:Hardware",
+   "nodePath": [
+    "DIY & Tools:Hardware"
+   ],
+   "productCount": 72326
+  },
+  {
+   "categoryId": "79903031:1938841031",
+   "name": "DIY & Tools:Power, Garden & Hand Tools",
+   "nodePath": [
+    "DIY & Tools:Power, Garden & Hand Tools"
+   ],
+   "productCount": 70013
+  },
+  {
+   "categoryId": "79903031:1938841031:1938851031",
+   "name": "DIY & Tools:Power, Garden & Hand Tools:Hand Tools",
+   "nodePath": [
+    "DIY & Tools:Power, Garden & Hand Tools:Hand Tools"
+   ],
+   "productCount": 31796
+  },
+  {
+   "categoryId": "79903031:1938353031:1938474031",
+   "name": "DIY & Tools:Hardware:Nails, Screws & Fasteners",
+   "nodePath": [
+    "DIY & Tools:Hardware:Nails, Screws & Fasteners"
+   ],
+   "productCount": 20946
+  },
+  {
+   "categoryId": "79903031:1938263031",
+   "name": "DIY & Tools:Electrical",
+   "nodePath": [
+    "DIY & Tools:Electrical"
+   ],
+   "productCount": 20500
+  },
+  {
+   "categoryId": "79903031:1938841031:1939128031",
+   "name": "DIY & Tools:Power, Garden & Hand Tools:Power Tool Accessories",
+   "nodePath": [
+    "DIY & Tools:Power, Garden & Hand Tools:Power Tool Accessories"
+   ],
+   "productCount": 20353
+  },
+  {
+   "categoryId": "79903031:1937992031",
+   "name": "DIY & Tools:Building Supplies",
+   "nodePath": [
+    "DIY & Tools:Building Supplies"
+   ],
+   "productCount": 16404
+  },
+  {
+   "categoryId": "79903031:1939527031",
+   "name": "DIY & Tools:Safety & Security",
+   "nodePath": [
+    "DIY & Tools:Safety & Security"
+   ],
+   "productCount": 14458
+  },
+  {
+   "categoryId": "79903031:1938784031",
+   "name": "DIY & Tools:Painting Supplies, Tools & Wall Treatments",
+   "nodePath": [
+    "DIY & Tools:Painting Supplies, Tools & Wall Treatments"
+   ],
+   "productCount": 14363
+  },
+  {
+   "categoryId": "79903031:1938353031:1938357031",
+   "name": "DIY & Tools:Hardware:Adhesives & Sealers",
+   "nodePath": [
+    "DIY & Tools:Hardware:Adhesives & Sealers"
+   ],
+   "productCount": 10650
+  },
+  {
+   "categoryId": "79903031:1938353031:1938422031",
+   "name": "DIY & Tools:Hardware:Door Hardware & Locks",
+   "nodePath": [
+    "DIY & Tools:Hardware:Door Hardware & Locks"
+   ],
+   "productCount": 9960
+  },
+  {
+   "categoryId": "79903031:1938841031:1939319031",
+   "name": "DIY & Tools:Power, Garden & Hand Tools:Power Tools",
+   "nodePath": [
+    "DIY & Tools:Power, Garden & Hand Tools:Power Tools"
+   ],
+   "productCount": 9219
+  },
+  {
+   "categoryId": "79903031:1937992031:1937993031",
+   "name": "DIY & Tools:Building Supplies:Building Materials",
+   "nodePath": [
+    "DIY & Tools:Building Supplies:Building Materials"
+   ],
+   "productCount": 8576
+  },
+  {
+   "categoryId": "79903031:1938722031",
+   "name": "DIY & Tools:Kitchen & Bath Fixtures",
+   "nodePath": [
+    "DIY & Tools:Kitchen & Bath Fixtures"
+   ],
+   "productCount": 8318
+  },
+  {
+   "categoryId": "79903031:1939527031:1939560031",
+   "name": "DIY & Tools:Safety & Security:Work Safety Equipment & Gear",
+   "nodePath": [
+    "DIY & Tools:Safety & Security:Work Safety Equipment & Gear"
+   ],
+   "productCount": 8036
+  },
+  {
+   "categoryId": "79903031:1938353031:1938451031",
+   "name": "DIY & Tools:Hardware:Furniture Hardware",
+   "nodePath": [
+    "DIY & Tools:Hardware:Furniture Hardware"
+   ],
+   "productCount": 7116
+  },
+  {
+   "categoryId": "79903031:1938353031:1938411031",
+   "name": "DIY & Tools:Hardware:Cabinet Hardware",
+   "nodePath": [
+    "DIY & Tools:Hardware:Cabinet Hardware"
+   ],
+   "productCount": 6499
+  },
+  {
+   "categoryId": "79903031:1937992031:1938155031",
+   "name": "DIY & Tools:Building Supplies:Heating & Cooling",
+   "nodePath": [
+    "DIY & Tools:Building Supplies:Heating & Cooling"
+   ],
+   "productCount": 6336
+  },
+  {
+   "categoryId": "79903031:1939457031",
+   "name": "DIY & Tools:Plumbing",
+   "nodePath": [
+    "DIY & Tools:Plumbing"
+   ],
+   "productCount": 6311
+  },
+  {
+   "categoryId": "79903031:1938722031:1938723031",
+   "name": "DIY & Tools:Kitchen & Bath Fixtures:Bathroom Fixtures",
+   "nodePath": [
+    "DIY & Tools:Kitchen & Bath Fixtures:Bathroom Fixtures"
+   ],
+   "productCount": 6216
+  },
+  {
+   "categoryId": "79903031:1938353031:1938357031:1938383031",
+   "name": "DIY & Tools:Hardware:Adhesives & Sealers:Tape",
+   "nodePath": [
+    "DIY & Tools:Hardware:Adhesives & Sealers:Tape"
+   ],
+   "productCount": 5365
+  },
+  {
+   "categoryId": "79903031:1938353031:1938402031",
+   "name": "DIY & Tools:Hardware:Bathroom Hardware",
+   "nodePath": [
+    "DIY & Tools:Hardware:Bathroom Hardware"
+   ],
+   "productCount": 4726
+  },
+  {
+   "categoryId": "79903031:1938784031:22166949031",
+   "name": "DIY & Tools:Painting Supplies, Tools & Wall Treatments:Painting Supplies & Tools",
+   "nodePath": [
+    "DIY & Tools:Painting Supplies, Tools & Wall Treatments:Painting Supplies & Tools"
+   ],
+   "productCount": 4566
+  },
+  {
+   "categoryId": "79903031:1938841031:1939084031",
+   "name": "DIY & Tools:Power, Garden & Hand Tools:Measuring & Layout Tools",
+   "nodePath": [
+    "DIY & Tools:Power, Garden & Hand Tools:Measuring & Layout Tools"
+   ],
+   "productCount": 4422
+  },
+  {
+   "categoryId": "79903031:1938841031:1938851031:1939046031",
+   "name": "DIY & Tools:Power, Garden & Hand Tools:Hand Tools:Spanners & Wrenches",
+   "nodePath": [
+    "DIY & Tools:Power, Garden & Hand Tools:Hand Tools:Spanners & Wrenches"
+   ],
+   "productCount": 3839
+  },
+  {
+   "categoryId": "79903031:1938784031:22166948031",
+   "name": "DIY & Tools:Painting Supplies, Tools & Wall Treatments:Wallpaper & Wallpapering Supplies",
+   "nodePath": [
+    "DIY & Tools:Painting Supplies, Tools & Wall Treatments:Wallpaper & Wallpapering Supplies"
+   ],
+   "productCount": 3704
+  },
+  {
+   "categoryId": "79903031:1938784031:22166949031:1938809031",
+   "name": "DIY & Tools:Painting Supplies, Tools & Wall Treatments:Painting Supplies & Tools:Colour Application",
+   "nodePath": [
+    "DIY & Tools:Painting Supplies, Tools & Wall Treatments:Painting Supplies & Tools:Colour Application"
+   ],
+   "productCount": 3583
+  },
+  {
+   "categoryId": "79903031:1938263031:15455278031",
+   "name": "DIY & Tools:Electrical:Cable & Wire Management",
+   "nodePath": [
+    "DIY & Tools:Electrical:Cable & Wire Management"
+   ],
+   "productCount": 3487
+  },
+  {
+   "categoryId": "79903031:1938353031:1938451031:1938454031",
+   "name": "DIY & Tools:Hardware:Furniture Hardware:Furniture Legs",
+   "nodePath": [
+    "DIY & Tools:Hardware:Furniture Hardware:Furniture Legs"
+   ],
+   "productCount": 3286
+  },
+  {
+   "categoryId": "79903031:1939457031:1939474031",
+   "name": "DIY & Tools:Plumbing:Tap Parts",
+   "nodePath": [
+    "DIY & Tools:Plumbing:Tap Parts"
+   ],
+   "productCount": 3235
+  },
+  {
+   "categoryId": "79903031:1938841031:1938851031:39339538031",
+   "name": "DIY & Tools:Power, Garden & Hand Tools:Hand Tools:Workholding Devices",
+   "nodePath": [
+    "DIY & Tools:Power, Garden & Hand Tools:Hand Tools:Workholding Devices"
+   ],
+   "productCount": 2958
+  },
+  {
+   "categoryId": "79903031:1938841031:1939446031",
+   "name": "DIY & Tools:Power, Garden & Hand Tools:Tool Organisers",
+   "nodePath": [
+    "DIY & Tools:Power, Garden & Hand Tools:Tool Organisers"
+   ],
+   "productCount": 2917
+  },
+  {
+   "categoryId": "79903031:1939527031:1939541031",
+   "name": "DIY & Tools:Safety & Security:Home Security & Surveillance Systems",
+   "nodePath": [
+    "DIY & Tools:Safety & Security:Home Security & Surveillance Systems"
+   ],
+   "productCount": 2904
+  },
+  {
+   "categoryId": "79903031:1938353031:1938461031",
+   "name": "DIY & Tools:Hardware:Hooks",
+   "nodePath": [
+    "DIY & Tools:Hardware:Hooks"
+   ],
+   "productCount": 2810
+  },
+  {
+   "categoryId": "79903031:1938784031:22172960031",
+   "name": "DIY & Tools:Painting Supplies, Tools & Wall Treatments:Paint & Primer",
+   "nodePath": [
+    "DIY & Tools:Painting Supplies, Tools & Wall Treatments:Paint & Primer"
+   ],
+   "productCount": 2774
+  },
+  {
+   "categoryId": "79903031:1938841031:1938851031:39339538031:1938860031",
+   "name": "DIY & Tools:Power, Garden & Hand Tools:Hand Tools:Workholding Devices:Clamps",
+   "nodePath": [
+    "DIY & Tools:Power, Garden & Hand Tools:Hand Tools:Workholding Devices:Clamps"
+   ],
+   "productCount": 2773
+  },
+  {
+   "categoryId": "79903031:1937992031:1938155031:1938156031",
+   "name": "DIY & Tools:Building Supplies:Heating & Cooling:Central Heating Systems & Accessories",
+   "nodePath": [
+    "DIY & Tools:Building Supplies:Heating & Cooling:Central Heating Systems & Accessories"
+   ],
+   "productCount": 2734
+  },
+  {
+   "categoryId": "79903031:1938263031:1938304031",
+   "name": "DIY & Tools:Electrical:Switches & Dimmers",
+   "nodePath": [
+    "DIY & Tools:Electrical:Switches & Dimmers"
+   ],
+   "productCount": 2696
+  },
+  {
+   "categoryId": "79903031:1938722031:1938723031:1938750031",
+   "name": "DIY & Tools:Kitchen & Bath Fixtures:Bathroom Fixtures:Showers & Shower Parts",
+   "nodePath": [
+    "DIY & Tools:Kitchen & Bath Fixtures:Bathroom Fixtures:Showers & Shower Parts"
+   ],
+   "productCount": 2659
+  },
+  {
+   "categoryId": "79903031:1938784031:22166948031:1938837031",
+   "name": "DIY & Tools:Painting Supplies, Tools & Wall Treatments:Wallpaper & Wallpapering Supplies:Wallpaper",
+   "nodePath": [
+    "DIY & Tools:Painting Supplies, Tools & Wall Treatments:Wallpaper & Wallpapering Supplies:Wallpaper"
+   ],
+   "productCount": 2641
+  },
+  {
+   "categoryId": "79903031:1938353031:1938474031:1938518031",
+   "name": "DIY & Tools:Hardware:Nails, Screws & Fasteners:Brackets",
+   "nodePath": [
+    "DIY & Tools:Hardware:Nails, Screws & Fasteners:Brackets"
+   ],
+   "productCount": 2593
+  },
+  {
+   "categoryId": "79903031:1938353031:1938474031:1938528031",
+   "name": "DIY & Tools:Hardware:Nails, Screws & Fasteners:Grommets",
+   "nodePath": [
+    "DIY & Tools:Hardware:Nails, Screws & Fasteners:Grommets"
+   ],
+   "productCount": 2375
+  },
+  {
+   "categoryId": "79903031:1938784031:1938836031",
+   "name": "DIY & Tools:Painting Supplies, Tools & Wall Treatments:Wall Stickers & Murals",
+   "nodePath": [
+    "DIY & Tools:Painting Supplies, Tools & Wall Treatments:Wall Stickers & Murals"
+   ],
+   "productCount": 2374
+  },
+  {
+   "categoryId": "79903031:1938326031",
+   "name": "DIY & Tools:Fireplaces, Stoves & Accessories",
+   "nodePath": [
+    "DIY & Tools:Fireplaces, Stoves & Accessories"
+   ],
+   "productCount": 2368
+  },
+  {
+   "categoryId": "79903031:1938841031:1938851031:1939028031",
+   "name": "DIY & Tools:Power, Garden & Hand Tools:Hand Tools:Sockets & Socket Sets",
+   "nodePath": [
+    "DIY & Tools:Power, Garden & Hand Tools:Hand Tools:Sockets & Socket Sets"
+   ],
+   "productCount": 2261
+  },
+  {
+   "categoryId": "79903031:1938263031:1938294031",
+   "name": "DIY & Tools:Electrical:Surface Wiring",
+   "nodePath": [
+    "DIY & Tools:Electrical:Surface Wiring"
+   ],
+   "productCount": 2241
+  },
+  {
+   "categoryId": "79903031:1938784031:1938836031:22166951031",
+   "name": "DIY & Tools:Painting Supplies, Tools & Wall Treatments:Wall Stickers & Murals:Wall Stickers",
+   "nodePath": [
+    "DIY & Tools:Painting Supplies, Tools & Wall Treatments:Wall Stickers & Murals:Wall Stickers"
+   ],
+   "productCount": 2195
+  },
+  {
+   "categoryId": "79903031:1938841031:1938851031:1938874031",
+   "name": "DIY & Tools:Power, Garden & Hand Tools:Hand Tools:Cutters",
+   "nodePath": [
+    "DIY & Tools:Power, Garden & Hand Tools:Hand Tools:Cutters"
+   ],
+   "productCount": 2179
+  },
+  {
+   "categoryId": "79903031:1938263031:1938313031",
+   "name": "DIY & Tools:Electrical:Tools & Testers",
+   "nodePath": [
+    "DIY & Tools:Electrical:Tools & Testers"
+   ],
+   "productCount": 2175
+  },
+  {
+   "categoryId": "79903031:1939527031:1939560031:1939588031",
+   "name": "DIY & Tools:Safety & Security:Work Safety Equipment & Gear:Safety Signs",
+   "nodePath": [
+    "DIY & Tools:Safety & Security:Work Safety Equipment & Gear:Safety Signs"
+   ],
+   "productCount": 2167
+  },
+  {
+   "categoryId": "79903031:1938841031:1938851031:1939018031",
+   "name": "DIY & Tools:Power, Garden & Hand Tools:Hand Tools:Screwdrivers",
+   "nodePath": [
+    "DIY & Tools:Power, Garden & Hand Tools:Hand Tools:Screwdrivers"
+   ],
+   "productCount": 2145
+  },
+  {
+   "categoryId": "79903031:1938353031:1938683031",
+   "name": "DIY & Tools:Hardware:Window Hardware",
+   "nodePath": [
+    "DIY & Tools:Hardware:Window Hardware"
+   ],
+   "productCount": 2114
+  },
+  {
+   "categoryId": "79903031:1938841031:1939128031:1939290031",
+   "name": "DIY & Tools:Power, Garden & Hand Tools:Power Tool Accessories:Screwdriver Accessories",
+   "nodePath": [
+    "DIY & Tools:Power, Garden & Hand Tools:Power Tool Accessories:Screwdriver Accessories"
+   ],
+   "productCount": 2088
+  },
+  {
+   "categoryId": "79903031:1938353031:1938474031:1938531031",
+   "name": "DIY & Tools:Hardware:Nails, Screws & Fasteners:Nuts",
+   "nodePath": [
+    "DIY & Tools:Hardware:Nails, Screws & Fasteners:Nuts"
+   ],
+   "productCount": 2086
+  },
+  {
+   "categoryId": "79903031:1939527031:1939560031:1939570031",
+   "name": "DIY & Tools:Safety & Security:Work Safety Equipment & Gear:Gloves",
+   "nodePath": [
+    "DIY & Tools:Safety & Security:Work Safety Equipment & Gear:Gloves"
+   ],
+   "productCount": 2011
+  },
+  {
+   "categoryId": "79903031:1938841031:1938851031:1938891031",
+   "name": "DIY & Tools:Power, Garden & Hand Tools:Hand Tools:Torches",
+   "nodePath": [
+    "DIY & Tools:Power, Garden & Hand Tools:Hand Tools:Torches"
+   ],
+   "productCount": 1984
+  },
+  {
+   "categoryId": "79903031:1938353031:1938422031:1938449031",
+   "name": "DIY & Tools:Hardware:Door Hardware & Locks:Stops",
+   "nodePath": [
+    "DIY & Tools:Hardware:Door Hardware & Locks:Stops"
+   ],
+   "productCount": 1974
+  },
+  {
+   "categoryId": "79903031:1938353031:1938422031:1938438031",
+   "name": "DIY & Tools:Hardware:Door Hardware & Locks:Latches & Bolts",
+   "nodePath": [
+    "DIY & Tools:Hardware:Door Hardware & Locks:Latches & Bolts"
+   ],
+   "productCount": 1946
+  },
+  {
+   "categoryId": "79903031:1938353031:1938474031:1938604031",
+   "name": "DIY & Tools:Hardware:Nails, Screws & Fasteners:Screws",
+   "nodePath": [
+    "DIY & Tools:Hardware:Nails, Screws & Fasteners:Screws"
+   ],
+   "productCount": 1942
+  }
+ ],
+ "picked_by": "manual-2026-12-09"
+}

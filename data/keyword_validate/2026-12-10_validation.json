@@ -1,0 +1,801 @@
+{
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T08:38:30",
+ "keywords": [
+  "self adhesive cable clips",
+  "shower floor barrier",
+  "florist wire",
+  "cat puzzle feeder"
+ ],
+ "results": [
+  {
+   "keyword": "self adhesive cable clips",
+   "source": "aba",
+   "searches": 6180,
+   "impressions": 159194,
+   "clicks": 3062,
+   "purchases": 475,
+   "purchaseRate": 0.07680000364780426,
+   "avgPrice": 6.6,
+   "searchRank": 24426,
+   "searchRankGrowthRate": 0.2583,
+   "top3Asins": [
+    "B0D8PBGHC4",
+    "B0GT4HGWQ8",
+    "B0D9HRTFHD"
+   ],
+   "top3ClickShare": [
+    0.1515,
+    0.1118,
+    0.0903
+   ],
+   "verdict": "PASS",
+   "note": "月搜索6180，均价£6.60，Top3点击集中度35%，购买率7.68%，排名环比+0.3%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "self adhesive cable clips",
+    "marketplace": "UK",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [
+      {
+       "date": "2025-11-01",
+       "value": 31684
+      },
+      {
+       "date": "2025-12-01",
+       "value": 33819
+      },
+      {
+       "date": "2026-01-01",
+       "value": 35466
+      },
+      {
+       "date": "2026-02-01",
+       "value": 37555
+      },
+      {
+       "date": "2026-03-01",
+       "value": 37180
+      },
+      {
+       "date": "2026-04-01",
+       "value": 42617
+      },
+      {
+       "date": "2026-05-01",
+       "value": 46164
+      },
+      {
+       "date": "2026-06-01",
+       "value": 48398
+      },
+      {
+       "date": "2026-07-01",
+       "value": 43851
+      },
+      {
+       "date": "2026-08-01",
+       "value": 40544
+      },
+      {
+       "date": "2026-09-01",
+       "value": 33378
+      },
+      {
+       "date": "2026-10-01",
+       "value": 32933
+      },
+      {
+       "date": "2026-11-01",
+       "value": 24426
+      }
+     ],
+     "abaSearchVolume": [
+      {
+       "date": "2025-11-01",
+       "value": 5011
+      },
+      {
+       "date": "2025-12-01",
+       "value": 4589
+      },
+      {
+       "date": "2026-01-01",
+       "value": 4403
+      },
+      {
+       "date": "2026-02-01",
+       "value": 4217
+      },
+      {
+       "date": "2026-03-01",
+       "value": 4211
+      },
+      {
+       "date": "2026-04-01",
+       "value": 3682
+      },
+      {
+       "date": "2026-05-01",
+       "value": 3424
+      },
+      {
+       "date": "2026-06-01",
+       "value": 3305
+      },
+      {
+       "date": "2026-07-01",
+       "value": 3553
+      },
+      {
+       "date": "2026-08-01",
+       "value": 3955
+      },
+      {
+       "date": "2026-09-01",
+       "value": 4755
+      },
+      {
+       "date": "2026-10-01",
+       "value": 4774
+      },
+      {
+       "date": "2026-11-01",
+       "value": 6180
+      }
+     ],
+     "top3ClickShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.379
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.3602
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.3344
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.3277
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.32139999999999996
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.3146
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.32430000000000003
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.4268
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.3958
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.37820000000000004
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.38180000000000003
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.28459999999999996
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.35359999999999997
+      }
+     ],
+     "top3ConversionShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.32580000000000003
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.2977
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.2519
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.2128
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.19740000000000002
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.2729
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.2595
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.3342
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.28259999999999996
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.2561
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.2671
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.2038
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.21660000000000001
+      }
+     ]
+    }
+   }
+  },
+  {
+   "keyword": "shower floor barrier",
+   "source": "related",
+   "relatedTop": [
+    {
+     "kw": "shower floor water barrier",
+     "searches": null,
+     "purchaseRate": null
+    },
+    {
+     "kw": "water stopper shower floor barrier",
+     "searches": null,
+     "purchaseRate": null
+    }
+   ],
+   "verdict": "NO_DATA",
+   "note": "ABA 无收录，相关词扩展也无数据——需求太小或词太窄"
+  },
+  {
+   "keyword": "florist wire",
+   "source": "aba",
+   "searches": 37839,
+   "impressions": 974026,
+   "clicks": 18608,
+   "purchases": 3568,
+   "purchaseRate": 0.09430000185966492,
+   "avgPrice": 6.49,
+   "searchRank": 1890,
+   "searchRankGrowthRate": 0.8351,
+   "top3Asins": [
+    "B09JKBCMHD",
+    "B0D94P5TB1",
+    "B0DCJ7DB3G"
+   ],
+   "top3ClickShare": [
+    0.2627,
+    0.0532,
+    0.0356
+   ],
+   "verdict": "PASS",
+   "note": "月搜索37839，均价£6.49，Top3点击集中度35%，购买率9.43%，排名环比+0.8%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "florist wire",
+    "marketplace": "UK",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [
+      {
+       "date": "2025-11-01",
+       "value": 1956
+      },
+      {
+       "date": "2025-12-01",
+       "value": 3192
+      },
+      {
+       "date": "2026-01-01",
+       "value": 30228
+      },
+      {
+       "date": "2026-02-01",
+       "value": 25950
+      },
+      {
+       "date": "2026-03-01",
+       "value": 23148
+      },
+      {
+       "date": "2026-04-01",
+       "value": 28157
+      },
+      {
+       "date": "2026-05-01",
+       "value": 32805
+      },
+      {
+       "date": "2026-06-01",
+       "value": 31015
+      },
+      {
+       "date": "2026-07-01",
+       "value": 30022
+      },
+      {
+       "date": "2026-08-01",
+       "value": 27440
+      },
+      {
+       "date": "2026-09-01",
+       "value": 17090
+      },
+      {
+       "date": "2026-10-01",
+       "value": 11460
+      },
+      {
+       "date": "2026-11-01",
+       "value": 1890
+      }
+     ],
+     "abaSearchVolume": [
+      {
+       "date": "2025-11-01",
+       "value": 36698
+      },
+      {
+       "date": "2025-12-01",
+       "value": 25397
+      },
+      {
+       "date": "2026-01-01",
+       "value": 5116
+      },
+      {
+       "date": "2026-02-01",
+       "value": 5867
+      },
+      {
+       "date": "2026-03-01",
+       "value": 6531
+      },
+      {
+       "date": "2026-04-01",
+       "value": 5549
+      },
+      {
+       "date": "2026-05-01",
+       "value": 4889
+      },
+      {
+       "date": "2026-06-01",
+       "value": 5159
+      },
+      {
+       "date": "2026-07-01",
+       "value": 5133
+      },
+      {
+       "date": "2026-08-01",
+       "value": 5673
+      },
+      {
+       "date": "2026-09-01",
+       "value": 8371
+      },
+      {
+       "date": "2026-10-01",
+       "value": 12572
+      },
+      {
+       "date": "2026-11-01",
+       "value": 37839
+      }
+     ],
+     "top3ClickShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.3955
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.381
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.254
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.30820000000000003
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.2656
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.2921
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.2597
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.34840000000000004
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.31779999999999997
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.3398
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.29919999999999997
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.311
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.3515
+      }
+     ],
+     "top3ConversionShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.3111
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.2903
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.2131
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.21889999999999998
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.2383
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.2079
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.2111
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.2627
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.23579999999999998
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.27590000000000003
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.2509
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.2831
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.2939
+      }
+     ]
+    }
+   }
+  },
+  {
+   "keyword": "cat puzzle feeder",
+   "source": "aba",
+   "searches": 5473,
+   "impressions": 132858,
+   "clicks": 2619,
+   "purchases": 195,
+   "purchaseRate": 0.0357000008225441,
+   "avgPrice": 11.39,
+   "searchRank": 28655,
+   "searchRankGrowthRate": -0.0622,
+   "top3Asins": [
+    "B0872J3XV9",
+    "B015P13QMM",
+    "B001O8L2UO"
+   ],
+   "top3ClickShare": [
+    0.1607,
+    0.132,
+    0.0909
+   ],
+   "verdict": "PASS",
+   "note": "月搜索5473，均价£11.39，Top3点击集中度38%，购买率3.57%，排名环比-0.1%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "cat puzzle feeder",
+    "marketplace": "UK",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [
+      {
+       "date": "2025-11-01",
+       "value": 34802
+      },
+      {
+       "date": "2025-12-01",
+       "value": 30454
+      },
+      {
+       "date": "2026-01-01",
+       "value": 22036
+      },
+      {
+       "date": "2026-02-01",
+       "value": 23075
+      },
+      {
+       "date": "2026-03-01",
+       "value": 27031
+      },
+      {
+       "date": "2026-04-01",
+       "value": 29898
+      },
+      {
+       "date": "2026-05-01",
+       "value": 39203
+      },
+      {
+       "date": "2026-06-01",
+       "value": 44336
+      },
+      {
+       "date": "2026-07-01",
+       "value": 42153
+      },
+      {
+       "date": "2026-08-01",
+       "value": 32477
+      },
+      {
+       "date": "2026-09-01",
+       "value": 31127
+      },
+      {
+       "date": "2026-10-01",
+       "value": 26977
+      },
+      {
+       "date": "2026-11-01",
+       "value": 28655
+      }
+     ],
+     "abaSearchVolume": [
+      {
+       "date": "2025-11-01",
+       "value": 4598
+      },
+      {
+       "date": "2025-12-01",
+       "value": 5219
+      },
+      {
+       "date": "2026-01-01",
+       "value": 6905
+      },
+      {
+       "date": "2026-02-01",
+       "value": 6607
+      },
+      {
+       "date": "2026-03-01",
+       "value": 5721
+      },
+      {
+       "date": "2026-04-01",
+       "value": 5188
+      },
+      {
+       "date": "2026-05-01",
+       "value": 4061
+      },
+      {
+       "date": "2026-06-01",
+       "value": 3586
+      },
+      {
+       "date": "2026-07-01",
+       "value": 3842
+      },
+      {
+       "date": "2026-08-01",
+       "value": 4854
+      },
+      {
+       "date": "2026-09-01",
+       "value": 5037
+      },
+      {
+       "date": "2026-10-01",
+       "value": 5693
+      },
+      {
+       "date": "2026-11-01",
+       "value": 5473
+      }
+     ],
+     "top3ClickShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.36929999999999996
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.37770000000000004
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.42510000000000003
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.36110000000000003
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.4507
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.3469
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.4411
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.429
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.4265
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.4587
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.4588
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.3529
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.3836
+      }
+     ],
+     "top3ConversionShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.2129
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.2535
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.2255
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.1774
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.2897
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.3051
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.3136
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.34759999999999996
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.3066
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.3319
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.28869999999999996
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.246
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.23720000000000002
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

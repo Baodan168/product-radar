@@ -1,0 +1,5218 @@
+{
+ "site": "UK",
+ "category": "Pets",
+ "categoryId": "340840031:451110031",
+ "nodeName": "Pet Supplies:Dogs（最大子类作需求代理）",
+ "fetched_at": "2026-12-09T11:44:21",
+ "keyword_pool": {
+  "items": [
+   {
+    "keyword": "dog lights for night walking",
+    "keywordCn": "夜间遛狗灯",
+    "keywordJp": "夜の散歩用ドッグライト",
+    "marketPeriod": "S10,S11",
+    "searches": 23521,
+    "trendList": []
+   },
+   {
+    "keyword": "hibiscrub",
+    "keywordCn": "擦洗",
+    "keywordJp": "hibiscrub",
+    "marketPeriod": "N",
+    "searches": 18891,
+    "trendList": []
+   },
+   {
+    "keyword": "carpet scraper",
+    "keywordCn": "地毯刮刀",
+    "keywordJp": "カーペットスクレーパー",
+    "marketPeriod": "N",
+    "searches": 16895,
+    "trendList": []
+   },
+   {
+    "keyword": "dog wipes",
+    "keywordCn": "狗用湿巾",
+    "keywordJp": "ドッグワイプ",
+    "marketPeriod": "N",
+    "searches": 16885,
+    "trendList": []
+   },
+   {
+    "keyword": "light up dog collar",
+    "keywordCn": "发光狗项圈",
+    "keywordJp": "ライトアップされた犬の首輪",
+    "marketPeriod": "S10,S11",
+    "searches": 41340,
+    "trendList": []
+   },
+   {
+    "keyword": "hibiwash",
+    "keywordCn": "hibiwash",
+    "keywordJp": "hibiwash",
+    "marketPeriod": "N",
+    "searches": 8305,
+    "trendList": []
+   },
+   {
+    "keyword": "urine test strips",
+    "keywordCn": "尿液试纸",
+    "keywordJp": "尿試験紙",
+    "marketPeriod": "N",
+    "searches": 18150,
+    "trendList": []
+   },
+   {
+    "keyword": "clx wipes for dogs",
+    "keywordCn": "犬用湿巾",
+    "keywordJp": "clx 犬用ワイプ",
+    "marketPeriod": "N",
+    "searches": 6584,
+    "trendList": []
+   },
+   {
+    "keyword": "dog ear wipes",
+    "keywordCn": "狗耳朵湿巾",
+    "keywordJp": "犬の耳掻き",
+    "marketPeriod": "N",
+    "searches": 7204,
+    "trendList": []
+   },
+   {
+    "keyword": "cat puzzle feeder",
+    "keywordCn": "猫咪拼图喂食器",
+    "keywordJp": "キャットパズルフィーダー",
+    "marketPeriod": "N",
+    "searches": 5473,
+    "trendList": []
+   },
+   {
+    "keyword": "pet rock",
+    "keywordCn": "宠物石",
+    "keywordJp": "ペットロック",
+    "marketPeriod": "N",
+    "searches": 5660,
+    "trendList": []
+   },
+   {
+    "keyword": "douxo s3 pyo mousse",
+    "keywordCn": "douxo s3 pyo 慕斯",
+    "keywordJp": "douxo s3 ピョームース",
+    "marketPeriod": "N",
+    "searches": 5307,
+    "trendList": []
+   },
+   {
+    "keyword": "pet wipes",
+    "keywordCn": "宠物湿巾",
+    "keywordJp": "ペットワイプ",
+    "marketPeriod": "N",
+    "searches": 5396,
+    "trendList": []
+   },
+   {
+    "keyword": "catit",
+    "keywordCn": "斤斤计较",
+    "keywordJp": "キャット",
+    "marketPeriod": "N",
+    "searches": 5113,
+    "trendList": []
+   },
+   {
+    "keyword": "carpet rake",
+    "keywordCn": "地毯耙子",
+    "keywordJp": "カーペットレーキ",
+    "marketPeriod": "N",
+    "searches": 5379,
+    "trendList": []
+   },
+   {
+    "keyword": "douxo s3 pyo shampoo",
+    "keywordCn": "douxo s3 pyo洗发水",
+    "keywordJp": "douxos3ピョーシャンプー",
+    "marketPeriod": "N",
+    "searches": 4814,
+    "trendList": []
+   },
+   {
+    "keyword": "dog lights",
+    "keywordCn": "狗灯",
+    "keywordJp": "ドッグライト",
+    "marketPeriod": "N",
+    "searches": 4595,
+    "trendList": []
+   },
+   {
+    "keyword": "led dog collar light rechargeable",
+    "keywordCn": "可充电 LED 狗项圈灯",
+    "keywordJp": "充電式犬用首輪ライト",
+    "marketPeriod": "N",
+    "searches": 4397,
+    "trendList": []
+   },
+   {
+    "keyword": "cat wipes",
+    "keywordCn": "猫咪湿巾",
+    "keywordJp": "猫用ワイプ",
+    "marketPeriod": "N",
+    "searches": 4245,
+    "trendList": []
+   },
+   {
+    "keyword": "pet hair remover",
+    "keywordCn": "宠物毛发去除剂",
+    "keywordJp": "ペットヘアリムーバー",
+    "marketPeriod": "S8,S9",
+    "searches": 12195,
+    "trendList": []
+   },
+   {
+    "keyword": "douxo s3 pyo pads",
+    "keywordCn": "斗鱼s3 pyo pads",
+    "keywordJp": "DOUXO S3 PYO PADS",
+    "marketPeriod": "N",
+    "searches": 3341,
+    "trendList": []
+   },
+   {
+    "keyword": "dog yeast infection treatment",
+    "keywordCn": "狗酵母菌感染治疗",
+    "keywordJp": "犬のイースト菌感染症の治療",
+    "marketPeriod": "N",
+    "searches": 3320,
+    "trendList": []
+   },
+   {
+    "keyword": "cat ball",
+    "keywordCn": "猫球",
+    "keywordJp": "キャットボール",
+    "marketPeriod": "N",
+    "searches": 2722,
+    "trendList": []
+   },
+   {
+    "keyword": "cat treat puzzle",
+    "keywordCn": "猫款待拼图",
+    "keywordJp": "猫の御馳走パズル",
+    "marketPeriod": "N",
+    "searches": 3147,
+    "trendList": []
+   },
+   {
+    "keyword": "light for dog collar",
+    "keywordCn": "狗项圈的灯",
+    "keywordJp": "犬の首輪用ライト",
+    "marketPeriod": "N",
+    "searches": 3249,
+    "trendList": []
+   },
+   {
+    "keyword": "dog harness",
+    "keywordCn": "狗带",
+    "keywordJp": "ドッグハーネス",
+    "marketPeriod": "N",
+    "searches": 42031,
+    "trendList": []
+   },
+   {
+    "keyword": "dog paw cleaner",
+    "keywordCn": "狗爪子清洁剂",
+    "keywordJp": "犬用足裏クリーナー",
+    "marketPeriod": "S1,S2",
+    "searches": 7848,
+    "trendList": []
+   },
+   {
+    "keyword": "dog walking light",
+    "keywordCn": "遛狗灯",
+    "keywordJp": "犬のウォーキングライト",
+    "marketPeriod": "N",
+    "searches": 3016,
+    "trendList": []
+   },
+   {
+    "keyword": "purepath pet hair removal",
+    "keywordCn": "Purepath宠物毛发去除",
+    "keywordJp": "ピュアパス ペットの毛取り",
+    "marketPeriod": "S11",
+    "searches": 11112,
+    "trendList": []
+   },
+   {
+    "keyword": "cat toys interactive for indoor cats",
+    "keywordCn": "猫玩具互动室内猫",
+    "keywordJp": "屋内猫のためのインタラクティブな猫のおもちゃ",
+    "marketPeriod": "N",
+    "searches": 6727,
+    "trendList": []
+   },
+   {
+    "keyword": "douxo",
+    "keywordCn": "豆豉",
+    "keywordJp": "douxo",
+    "marketPeriod": "N",
+    "searches": 2968,
+    "trendList": []
+   },
+   {
+    "keyword": "yeast infection treatment for dogs",
+    "keywordCn": "狗的酵母菌感染治疗",
+    "keywordJp": "犬のイースト菌感染症治療",
+    "marketPeriod": "N",
+    "searches": 8047,
+    "trendList": []
+   },
+   {
+    "keyword": "led dog collar",
+    "keywordCn": "铅制狗项圈",
+    "keywordJp": "led dog collar",
+    "marketPeriod": "S10,S11",
+    "searches": 8246,
+    "trendList": []
+   },
+   {
+    "keyword": "earth rated dog wipes",
+    "keywordCn": "接地狗湿巾",
+    "keywordJp": "地球定格の犬用ワイプ",
+    "marketPeriod": "N",
+    "searches": 2693,
+    "trendList": []
+   },
+   {
+    "keyword": "cat enrichment",
+    "keywordCn": "猫浓缩",
+    "keywordJp": "猫のエンリッチメント",
+    "marketPeriod": "N",
+    "searches": 2756,
+    "trendList": []
+   },
+   {
+    "keyword": "anti chew spray for dogs",
+    "keywordCn": "狗狗防啃咬喷雾",
+    "keywordJp": "犬用噛みしめ防止スプレー",
+    "marketPeriod": "S2,S9",
+    "searches": 2809,
+    "trendList": []
+   },
+   {
+    "keyword": "pet wipes dog",
+    "keywordCn": "宠物湿巾狗",
+    "keywordJp": "ペットは犬を拭きます",
+    "marketPeriod": "N",
+    "searches": 2619,
+    "trendList": []
+   },
+   {
+    "keyword": "minky carpet reviver brush",
+    "keywordCn": "Minky 地毯恢复刷",
+    "keywordJp": "ミンキー カーペット リバイバー ブラシ",
+    "marketPeriod": "S10",
+    "searches": 8222,
+    "trendList": []
+   },
+   {
+    "keyword": "dog harness light",
+    "keywordCn": "狗背带灯",
+    "keywordJp": "ドッグハーネスライト",
+    "marketPeriod": "N",
+    "searches": 2603,
+    "trendList": []
+   },
+   {
+    "keyword": "uti test strips for infection",
+    "keywordCn": "uti 感染试纸",
+    "keywordJp": "感染症のutiテストストリップ",
+    "marketPeriod": "N",
+    "searches": 7673,
+    "trendList": []
+   },
+   {
+    "keyword": "dog wipes for sensitive skin and allergies",
+    "keywordCn": "适用于敏感皮肤和过敏症的狗狗湿巾",
+    "keywordJp": "敏感肌・アレルギー用犬用ウェットティッシュ",
+    "marketPeriod": "N",
+    "searches": 2254,
+    "trendList": []
+   },
+   {
+    "keyword": "pet hair carpet brush",
+    "keywordCn": "宠物毛地毯刷",
+    "keywordJp": "ペットヘアカーペットブラシ",
+    "marketPeriod": "N",
+    "searches": 2617,
+    "trendList": []
+   },
+   {
+    "keyword": "dog light collar",
+    "keywordCn": "犬用灯光项圈",
+    "keywordJp": "dog light collar",
+    "marketPeriod": "N",
+    "searches": 2471,
+    "trendList": []
+   },
+   {
+    "keyword": "carpet brush",
+    "keywordCn": "地毯刷",
+    "keywordJp": "カーペットブラシ",
+    "marketPeriod": "N",
+    "searches": 7653,
+    "trendList": []
+   },
+   {
+    "keyword": "pet wipes for cats",
+    "keywordCn": "猫用宠物湿巾",
+    "keywordJp": "猫用おしりふき",
+    "marketPeriod": "N",
+    "searches": 2117,
+    "trendList": []
+   },
+   {
+    "keyword": "dog walking accessories",
+    "keywordCn": "遛狗配件",
+    "keywordJp": "犬の散歩グッズ",
+    "marketPeriod": "N",
+    "searches": 2368,
+    "trendList": []
+   },
+   {
+    "keyword": "dog led light collar",
+    "keywordCn": "狗led灯项圈",
+    "keywordJp": "犬主導​​の軽い首輪",
+    "marketPeriod": "N",
+    "searches": 2455,
+    "trendList": []
+   },
+   {
+    "keyword": "bitter apple dog spray",
+    "keywordCn": "苦涩的苹果狗喷雾",
+    "keywordJp": "ビターアップル ドッグスプレー",
+    "marketPeriod": "N",
+    "searches": 2357,
+    "trendList": []
+   },
+   {
+    "keyword": "dog flashing collar light",
+    "keywordCn": "狗闪烁的项圈灯",
+    "keywordJp": "犬の点滅カラーライト",
+    "marketPeriod": "N",
+    "searches": 2428,
+    "trendList": []
+   },
+   {
+    "keyword": "dog night light for walking",
+    "keywordCn": "遛狗夜灯",
+    "keywordJp": "歩くための犬の常夜灯",
+    "marketPeriod": "N",
+    "searches": 1907,
+    "trendList": []
+   }
+  ],
+  "total": 541,
+  "hasNext": true
+ },
+ "trendList": [
+  {
+   "keyword": "dog lights for night walking",
+   "keywordCn": "夜间遛狗灯",
+   "keywordJp": "夜の散歩用ドッグライト",
+   "marketPeriod": "S10,S11",
+   "searches": 23521,
+   "trendList": [
+    {
+     "month": 201712,
+     "searches": 0
+    },
+    {
+     "month": 201801,
+     "searches": 0
+    },
+    {
+     "month": 201802,
+     "searches": 0
+    },
+    {
+     "month": 201803,
+     "searches": 0
+    },
+    {
+     "month": 201804,
+     "searches": 0
+    },
+    {
+     "month": 201805,
+     "searches": 0
+    },
+    {
+     "month": 201806,
+     "searches": 0
+    },
+    {
+     "month": 201807,
+     "searches": 0
+    },
+    {
+     "month": 201808,
+     "searches": 0
+    },
+    {
+     "month": 201809,
+     "searches": 0
+    },
+    {
+     "month": 201810,
+     "searches": 0
+    },
+    {
+     "month": 201811,
+     "searches": 0
+    },
+    {
+     "month": 201812,
+     "searches": 0
+    },
+    {
+     "month": 201901,
+     "searches": 0
+    },
+    {
+     "month": 201902,
+     "searches": 0
+    },
+    {
+     "month": 201903,
+     "searches": 0
+    },
+    {
+     "month": 201904,
+     "searches": 0
+    },
+    {
+     "month": 201905,
+     "searches": 0
+    },
+    {
+     "month": 201906,
+     "searches": 0
+    },
+    {
+     "month": 201907,
+     "searches": 0
+    },
+    {
+     "month": 201908,
+     "searches": 0
+    },
+    {
+     "month": 201909,
+     "searches": 0
+    },
+    {
+     "month": 201910,
+     "searches": 0
+    },
+    {
+     "month": 201911,
+     "searches": 0
+    },
+    {
+     "month": 201912,
+     "searches": 0
+    },
+    {
+     "month": 202001,
+     "searches": 0
+    },
+    {
+     "month": 202002,
+     "searches": 0
+    },
+    {
+     "month": 202003,
+     "searches": 0
+    },
+    {
+     "month": 202004,
+     "searches": 0
+    },
+    {
+     "month": 202005,
+     "searches": 0
+    },
+    {
+     "month": 202006,
+     "searches": 0
+    },
+    {
+     "month": 202007,
+     "searches": 0
+    },
+    {
+     "month": 202008,
+     "searches": 0
+    },
+    {
+     "month": 202009,
+     "searches": 0
+    },
+    {
+     "month": 202010,
+     "searches": 0
+    },
+    {
+     "month": 202011,
+     "searches": 0
+    },
+    {
+     "month": 202012,
+     "searches": 0
+    },
+    {
+     "month": 202101,
+     "searches": 0
+    },
+    {
+     "month": 202102,
+     "searches": 0
+    },
+    {
+     "month": 202103,
+     "searches": 0
+    },
+    {
+     "month": 202104,
+     "searches": 0
+    },
+    {
+     "month": 202105,
+     "searches": 0
+    },
+    {
+     "month": 202106,
+     "searches": 0
+    },
+    {
+     "month": 202107,
+     "searches": 0
+    },
+    {
+     "month": 202108,
+     "searches": 0
+    },
+    {
+     "month": 202109,
+     "searches": 0
+    },
+    {
+     "month": 202110,
+     "searches": 0
+    },
+    {
+     "month": 202111,
+     "searches": 0
+    },
+    {
+     "month": 202112,
+     "searches": 0
+    },
+    {
+     "month": 202201,
+     "searches": 0
+    },
+    {
+     "month": 202202,
+     "searches": 0
+    },
+    {
+     "month": 202203,
+     "searches": 0
+    },
+    {
+     "month": 202204,
+     "searches": 0
+    },
+    {
+     "month": 202205,
+     "searches": 0
+    },
+    {
+     "month": 202206,
+     "searches": 0
+    },
+    {
+     "month": 202207,
+     "searches": 0
+    },
+    {
+     "month": 202208,
+     "searches": 0
+    },
+    {
+     "month": 202209,
+     "searches": 0
+    },
+    {
+     "month": 202210,
+     "searches": 605
+    },
+    {
+     "month": 202211,
+     "searches": 3376
+    },
+    {
+     "month": 202212,
+     "searches": 2343
+    },
+    {
+     "month": 202301,
+     "searches": 1348
+    },
+    {
+     "month": 202302,
+     "searches": 1
+    },
+    {
+     "month": 202303,
+     "searches": 865
+    },
+    {
+     "month": 202304,
+     "searches": 0
+    },
+    {
+     "month": 202305,
+     "searches": 0
+    },
+    {
+     "month": 202306,
+     "searches": 0
+    },
+    {
+     "month": 202307,
+     "searches": 370
+    },
+    {
+     "month": 202308,
+     "searches": 3989
+    },
+    {
+     "month": 202309,
+     "searches": 15213
+    },
+    {
+     "month": 202310,
+     "searches": 31700
+    },
+    {
+     "month": 202311,
+     "searches": 30380
+    },
+    {
+     "month": 202312,
+     "searches": 16533
+    },
+    {
+     "month": 202401,
+     "searches": 13489
+    },
+    {
+     "month": 202402,
+     "searches": 8458
+    },
+    {
+     "month": 202403,
+     "searches": 4590
+    },
+    {
+     "month": 202404,
+     "searches": 1762
+    },
+    {
+     "month": 202405,
+     "searches": 1201
+    },
+    {
+     "month": 202406,
+     "searches": 0
+    },
+    {
+     "month": 202407,
+     "searches": 1349
+    },
+    {
+     "month": 202408,
+     "searches": 5222
+    },
+    {
+     "month": 202409,
+     "searches": 21641
+    },
+    {
+     "month": 202410,
+     "searches": 36926
+    },
+    {
+     "month": 202411,
+     "searches": 39218
+    },
+    {
+     "month": 202412,
+     "searches": 21464
+    },
+    {
+     "month": 202501,
+     "searches": 18532
+    },
+    {
+     "month": 202502,
+     "searches": 9794
+    },
+    {
+     "month": 202503,
+     "searches": 4320
+    },
+    {
+     "month": 202504,
+     "searches": 1689
+    },
+    {
+     "month": 202505,
+     "searches": 321
+    },
+    {
+     "month": 202506,
+     "searches": 1
+    },
+    {
+     "month": 202507,
+     "searches": 541
+    },
+    {
+     "month": 202508,
+     "searches": 3973
+    },
+    {
+     "month": 202509,
+     "searches": 13904
+    },
+    {
+     "month": 202510,
+     "searches": 24889
+    },
+    {
+     "month": 202511,
+     "searches": 20057
+    },
+    {
+     "month": 202512,
+     "searches": 15030
+    },
+    {
+     "month": 202601,
+     "searches": 12572
+    },
+    {
+     "month": 202602,
+     "searches": 6174
+    },
+    {
+     "month": 202603,
+     "searches": 2590
+    },
+    {
+     "month": 202604,
+     "searches": 1373
+    },
+    {
+     "month": 202605,
+     "searches": 0
+    },
+    {
+     "month": 202606,
+     "searches": 1
+    },
+    {
+     "month": 202607,
+     "searches": 608
+    },
+    {
+     "month": 202608,
+     "searches": 3856
+    },
+    {
+     "month": 202609,
+     "searches": 14069
+    },
+    {
+     "month": 202610,
+     "searches": 25068
+    },
+    {
+     "month": 202611,
+     "searches": 23521
+    }
+   ]
+  },
+  {
+   "keyword": "hibiscrub",
+   "keywordCn": "擦洗",
+   "keywordJp": "hibiscrub",
+   "marketPeriod": "N",
+   "searches": 18891,
+   "trendList": [
+    {
+     "month": 201712,
+     "searches": 8503
+    },
+    {
+     "month": 201801,
+     "searches": 13264
+    },
+    {
+     "month": 201802,
+     "searches": 11771
+    },
+    {
+     "month": 201803,
+     "searches": 10525
+    },
+    {
+     "month": 201804,
+     "searches": 11705
+    },
+    {
+     "month": 201805,
+     "searches": 11155
+    },
+    {
+     "month": 201806,
+     "searches": 11137
+    },
+    {
+     "month": 201807,
+     "searches": 21631
+    },
+    {
+     "month": 201808,
+     "searches": 15023
+    },
+    {
+     "month": 201809,
+     "searches": 12690
+    },
+    {
+     "month": 201810,
+     "searches": 11308
+    },
+    {
+     "month": 201811,
+     "searches": 7707
+    },
+    {
+     "month": 201812,
+     "searches": 7604
+    },
+    {
+     "month": 201901,
+     "searches": 10011
+    },
+    {
+     "month": 201902,
+     "searches": 10863
+    },
+    {
+     "month": 201903,
+     "searches": 19802
+    },
+    {
+     "month": 201904,
+     "searches": 17108
+    },
+    {
+     "month": 201905,
+     "searches": 11771
+    },
+    {
+     "month": 201906,
+     "searches": 17982
+    },
+    {
+     "month": 201907,
+     "searches": 20638
+    },
+    {
+     "month": 201908,
+     "searches": 18492
+    },
+    {
+     "month": 201909,
+     "searches": 14372
+    },
+    {
+     "month": 201910,
+     "searches": 14285
+    },
+    {
+     "month": 201911,
+     "searches": 11869
+    },
+    {
+     "month": 201912,
+     "searches": 11731
+    },
+    {
+     "month": 202001,
+     "searches": 18374
+    },
+    {
+     "month": 202002,
+     "searches": 26833
+    },
+    {
+     "month": 202003,
+     "searches": 97493
+    },
+    {
+     "month": 202004,
+     "searches": 22715
+    },
+    {
+     "month": 202005,
+     "searches": 16749
+    },
+    {
+     "month": 202006,
+     "searches": 17938
+    },
+    {
+     "month": 202007,
+     "searches": 19854
+    },
+    {
+     "month": 202008,
+     "searches": 21492
+    },
+    {
+     "month": 202009,
+     "searches": 20851
+    },
+    {
+     "month": 202010,
+     "searches": 11604
+    },
+    {
+     "month": 202011,
+     "searches": 11694
+    },
+    {
+     "month": 202012,
+     "searches": 10831
+    },
+    {
+     "month": 202101,
+     "searches": 11972
+    },
+    {
+     "month": 202102,
+     "searches": 12000
+    },
+    {
+     "month": 202103,
+     "searches": 11792
+    },
+    {
+     "month": 202104,
+     "searches": 11859
+    },
+    {
+     "month": 202105,
+     "searches": 12165
+    },
+    {
+     "month": 202106,
+     "searches": 9825
+    },
+    {
+     "month": 202107,
+     "searches": 11885
+    },
+    {
+     "month": 202108,
+     "searches": 15279
+    },
+    {
+     "month": 202109,
+     "searches": 18287
+    },
+    {
+     "month": 202110,
+     "searches": 14633
+    },
+    {
+     "month": 202111,
+     "searches": 11675
+    },
+    {
+     "month": 202112,
+     "searches": 9963
+    },
+    {
+     "month": 202201,
+     "searches": 16695
+    },
+    {
+     "month": 202202,
+     "searches": 17553
+    },
+    {
+     "month": 202203,
+     "searches": 19464
+    },
+    {
+     "month": 202204,
+     "searches": 17113
+    },
+    {
+     "month": 202205,
+     "searches": 15169
+    },
+    {
+     "month": 202206,
+     "searches": 18919
+    },
+    {
+     "month": 202207,
+     "searches": 18533
+    },
+    {
+     "month": 202208,
+     "searches": 26738
+    },
+    {
+     "month": 202209,
+     "searches": 26129
+    },
+    {
+     "month": 202210,
+     "searches": 20769
+    },
+    {
+     "month": 202211,
+     "searches": 17545
+    },
+    {
+     "month": 202212,
+     "searches": 14157
+    },
+    {
+     "month": 202301,
+     "searches": 25280
+    },
+    {
+     "month": 202302,
+     "searches": 21277
+    },
+    {
+     "month": 202303,
+     "searches": 33519
+    },
+    {
+     "month": 202304,
+     "searches": 36473
+    },
+    {
+     "month": 202305,
+     "searches": 31302
+    },
+    {
+     "month": 202306,
+     "searches": 29623
+    },
+    {
+     "month": 202307,
+     "searches": 29814
+    },
+    {
+     "month": 202308,
+     "searches": 37843
+    },
+    {
+     "month": 202309,
+     "searches": 44315
+    },
+    {
+     "month": 202310,
+     "searches": 33516
+    },
+    {
+     "month": 202311,
+     "searches": 27600
+    },
+    {
+     "month": 202312,
+     "searches": 23721
+    },
+    {
+     "month": 202401,
+     "searches": 33631
+    },
+    {
+     "month": 202402,
+     "searches": 42679
+    },
+    {
+     "month": 202403,
+     "searches": 50750
+    },
+    {
+     "month": 202404,
+     "searches": 59124
+    },
+    {
+     "month": 202405,
+     "searches": 66917
+    },
+    {
+     "month": 202406,
+     "searches": 160615
+    },
+    {
+     "month": 202407,
+     "searches": 138240
+    },
+    {
+     "month": 202408,
+     "searches": 123291
+    },
+    {
+     "month": 202409,
+     "searches": 78475
+    },
+    {
+     "month": 202410,
+     "searches": 82384
+    },
+    {
+     "month": 202411,
+     "searches": 55811
+    },
+    {
+     "month": 202412,
+     "searches": 48534
+    },
+    {
+     "month": 202501,
+     "searches": 82090
+    },
+    {
+     "month": 202502,
+     "searches": 70821
+    },
+    {
+     "month": 202503,
+     "searches": 73508
+    },
+    {
+     "month": 202504,
+     "searches": 82816
+    },
+    {
+     "month": 202505,
+     "searches": 69157
+    },
+    {
+     "month": 202506,
+     "searches": 68941
+    },
+    {
+     "month": 202507,
+     "searches": 60893
+    },
+    {
+     "month": 202508,
+     "searches": 49833
+    },
+    {
+     "month": 202509,
+     "searches": 43383
+    },
+    {
+     "month": 202510,
+     "searches": 37706
+    },
+    {
+     "month": 202511,
+     "searches": 27189
+    },
+    {
+     "month": 202512,
+     "searches": 24029
+    },
+    {
+     "month": 202601,
+     "searches": 51253
+    },
+    {
+     "month": 202602,
+     "searches": 40878
+    },
+    {
+     "month": 202603,
+     "searches": 40976
+    },
+    {
+     "month": 202604,
+     "searches": 42753
+    },
+    {
+     "month": 202605,
+     "searches": 38569
+    },
+    {
+     "month": 202606,
+     "searches": 39334
+    },
+    {
+     "month": 202607,
+     "searches": 43782
+    },
+    {
+     "month": 202608,
+     "searches": 38017
+    },
+    {
+     "month": 202609,
+     "searches": 33364
+    },
+    {
+     "month": 202610,
+     "searches": 26196
+    },
+    {
+     "month": 202611,
+     "searches": 18891
+    }
+   ]
+  },
+  {
+   "keyword": "carpet scraper",
+   "keywordCn": "地毯刮刀",
+   "keywordJp": "カーペットスクレーパー",
+   "marketPeriod": "N",
+   "searches": 16895,
+   "trendList": [
+    {
+     "month": 201712,
+     "searches": 0
+    },
+    {
+     "month": 201801,
+     "searches": 0
+    },
+    {
+     "month": 201802,
+     "searches": 0
+    },
+    {
+     "month": 201803,
+     "searches": 0
+    },
+    {
+     "month": 201804,
+     "searches": 0
+    },
+    {
+     "month": 201805,
+     "searches": 0
+    },
+    {
+     "month": 201806,
+     "searches": 0
+    },
+    {
+     "month": 201807,
+     "searches": 0
+    },
+    {
+     "month": 201808,
+     "searches": 0
+    },
+    {
+     "month": 201809,
+     "searches": 0
+    },
+    {
+     "month": 201810,
+     "searches": 0
+    },
+    {
+     "month": 201811,
+     "searches": 0
+    },
+    {
+     "month": 201812,
+     "searches": 0
+    },
+    {
+     "month": 201901,
+     "searches": 0
+    },
+    {
+     "month": 201902,
+     "searches": 0
+    },
+    {
+     "month": 201903,
+     "searches": 0
+    },
+    {
+     "month": 201904,
+     "searches": 0
+    },
+    {
+     "month": 201905,
+     "searches": 0
+    },
+    {
+     "month": 201906,
+     "searches": 0
+    },
+    {
+     "month": 201907,
+     "searches": 0
+    },
+    {
+     "month": 201908,
+     "searches": 0
+    },
+    {
+     "month": 201909,
+     "searches": 0
+    },
+    {
+     "month": 201910,
+     "searches": 0
+    },
+    {
+     "month": 201911,
+     "searches": 0
+    },
+    {
+     "month": 201912,
+     "searches": 0
+    },
+    {
+     "month": 202001,
+     "searches": 0
+    },
+    {
+     "month": 202002,
+     "searches": 0
+    },
+    {
+     "month": 202003,
+     "searches": 0
+    },
+    {
+     "month": 202004,
+     "searches": 0
+    },
+    {
+     "month": 202005,
+     "searches": 0
+    },
+    {
+     "month": 202006,
+     "searches": 0
+    },
+    {
+     "month": 202007,
+     "searches": 0
+    },
+    {
+     "month": 202008,
+     "searches": 1713
+    },
+    {
+     "month": 202009,
+     "searches": 9396
+    },
+    {
+     "month": 202010,
+     "searches": 9925
+    },
+    {
+     "month": 202011,
+     "searches": 1285
+    },
+    {
+     "month": 202012,
+     "searches": 1375
+    },
+    {
+     "month": 202101,
+     "searches": 5443
+    },
+    {
+     "month": 202102,
+     "searches": 23269
+    },
+    {
+     "month": 202103,
+     "searches": 17192
+    },
+    {
+     "month": 202104,
+     "searches": 8574
+    },
+    {
+     "month": 202105,
+     "searches": 16184
+    },
+    {
+     "month": 202106,
+     "searches": 11031
+    },
+    {
+     "month": 202107,
+     "searches": 9431
+    },
+    {
+     "month": 202108,
+     "searches": 9847
+    },
+    {
+     "month": 202109,
+     "searches": 8895
+    },
+    {
+     "month": 202110,
+     "searches": 10733
+    },
+    {
+     "month": 202111,
+     "searches": 10007
+    },
+    {
+     "month": 202112,
+     "searches": 9311
+    },
+    {
+     "month": 202201,
+     "searches": 15256
+    },
+    {
+     "month": 202202,
+     "searches": 24190
+    },
+    {
+     "month": 202203,
+     "searches": 21768
+    },
+    {
+     "month": 202204,
+     "searches": 25152
+    },
+    {
+     "month": 202205,
+     "searches": 22813
+    },
+    {
+     "month": 202206,
+     "searches": 19320
+    },
+    {
+     "month": 202207,
+     "searches": 15771
+    },
+    {
+     "month": 202208,
+     "searches": 15557
+    },
+    {
+     "month": 202209,
+     "searches": 10627
+    },
+    {
+     "month": 202210,
+     "searches": 11673
+    },
+    {
+     "month": 202211,
+     "searches": 9529
+    },
+    {
+     "month": 202212,
+     "searches": 11320
+    },
+    {
+     "month": 202301,
+     "searches": 19291
+    },
+    {
+     "month": 202302,
+     "searches": 24965
+    },
+    {
+     "month": 202303,
+     "searches": 37678
+    },
+    {
+     "month": 202304,
+     "searches": 39081
+    },
+    {
+     "month": 202305,
+     "searches": 29683
+    },
+    {
+     "month": 202306,
+     "searches": 21061
+    },
+    {
+     "month": 202307,
+     "searches": 27245
+    },
+    {
+     "month": 202308,
+     "searches": 24550
+    },
+    {
+     "month": 202309,
+     "searches": 17525
+    },
+    {
+     "month": 202310,
+     "searches": 15521
+    },
+    {
+     "month": 202311,
+     "searches": 9726
+    },
+    {
+     "month": 202312,
+     "searches": 9852
+    },
+    {
+     "month": 202401,
+     "searches": 25230
+    },
+    {
+     "month": 202402,
+     "searches": 35227
+    },
+    {
+     "month": 202403,
+     "searches": 43495
+    },
+    {
+     "month": 202404,
+     "searches": 38551
+    },
+    {
+     "month": 202405,
+     "searches": 26739
+    },
+    {
+     "month": 202406,
+     "searches": 23732
+    },
+    {
+     "month": 202407,
+     "searches": 17275
+    },
+    {
+     "month": 202408,
+     "searches": 15713
+    },
+    {
+     "month": 202409,
+     "searches": 16226
+    },
+    {
+     "month": 202410,
+     "searches": 14240
+    },
+    {
+     "month": 202411,
+     "searches": 11556
+    },
+    {
+     "month": 202412,
+     "searches": 14239
+    },
+    {
+     "month": 202501,
+     "searches": 21876
+    },
+    {
+     "month": 202502,
+     "searches": 24308
+    },
+    {
+     "month": 202503,
+     "searches": 27531
+    },
+    {
+     "month": 202504,
+     "searches": 23604
+    },
+    {
+     "month": 202505,
+     "searches": 17217
+    },
+    {
+     "month": 202506,
+     "searches": 16426
+    },
+    {
+     "month": 202507,
+     "searches": 14053
+    },
+    {
+     "month": 202508,
+     "searches": 10096
+    },
+    {
+     "month": 202509,
+     "searches": 11450
+    },
+    {
+     "month": 202510,
+     "searches": 9501
+    },
+    {
+     "month": 202511,
+     "searches": 9269
+    },
+    {
+     "month": 202512,
+     "searches": 8747
+    },
+    {
+     "month": 202601,
+     "searches": 13634
+    },
+    {
+     "month": 202602,
+     "searches": 14117
+    },
+    {
+     "month": 202603,
+     "searches": 13454
+    },
+    {
+     "month": 202604,
+     "searches": 19154
+    },
+    {
+     "month": 202605,
+     "searches": 16289
+    },
+    {
+     "month": 202606,
+     "searches": 15831
+    },
+    {
+     "month": 202607,
+     "searches": 17633
+    },
+    {
+     "month": 202608,
+     "searches": 16582
+    },
+    {
+     "month": 202609,
+     "searches": 19970
+    },
+    {
+     "month": 202610,
+     "searches": 19213
+    },
+    {
+     "month": 202611,
+     "searches": 16895
+    }
+   ]
+  },
+  {
+   "keyword": "dog wipes",
+   "keywordCn": "狗用湿巾",
+   "keywordJp": "ドッグワイプ",
+   "marketPeriod": "N",
+   "searches": 16885,
+   "trendList": [
+    {
+     "month": 201712,
+     "searches": 3889
+    },
+    {
+     "month": 201801,
+     "searches": 5553
+    },
+    {
+     "month": 201802,
+     "searches": 4790
+    },
+    {
+     "month": 201803,
+     "searches": 6166
+    },
+    {
+     "month": 201804,
+     "searches": 6783
+    },
+    {
+     "month": 201805,
+     "searches": 5706
+    },
+    {
+     "month": 201806,
+     "searches": 5426
+    },
+    {
+     "month": 201807,
+     "searches": 5847
+    },
+    {
+     "month": 201808,
+     "searches": 3833
+    },
+    {
+     "month": 201809,
+     "searches": 4229
+    },
+    {
+     "month": 201810,
+     "searches": 4265
+    },
+    {
+     "month": 201811,
+     "searches": 3185
+    },
+    {
+     "month": 201812,
+     "searches": 3446
+    },
+    {
+     "month": 201901,
+     "searches": 6608
+    },
+    {
+     "month": 201902,
+     "searches": 6298
+    },
+    {
+     "month": 201903,
+     "searches": 7426
+    },
+    {
+     "month": 201904,
+     "searches": 6476
+    },
+    {
+     "month": 201905,
+     "searches": 6320
+    },
+    {
+     "month": 201906,
+     "searches": 6561
+    },
+    {
+     "month": 201907,
+     "searches": 5608
+    },
+    {
+     "month": 201908,
+     "searches": 6144
+    },
+    {
+     "month": 201909,
+     "searches": 6287
+    },
+    {
+     "month": 201910,
+     "searches": 6530
+    },
+    {
+     "month": 201911,
+     "searches": 6484
+    },
+    {
+     "month": 201912,
+     "searches": 5777
+    },
+    {
+     "month": 202001,
+     "searches": 8440
+    },
+    {
+     "month": 202002,
+     "searches": 8097
+    },
+    {
+     "month": 202003,
+     "searches": 8043
+    },
+    {
+     "month": 202004,
+     "searches": 7899
+    },
+    {
+     "month": 202005,
+     "searches": 7412
+    },
+    {
+     "month": 202006,
+     "searches": 7091
+    },
+    {
+     "month": 202007,
+     "searches": 7639
+    },
+    {
+     "month": 202008,
+     "searches": 8575
+    },
+    {
+     "month": 202009,
+     "searches": 9203
+    },
+    {
+     "month": 202010,
+     "searches": 9388
+    },
+    {
+     "month": 202011,
+     "searches": 7705
+    },
+    {
+     "month": 202012,
+     "searches": 7965
+    },
+    {
+     "month": 202101,
+     "searches": 9616
+    },
+    {
+     "month": 202102,
+     "searches": 10394
+    },
+    {
+     "month": 202103,
+     "searches": 9964
+    },
+    {
+     "month": 202104,
+     "searches": 8942
+    },
+    {
+     "month": 202105,
+     "searches": 8185
+    },
+    {
+     "month": 202106,
+     "searches": 9066
+    },
+    {
+     "month": 202107,
+     "searches": 9598
+    },
+    {
+     "month": 202108,
+     "searches": 11961
+    },
+    {
+     "month": 202109,
+     "searches": 11844
+    },
+    {
+     "month": 202110,
+     "searches": 10752
+    },
+    {
+     "month": 202111,
+     "searches": 9429
+    },
+    {
+     "month": 202112,
+     "searches": 8557
+    },
+    {
+     "month": 202201,
+     "searches": 12736
+    },
+    {
+     "month": 202202,
+     "searches": 12323
+    },
+    {
+     "month": 202203,
+     "searches": 11609
+    },
+    {
+     "month": 202204,
+     "searches": 12261
+    },
+    {
+     "month": 202205,
+     "searches": 12599
+    },
+    {
+     "month": 202206,
+     "searches": 11492
+    },
+    {
+     "month": 202207,
+     "searches": 9721
+    },
+    {
+     "month": 202208,
+     "searches": 10785
+    },
+    {
+     "month": 202209,
+     "searches": 12214
+    },
+    {
+     "month": 202210,
+     "searches": 11087
+    },
+    {
+     "month": 202211,
+     "searches": 9595
+    },
+    {
+     "month": 202212,
+     "searches": 9290
+    },
+    {
+     "month": 202301,
+     "searches": 13793
+    },
+    {
+     "month": 202302,
+     "searches": 12818
+    },
+    {
+     "month": 202303,
+     "searches": 14492
+    },
+    {
+     "month": 202304,
+     "searches": 13480
+    },
+    {
+     "month": 202305,
+     "searches": 12424
+    },
+    {
+     "month": 202306,
+     "searches": 11937
+    },
+    {
+     "month": 202307,
+     "searches": 12656
+    },
+    {
+     "month": 202308,
+     "searches": 14525
+    },
+    {
+     "month": 202309,
+     "searches": 13087
+    },
+    {
+     "month": 202310,
+     "searches": 12957
+    },
+    {
+     "month": 202311,
+     "searches": 12028
+    },
+    {
+     "month": 202312,
+     "searches": 12178
+    },
+    {
+     "month": 202401,
+     "searches": 16904
+    },
+    {
+     "month": 202402,
+     "searches": 19272
+    },
+    {
+     "month": 202403,
+     "searches": 24046
+    },
+    {
+     "month": 202404,
+     "searches": 21605
+    },
+    {
+     "month": 202405,
+     "searches": 19803
+    },
+    {
+     "month": 202406,
+     "searches": 19141
+    },
+    {
+     "month": 202407,
+     "searches": 18767
+    },
+    {
+     "month": 202408,
+     "searches": 19688
+    },
+    {
+     "month": 202409,
+     "searches": 20285
+    },
+    {
+     "month": 202410,
+     "searches": 21031
+    },
+    {
+     "month": 202411,
+     "searches": 19461
+    },
+    {
+     "month": 202412,
+     "searches": 18259
+    },
+    {
+     "month": 202501,
+     "searches": 24228
+    },
+    {
+     "month": 202502,
+     "searches": 24569
+    },
+    {
+     "month": 202503,
+     "searches": 23480
+    },
+    {
+     "month": 202504,
+     "searches": 21972
+    },
+    {
+     "month": 202505,
+     "searches": 22249
+    },
+    {
+     "month": 202506,
+     "searches": 20921
+    },
+    {
+     "month": 202507,
+     "searches": 20731
+    },
+    {
+     "month": 202508,
+     "searches": 16789
+    },
+    {
+     "month": 202509,
+     "searches": 17735
+    },
+    {
+     "month": 202510,
+     "searches": 15756
+    },
+    {
+     "month": 202511,
+     "searches": 15568
+    },
+    {
+     "month": 202512,
+     "searches": 14921
+    },
+    {
+     "month": 202601,
+     "searches": 20909
+    },
+    {
+     "month": 202602,
+     "searches": 22294
+    },
+    {
+     "month": 202603,
+     "searches": 18980
+    },
+    {
+     "month": 202604,
+     "searches": 18144
+    },
+    {
+     "month": 202605,
+     "searches": 16714
+    },
+    {
+     "month": 202606,
+     "searches": 15011
+    },
+    {
+     "month": 202607,
+     "searches": 15743
+    },
+    {
+     "month": 202608,
+     "searches": 17026
+    },
+    {
+     "month": 202609,
+     "searches": 19780
+    },
+    {
+     "month": 202610,
+     "searches": 17523
+    },
+    {
+     "month": 202611,
+     "searches": 16885
+    }
+   ]
+  },
+  {
+   "keyword": "light up dog collar",
+   "keywordCn": "发光狗项圈",
+   "keywordJp": "ライトアップされた犬の首輪",
+   "marketPeriod": "S10,S11",
+   "searches": 41340,
+   "trendList": [
+    {
+     "month": 201712,
+     "searches": 14757
+    },
+    {
+     "month": 201801,
+     "searches": 11295
+    },
+    {
+     "month": 201802,
+     "searches": 4280
+    },
+    {
+     "month": 201803,
+     "searches": 4955
+    },
+    {
+     "month": 201804,
+     "searches": 2044
+    },
+    {
+     "month": 201805,
+     "searches": 1299
+    },
+    {
+     "month": 201806,
+     "searches": 1234
+    },
+    {
+     "month": 201807,
+     "searches": 0
+    },
+    {
+     "month": 201808,
+     "searches": 4672
+    },
+    {
+     "month": 201809,
+     "searches": 11845
+    },
+    {
+     "month": 201810,
+     "searches": 21850
+    },
+    {
+     "month": 201811,
+     "searches": 17095
+    },
+    {
+     "month": 201812,
+     "searches": 16564
+    },
+    {
+     "month": 201901,
+     "searches": 15513
+    },
+    {
+     "month": 201902,
+     "searches": 8589
+    },
+    {
+     "month": 201903,
+     "searches": 6618
+    },
+    {
+     "month": 201904,
+     "searches": 3751
+    },
+    {
+     "month": 201905,
+     "searches": 2909
+    },
+    {
+     "month": 201906,
+     "searches": 2095
+    },
+    {
+     "month": 201907,
+     "searches": 2747
+    },
+    {
+     "month": 201908,
+     "searches": 6710
+    },
+    {
+     "month": 201909,
+     "searches": 16019
+    },
+    {
+     "month": 201910,
+     "searches": 36610
+    },
+    {
+     "month": 201911,
+     "searches": 28581
+    },
+    {
+     "month": 201912,
+     "searches": 19384
+    },
+    {
+     "month": 202001,
+     "searches": 20231
+    },
+    {
+     "month": 202002,
+     "searches": 11295
+    },
+    {
+     "month": 202003,
+     "searches": 4984
+    },
+    {
+     "month": 202004,
+     "searches": 2977
+    },
+    {
+     "month": 202005,
+     "searches": 2299
+    },
+    {
+     "month": 202006,
+     "searches": 1865
+    },
+    {
+     "month": 202007,
+     "searches": 2872
+    },
+    {
+     "month": 202008,
+     "searches": 6784
+    },
+    {
+     "month": 202009,
+     "searches": 16093
+    },
+    {
+     "month": 202010,
+     "searches": 75471
+    },
+    {
+     "month": 202011,
+     "searches": 36259
+    },
+    {
+     "month": 202012,
+     "searches": 31009
+    },
+    {
+     "month": 202101,
+     "searches": 19260
+    },
+    {
+     "month": 202102,
+     "searches": 11461
+    },
+    {
+     "month": 202103,
+     "searches": 7660
+    },
+    {
+     "month": 202104,
+     "searches": 4485
+    },
+    {
+     "month": 202105,
+     "searches": 3003
+    },
+    {
+     "month": 202106,
+     "searches": 2630
+    },
+    {
+     "month": 202107,
+     "searches": 3224
+    },
+    {
+     "month": 202108,
+     "searches": 7805
+    },
+    {
+     "month": 202109,
+     "searches": 29271
+    },
+    {
+     "month": 202110,
+     "searches": 59117
+    },
+    {
+     "month": 202111,
+     "searches": 74330
+    },
+    {
+     "month": 202112,
+     "searches": 46554
+    },
+    {
+     "month": 202201,
+     "searches": 37867
+    },
+    {
+     "month": 202202,
+     "searches": 11947
+    },
+    {
+     "month": 202203,
+     "searches": 9002
+    },
+    {
+     "month": 202204,
+     "searches": 5514
+    },
+    {
+     "month": 202205,
+     "searches": 4797
+    },
+    {
+     "month": 202206,
+     "searches": 3824
+    },
+    {
+     "month": 202207,
+     "searches": 3704
+    },
+    {
+     "month": 202208,
+     "searches": 9431
+    },
+    {
+     "month": 202209,
+     "searches": 28564
+    },
+    {
+     "month": 202210,
+     "searches": 59546
+    },
+    {
+     "month": 202211,
+     "searches": 70378
+    },
+    {
+     "month": 202212,
+     "searches": 44811
+    },
+    {
+     "month": 202301,
+     "searches": 35734
+    },
+    {
+     "month": 202302,
+     "searches": 20572
+    },
+    {
+     "month": 202303,
+     "searches": 9641
+    },
+    {
+     "month": 202304,
+     "searches": 5515
+    },
+    {
+     "month": 202305,
+     "searches": 3839
+    },
+    {
+     "month": 202306,
+     "searches": 2644
+    },
+    {
+     "month": 202307,
+     "searches": 3805
+    },
+    {
+     "month": 202308,
+     "searches": 8810
+    },
+    {
+     "month": 202309,
+     "searches": 27933
+    },
+    {
+     "month": 202310,
+     "searches": 56462
+    },
+    {
+     "month": 202311,
+     "searches": 64750
+    },
+    {
+     "month": 202312,
+     "searches": 44665
+    },
+    {
+     "month": 202401,
+     "searches": 27738
+    },
+    {
+     "month": 202402,
+     "searches": 13521
+    },
+    {
+     "month": 202403,
+     "searches": 9357
+    },
+    {
+     "month": 202404,
+     "searches": 4858
+    },
+    {
+     "month": 202405,
+     "searches": 3095
+    },
+    {
+     "month": 202406,
+     "searches": 2439
+    },
+    {
+     "month": 202407,
+     "searches": 3603
+    },
+    {
+     "month": 202408,
+     "searches": 11550
+    },
+    {
+     "month": 202409,
+     "searches": 28985
+    },
+    {
+     "month": 202410,
+     "searches": 66343
+    },
+    {
+     "month": 202411,
+     "searches": 76271
+    },
+    {
+     "month": 202412,
+     "searches": 45184
+    },
+    {
+     "month": 202501,
+     "searches": 28597
+    },
+    {
+     "month": 202502,
+     "searches": 18878
+    },
+    {
+     "month": 202503,
+     "searches": 8866
+    },
+    {
+     "month": 202504,
+     "searches": 4606
+    },
+    {
+     "month": 202505,
+     "searches": 3197
+    },
+    {
+     "month": 202506,
+     "searches": 2523
+    },
+    {
+     "month": 202507,
+     "searches": 3345
+    },
+    {
+     "month": 202508,
+     "searches": 7525
+    },
+    {
+     "month": 202509,
+     "searches": 19463
+    },
+    {
+     "month": 202510,
+     "searches": 45467
+    },
+    {
+     "month": 202511,
+     "searches": 41104
+    },
+    {
+     "month": 202512,
+     "searches": 29191
+    },
+    {
+     "month": 202601,
+     "searches": 18584
+    },
+    {
+     "month": 202602,
+     "searches": 11865
+    },
+    {
+     "month": 202603,
+     "searches": 7060
+    },
+    {
+     "month": 202604,
+     "searches": 2517
+    },
+    {
+     "month": 202605,
+     "searches": 1603
+    },
+    {
+     "month": 202606,
+     "searches": 1195
+    },
+    {
+     "month": 202607,
+     "searches": 1914
+    },
+    {
+     "month": 202608,
+     "searches": 6063
+    },
+    {
+     "month": 202609,
+     "searches": 18365
+    },
+    {
+     "month": 202610,
+     "searches": 38476
+    },
+    {
+     "month": 202611,
+     "searches": 41340
+    }
+   ]
+  },
+  {
+   "keyword": "hibiwash",
+   "keywordCn": "hibiwash",
+   "keywordJp": "hibiwash",
+   "marketPeriod": "N",
+   "searches": 8305,
+   "trendList": [
+    {
+     "month": 201712,
+     "searches": 0
+    },
+    {
+     "month": 201801,
+     "searches": 0
+    },
+    {
+     "month": 201802,
+     "searches": 0
+    },
+    {
+     "month": 201803,
+     "searches": 0
+    },
+    {
+     "month": 201804,
+     "searches": 0
+    },
+    {
+     "month": 201805,
+     "searches": 0
+    },
+    {
+     "month": 201806,
+     "searches": 0
+    },
+    {
+     "month": 201807,
+     "searches": 0
+    },
+    {
+     "month": 201808,
+     "searches": 0
+    },
+    {
+     "month": 201809,
+     "searches": 0
+    },
+    {
+     "month": 201810,
+     "searches": 0
+    },
+    {
+     "month": 201811,
+     "searches": 0
+    },
+    {
+     "month": 201812,
+     "searches": 0
+    },
+    {
+     "month": 201901,
+     "searches": 0
+    },
+    {
+     "month": 201902,
+     "searches": 0
+    },
+    {
+     "month": 201903,
+     "searches": 0
+    },
+    {
+     "month": 201904,
+     "searches": 0
+    },
+    {
+     "month": 201905,
+     "searches": 0
+    },
+    {
+     "month": 201906,
+     "searches": 0
+    },
+    {
+     "month": 201907,
+     "searches": 0
+    },
+    {
+     "month": 201908,
+     "searches": 0
+    },
+    {
+     "month": 201909,
+     "searches": 0
+    },
+    {
+     "month": 201910,
+     "searches": 0
+    },
+    {
+     "month": 201911,
+     "searches": 0
+    },
+    {
+     "month": 201912,
+     "searches": 0
+    },
+    {
+     "month": 202001,
+     "searches": 0
+    },
+    {
+     "month": 202002,
+     "searches": 0
+    },
+    {
+     "month": 202003,
+     "searches": 0
+    },
+    {
+     "month": 202004,
+     "searches": 0
+    },
+    {
+     "month": 202005,
+     "searches": 0
+    },
+    {
+     "month": 202006,
+     "searches": 0
+    },
+    {
+     "month": 202007,
+     "searches": 0
+    },
+    {
+     "month": 202008,
+     "searches": 0
+    },
+    {
+     "month": 202009,
+     "searches": 0
+    },
+    {
+     "month": 202010,
+     "searches": 0
+    },
+    {
+     "month": 202011,
+     "searches": 0
+    },
+    {
+     "month": 202012,
+     "searches": 0
+    },
+    {
+     "month": 202101,
+     "searches": 0
+    },
+    {
+     "month": 202102,
+     "searches": 0
+    },
+    {
+     "month": 202103,
+     "searches": 0
+    },
+    {
+     "month": 202104,
+     "searches": 0
+    },
+    {
+     "month": 202105,
+     "searches": 0
+    },
+    {
+     "month": 202106,
+     "searches": 0
+    },
+    {
+     "month": 202107,
+     "searches": 0
+    },
+    {
+     "month": 202108,
+     "searches": 0
+    },
+    {
+     "month": 202109,
+     "searches": 0
+    },
+    {
+     "month": 202110,
+     "searches": 0
+    },
+    {
+     "month": 202111,
+     "searches": 0
+    },
+    {
+     "month": 202112,
+     "searches": 0
+    },
+    {
+     "month": 202201,
+     "searches": 0
+    },
+    {
+     "month": 202202,
+     "searches": 0
+    },
+    {
+     "month": 202203,
+     "searches": 0
+    },
+    {
+     "month": 202204,
+     "searches": 0
+    },
+    {
+     "month": 202205,
+     "searches": 0
+    },
+    {
+     "month": 202206,
+     "searches": 0
+    },
+    {
+     "month": 202207,
+     "searches": 0
+    },
+    {
+     "month": 202208,
+     "searches": 0
+    },
+    {
+     "month": 202209,
+     "searches": 0
+    },
+    {
+     "month": 202210,
+     "searches": 0
+    },
+    {
+     "month": 202211,
+     "searches": 0
+    },
+    {
+     "month": 202212,
+     "searches": 0
+    },
+    {
+     "month": 202301,
+     "searches": 0
+    },
+    {
+     "month": 202302,
+     "searches": 0
+    },
+    {
+     "month": 202303,
+     "searches": 0
+    },
+    {
+     "month": 202304,
+     "searches": 0
+    },
+    {
+     "month": 202305,
+     "searches": 0
+    },
+    {
+     "month": 202306,
+     "searches": 0
+    },
+    {
+     "month": 202307,
+     "searches": 0
+    },
+    {
+     "month": 202308,
+     "searches": 0
+    },
+    {
+     "month": 202309,
+     "searches": 0
+    },
+    {
+     "month": 202310,
+     "searches": 0
+    },
+    {
+     "month": 202311,
+     "searches": 0
+    },
+    {
+     "month": 202312,
+     "searches": 0
+    },
+    {
+     "month": 202401,
+     "searches": 0
+    },
+    {
+     "month": 202402,
+     "searches": 0
+    },
+    {
+     "month": 202403,
+     "searches": 0
+    },
+    {
+     "month": 202404,
+     "searches": 0
+    },
+    {
+     "month": 202405,
+     "searches": 0
+    },
+    {
+     "month": 202406,
+     "searches": 0
+    },
+    {
+     "month": 202407,
+     "searches": 0
+    },
+    {
+     "month": 202408,
+     "searches": 0
+    },
+    {
+     "month": 202409,
+     "searches": 0
+    },
+    {
+     "month": 202410,
+     "searches": 1286
+    },
+    {
+     "month": 202411,
+     "searches": 1372
+    },
+    {
+     "month": 202412,
+     "searches": 6582
+    },
+    {
+     "month": 202501,
+     "searches": 18909
+    },
+    {
+     "month": 202502,
+     "searches": 11610
+    },
+    {
+     "month": 202503,
+     "searches": 11871
+    },
+    {
+     "month": 202504,
+     "searches": 12865
+    },
+    {
+     "month": 202505,
+     "searches": 12278
+    },
+    {
+     "month": 202506,
+     "searches": 12263
+    },
+    {
+     "month": 202507,
+     "searches": 12079
+    },
+    {
+     "month": 202508,
+     "searches": 9984
+    },
+    {
+     "month": 202509,
+     "searches": 9449
+    },
+    {
+     "month": 202510,
+     "searches": 8372
+    },
+    {
+     "month": 202511,
+     "searches": 6903
+    },
+    {
+     "month": 202512,
+     "searches": 6102
+    },
+    {
+     "month": 202601,
+     "searches": 9616
+    },
+    {
+     "month": 202602,
+     "searches": 9271
+    },
+    {
+     "month": 202603,
+     "searches": 11319
+    },
+    {
+     "month": 202604,
+     "searches": 12526
+    },
+    {
+     "month": 202605,
+     "searches": 13410
+    },
+    {
+     "month": 202606,
+     "searches": 14644
+    },
+    {
+     "month": 202607,
+     "searches": 13818
+    },
+    {
+     "month": 202608,
+     "searches": 15027
+    },
+    {
+     "month": 202609,
+     "searches": 12834
+    },
+    {
+     "month": 202610,
+     "searches": 9916
+    },
+    {
+     "month": 202611,
+     "searches": 8305
+    }
+   ]
+  },
+  {
+   "keyword": "urine test strips",
+   "keywordCn": "尿液试纸",
+   "keywordJp": "尿試験紙",
+   "marketPeriod": "N",
+   "searches": 18150,
+   "trendList": [
+    {
+     "month": 201712,
+     "searches": 2218
+    },
+    {
+     "month": 201801,
+     "searches": 745
+    },
+    {
+     "month": 201802,
+     "searches": 1224
+    },
+    {
+     "month": 201803,
+     "searches": 3456
+    },
+    {
+     "month": 201804,
+     "searches": 4393
+    },
+    {
+     "month": 201805,
+     "searches": 4174
+    },
+    {
+     "month": 201806,
+     "searches": 4197
+    },
+    {
+     "month": 201807,
+     "searches": 4173
+    },
+    {
+     "month": 201808,
+     "searches": 3132
+    },
+    {
+     "month": 201809,
+     "searches": 4232
+    },
+    {
+     "month": 201810,
+     "searches": 3781
+    },
+    {
+     "month": 201811,
+     "searches": 2755
+    },
+    {
+     "month": 201812,
+     "searches": 2156
+    },
+    {
+     "month": 201901,
+     "searches": 4136
+    },
+    {
+     "month": 201902,
+     "searches": 4316
+    },
+    {
+     "month": 201903,
+     "searches": 4983
+    },
+    {
+     "month": 201904,
+     "searches": 4696
+    },
+    {
+     "month": 201905,
+     "searches": 6193
+    },
+    {
+     "month": 201906,
+     "searches": 6134
+    },
+    {
+     "month": 201907,
+     "searches": 4230
+    },
+    {
+     "month": 201908,
+     "searches": 8462
+    },
+    {
+     "month": 201909,
+     "searches": 14287
+    },
+    {
+     "month": 201910,
+     "searches": 12616
+    },
+    {
+     "month": 201911,
+     "searches": 10327
+    },
+    {
+     "month": 201912,
+     "searches": 9497
+    },
+    {
+     "month": 202001,
+     "searches": 14929
+    },
+    {
+     "month": 202002,
+     "searches": 11551
+    },
+    {
+     "month": 202003,
+     "searches": 2085
+    },
+    {
+     "month": 202004,
+     "searches": 1472
+    },
+    {
+     "month": 202005,
+     "searches": 1655
+    },
+    {
+     "month": 202006,
+     "searches": 2437
+    },
+    {
+     "month": 202007,
+     "searches": 4705
+    },
+    {
+     "month": 202008,
+     "searches": 5859
+    },
+    {
+     "month": 202009,
+     "searches": 5762
+    },
+    {
+     "month": 202010,
+     "searches": 8358
+    },
+    {
+     "month": 202011,
+     "searches": 4804
+    },
+    {
+     "month": 202012,
+     "searches": 4332
+    },
+    {
+     "month": 202101,
+     "searches": 7975
+    },
+    {
+     "month": 202102,
+     "searches": 12118
+    },
+    {
+     "month": 202103,
+     "searches": 9673
+    },
+    {
+     "month": 202104,
+     "searches": 5069
+    },
+    {
+     "month": 202105,
+     "searches": 8223
+    },
+    {
+     "month": 202106,
+     "searches": 10870
+    },
+    {
+     "month": 202107,
+     "searches": 4603
+    },
+    {
+     "month": 202108,
+     "searches": 7033
+    },
+    {
+     "month": 202109,
+     "searches": 8515
+    },
+    {
+     "month": 202110,
+     "searches": 8447
+    },
+    {
+     "month": 202111,
+     "searches": 8285
+    },
+    {
+     "month": 202112,
+     "searches": 7533
+    },
+    {
+     "month": 202201,
+     "searches": 10987
+    },
+    {
+     "month": 202202,
+     "searches": 17455
+    },
+    {
+     "month": 202203,
+     "searches": 17007
+    },
+    {
+     "month": 202204,
+     "searches": 16178
+    },
+    {
+     "month": 202205,
+     "searches": 16395
+    },
+    {
+     "month": 202206,
+     "searches": 16819
+    },
+    {
+     "month": 202207,
+     "searches": 15054
+    },
+    {
+     "month": 202208,
+     "searches": 18807
+    },
+    {
+     "month": 202209,
+     "searches": 16556
+    },
+    {
+     "month": 202210,
+     "searches": 15770
+    },
+    {
+     "month": 202211,
+     "searches": 12925
+    },
+    {
+     "month": 202212,
+     "searches": 11478
+    },
+    {
+     "month": 202301,
+     "searches": 16982
+    },
+    {
+     "month": 202302,
+     "searches": 15612
+    },
+    {
+     "month": 202303,
+     "searches": 29459
+    },
+    {
+     "month": 202304,
+     "searches": 26343
+    },
+    {
+     "month": 202305,
+     "searches": 23881
+    },
+    {
+     "month": 202306,
+     "searches": 23370
+    },
+    {
+     "month": 202307,
+     "searches": 24547
+    },
+    {
+     "month": 202308,
+     "searches": 26855
+    },
+    {
+     "month": 202309,
+     "searches": 27099
+    },
+    {
+     "month": 202310,
+     "searches": 23385
+    },
+    {
+     "month": 202311,
+     "searches": 18734
+    },
+    {
+     "month": 202312,
+     "searches": 16539
+    },
+    {
+     "month": 202401,
+     "searches": 33662
+    },
+    {
+     "month": 202402,
+     "searches": 36618
+    },
+    {
+     "month": 202403,
+     "searches": 37738
+    },
+    {
+     "month": 202404,
+     "searches": 38072
+    },
+    {
+     "month": 202405,
+     "searches": 32612
+    },
+    {
+     "month": 202406,
+     "searches": 33789
+    },
+    {
+     "month": 202407,
+     "searches": 32445
+    },
+    {
+     "month": 202408,
+     "searches": 31295
+    },
+    {
+     "month": 202409,
+     "searches": 34621
+    },
+    {
+     "month": 202410,
+     "searches": 29167
+    },
+    {
+     "month": 202411,
+     "searches": 24478
+    },
+    {
+     "month": 202412,
+     "searches": 23413
+    },
+    {
+     "month": 202501,
+     "searches": 39330
+    },
+    {
+     "month": 202502,
+     "searches": 42451
+    },
+    {
+     "month": 202503,
+     "searches": 36785
+    },
+    {
+     "month": 202504,
+     "searches": 34310
+    },
+    {
+     "month": 202505,
+     "searches": 33447
+    },
+    {
+     "month": 202506,
+     "searches": 34254
+    },
+    {
+     "month": 202507,
+     "searches": 32248
+    },
+    {
+     "month": 202508,
+     "searches": 25796
+    },
+    {
+     "month": 202509,
+     "searches": 27941
+    },
+    {
+     "month": 202510,
+     "searches": 23677
+    },
+    {
+     "month": 202511,
+     "searches": 18548
+    },
+    {
+     "month": 202512,
+     "searches": 18584
+    },
+    {
+     "month": 202601,
+     "searches": 28958
+    },
+    {
+     "month": 202602,
+     "searches": 32377
+    },
+    {
+     "month": 202603,
+     "searches": 28752
+    },
+    {
+     "month": 202604,
+     "searches": 25850
+    },
+    {
+     "month": 202605,
+     "searches": 22189
+    },
+    {
+     "month": 202606,
+     "searches": 19925
+    },
+    {
+     "month": 202607,
+     "searches": 21873
+    },
+    {
+     "month": 202608,
+     "searches": 20475
+    },
+    {
+     "month": 202609,
+     "searches": 23981
+    },
+    {
+     "month": 202610,
+     "searches": 20253
+    },
+    {
+     "month": 202611,
+     "searches": 18150
+    }
+   ]
+  },
+  {
+   "keyword": "clx wipes for dogs",
+   "keywordCn": "犬用湿巾",
+   "keywordJp": "clx 犬用ワイプ",
+   "marketPeriod": "N",
+   "searches": 6584,
+   "trendList": [
+    {
+     "month": 201712,
+     "searches": 1082
+    },
+    {
+     "month": 201801,
+     "searches": 0
+    },
+    {
+     "month": 201802,
+     "searches": 0
+    },
+    {
+     "month": 201803,
+     "searches": 976
+    },
+    {
+     "month": 201804,
+     "searches": 0
+    },
+    {
+     "month": 201805,
+     "searches": 653
+    },
+    {
+     "month": 201806,
+     "searches": 734
+    },
+    {
+     "month": 201807,
+     "searches": 4661
+    },
+    {
+     "month": 201808,
+     "searches": 1643
+    },
+    {
+     "month": 201809,
+     "searches": 1711
+    },
+    {
+     "month": 201810,
+     "searches": 1571
+    },
+    {
+     "month": 201811,
+     "searches": 545
+    },
+    {
+     "month": 201812,
+     "searches": 967
+    },
+    {
+     "month": 201901,
+     "searches": 2346
+    },
+    {
+     "month": 201902,
+     "searches": 1561
+    },
+    {
+     "month": 201903,
+     "searches": 3849
+    },
+    {
+     "month": 201904,
+     "searches": 3443
+    },
+    {
+     "month": 201905,
+     "searches": 4154
+    },
+    {
+     "month": 201906,
+     "searches": 4451
+    },
+    {
+     "month": 201907,
+     "searches": 4378
+    },
+    {
+     "month": 201908,
+     "searches": 4456
+    },
+    {
+     "month": 201909,
+     "searches": 3586
+    },
+    {
+     "month": 201910,
+     "searches": 3531
+    },
+    {
+     "month": 201911,
+     "searches": 2898
+    },
+    {
+     "month": 201912,
+     "searches": 2397
+    },
+    {
+     "month": 202001,
+     "searches": 4235
+    },
+    {
+     "month": 202002,
+     "searches": 4138
+    },
+    {
+     "month": 202003,
+     "searches": 3420
+    },
+    {
+     "month": 202004,
+     "searches": 2342
+    },
+    {
+     "month": 202005,
+     "searches": 2239
+    },
+    {
+     "month": 202006,
+     "searches": 2752
+    },
+    {
+     "month": 202007,
+     "searches": 3344
+    },
+    {
+     "month": 202008,
+     "searches": 3762
+    },
+    {
+     "month": 202009,
+     "searches": 3967
+    },
+    {
+     "month": 202010,
+     "searches": 3241
+    },
+    {
+     "month": 202011,
+     "searches": 2619
+    },
+    {
+     "month": 202012,
+     "searches": 2743
+    },
+    {
+     "month": 202101,
+     "searches": 3524
+    },
+    {
+     "month": 202102,
+     "searches": 4523
+    },
+    {
+     "month": 202103,
+     "searches": 4553
+    },
+    {
+     "month": 202104,
+     "searches": 4023
+    },
+    {
+     "month": 202105,
+     "searches": 4117
+    },
+    {
+     "month": 202106,
+     "searches": 4306
+    },
+    {
+     "month": 202107,
+     "searches": 4661
+    },
+    {
+     "month": 202108,
+     "searches": 4319
+    },
+    {
+     "month": 202109,
+     "searches": 4851
+    },
+    {
+     "month": 202110,
+     "searches": 4433
+    },
+    {
+     "month": 202111,
+     "searches": 3288
+    },
+    {
+     "month": 202112,
+     "searches": 3086
+    },
+    {
+     "month": 202201,
+     "searches": 4902
+    },
+    {
+     "month": 202202,
+     "searches": 5188
+    },
+    {
+     "month": 202203,
+     "searches": 5045
+    },
+    {
+     "month": 202204,
+     "searches": 5706
+    },
+    {
+     "month": 202205,
+     "searches": 4844
+    },
+    {
+     "month": 202206,
+     "searches": 5232
+    },
+    {
+     "month": 202207,
+     "searches": 4730
+    },
+    {
+     "month": 202208,
+     "searches": 5005
+    },
+    {
+     "month": 202209,
+     "searches": 4916
+    },
+    {
+     "month": 202210,
+     "searches": 4336
+    },
+    {
+     "month": 202211,
+     "searches": 4449
+    },
+    {
+     "month": 202212,
+     "searches": 3875
+    },
+    {
+     "month": 202301,
+     "searches": 5270
+    },
+    {
+     "month": 202302,
+     "searches": 5142
+    },
+    {
+     "month": 202303,
+     "searches": 9189
+    },
+    {
+     "month": 202304,
+     "searches": 9160
+    },
+    {
+     "month": 202305,
+     "searches": 8305
+    },
+    {
+     "month": 202306,
+     "searches": 9187
+    },
+    {
+     "month": 202307,
+     "searches": 9649
+    },
+    {
+     "month": 202308,
+     "searches": 11437
+    },
+    {
+     "month": 202309,
+     "searches": 11498
+    },
+    {
+     "month": 202310,
+     "searches": 9422
+    },
+    {
+     "month": 202311,
+     "searches": 7869
+    },
+    {
+     "month": 202312,
+     "searches": 7346
+    },
+    {
+     "month": 202401,
+     "searches": 9889
+    },
+    {
+     "month": 202402,
+     "searches": 10892
+    },
+    {
+     "month": 202403,
+     "searches": 13891
+    },
+    {
+     "month": 202404,
+     "searches": 14245
+    },
+    {
+     "month": 202405,
+     "searches": 13744
+    },
+    {
+     "month": 202406,
+     "searches": 14366
+    },
+    {
+     "month": 202407,
+     "searches": 13520
+    },
+    {
+     "month": 202408,
+     "searches": 13390
+    },
+    {
+     "month": 202409,
+     "searches": 13935
+    },
+    {
+     "month": 202410,
+     "searches": 11762
+    },
+    {
+     "month": 202411,
+     "searches": 9784
+    },
+    {
+     "month": 202412,
+     "searches": 8320
+    },
+    {
+     "month": 202501,
+     "searches": 13613
+    },
+    {
+     "month": 202502,
+     "searches": 13290
+    },
+    {
+     "month": 202503,
+     "searches": 12328
+    },
+    {
+     "month": 202504,
+     "searches": 13306
+    },
+    {
+     "month": 202505,
+     "searches": 12648
+    },
+    {
+     "month": 202506,
+     "searches": 13237
+    },
+    {
+     "month": 202507,
+     "searches": 14019
+    },
+    {
+     "month": 202508,
+     "searches": 9299
+    },
+    {
+     "month": 202509,
+     "searches": 8933
+    },
+    {
+     "month": 202510,
+     "searches": 8617
+    },
+    {
+     "month": 202511,
+     "searches": 6770
+    },
+    {
+     "month": 202512,
+     "searches": 5890
+    },
+    {
+     "month": 202601,
+     "searches": 8535
+    },
+    {
+     "month": 202602,
+     "searches": 8892
+    },
+    {
+     "month": 202603,
+     "searches": 8420
+    },
+    {
+     "month": 202604,
+     "searches": 8156
+    },
+    {
+     "month": 202605,
+     "searches": 7287
+    },
+    {
+     "month": 202606,
+     "searches": 7827
+    },
+    {
+     "month": 202607,
+     "searches": 8688
+    },
+    {
+     "month": 202608,
+     "searches": 8377
+    },
+    {
+     "month": 202609,
+     "searches": 8695
+    },
+    {
+     "month": 202610,
+     "searches": 7559
+    },
+    {
+     "month": 202611,
+     "searches": 6584
+    }
+   ]
+  },
+  {
+   "keyword": "dog ear wipes",
+   "keywordCn": "狗耳朵湿巾",
+   "keywordJp": "犬の耳掻き",
+   "marketPeriod": "N",
+   "searches": 7204,
+   "trendList": [
+    {
+     "month": 201712,
+     "searches": 1224
+    },
+    {
+     "month": 201801,
+     "searches": 730
+    },
+    {
+     "month": 201802,
+     "searches": 993
+    },
+    {
+     "month": 201803,
+     "searches": 1447
+    },
+    {
+     "month": 201804,
+     "searches": 2871
+    },
+    {
+     "month": 201805,
+     "searches": 3111
+    },
+    {
+     "month": 201806,
+     "searches": 3058
+    },
+    {
+     "month": 201807,
+     "searches": 5544
+    },
+    {
+     "month": 201808,
+     "searches": 3025
+    },
+    {
+     "month": 201809,
+     "searches": 2290
+    },
+    {
+     "month": 201810,
+     "searches": 2029
+    },
+    {
+     "month": 201811,
+     "searches": 1207
+    },
+    {
+     "month": 201812,
+     "searches": 1378
+    },
+    {
+     "month": 201901,
+     "searches": 2032
+    },
+    {
+     "month": 201902,
+     "searches": 3326
+    },
+    {
+     "month": 201903,
+     "searches": 4375
+    },
+    {
+     "month": 201904,
+     "searches": 4093
+    },
+    {
+     "month": 201905,
+     "searches": 4827
+    },
+    {
+     "month": 201906,
+     "searches": 4875
+    },
+    {
+     "month": 201907,
+     "searches": 5202
+    },
+    {
+     "month": 201908,
+     "searches": 4729
+    },
+    {
+     "month": 201909,
+     "searches": 4230
+    },
+    {
+     "month": 201910,
+     "searches": 4030
+    },
+    {
+     "month": 201911,
+     "searches": 3025
+    },
+    {
+     "month": 201912,
+     "searches": 2887
+    },
+    {
+     "month": 202001,
+     "searches": 4423
+    },
+    {
+     "month": 202002,
+     "searches": 4729
+    },
+    {
+     "month": 202003,
+     "searches": 3731
+    },
+    {
+     "month": 202004,
+     "searches": 4829
+    },
+    {
+     "month": 202005,
+     "searches": 3695
+    },
+    {
+     "month": 202006,
+     "searches": 3927
+    },
+    {
+     "month": 202007,
+     "searches": 4790
+    },
+    {
+     "month": 202008,
+     "searches": 5611
+    },
+    {
+     "month": 202009,
+     "searches": 5919
+    },
+    {
+     "month": 202010,
+     "searches": 5263
+    },
+    {
+     "month": 202011,
+     "searches": 3739
+    },
+    {
+     "month": 202012,
+     "searches": 3689
+    },
+    {
+     "month": 202101,
+     "searches": 6240
+    },
+    {
+     "month": 202102,
+     "searches": 6846
+    },
+    {
+     "month": 202103,
+     "searches": 6212
+    },
+    {
+     "month": 202104,
+     "searches": 6530
+    },
+    {
+     "month": 202105,
+     "searches": 6800
+    },
+    {
+     "month": 202106,
+     "searches": 7457
+    },
+    {
+     "month": 202107,
+     "searches": 7648
+    },
+    {
+     "month": 202108,
+     "searches": 8047
+    },
+    {
+     "month": 202109,
+     "searches": 7686
+    },
+    {
+     "month": 202110,
+     "searches": 6699
+    },
+    {
+     "month": 202111,
+     "searches": 5324
+    },
+    {
+     "month": 202112,
+     "searches": 4829
+    },
+    {
+     "month": 202201,
+     "searches": 6937
+    },
+    {
+     "month": 202202,
+     "searches": 7332
+    },
+    {
+     "month": 202203,
+     "searches": 6630
+    },
+    {
+     "month": 202204,
+     "searches": 7200
+    },
+    {
+     "month": 202205,
+     "searches": 7371
+    },
+    {
+     "month": 202206,
+     "searches": 7423
+    },
+    {
+     "month": 202207,
+     "searches": 6920
+    },
+    {
+     "month": 202208,
+     "searches": 8019
+    },
+    {
+     "month": 202209,
+     "searches": 7723
+    },
+    {
+     "month": 202210,
+     "searches": 7082
+    },
+    {
+     "month": 202211,
+     "searches": 5892
+    },
+    {
+     "month": 202212,
+     "searches": 5337
+    },
+    {
+     "month": 202301,
+     "searches": 7869
+    },
+    {
+     "month": 202302,
+     "searches": 8629
+    },
+    {
+     "month": 202303,
+     "searches": 9402
+    },
+    {
+     "month": 202304,
+     "searches": 11781
+    },
+    {
+     "month": 202305,
+     "searches": 9946
+    },
+    {
+     "month": 202306,
+     "searches": 10845
+    },
+    {
+     "month": 202307,
+     "searches": 11857
+    },
+    {
+     "month": 202308,
+     "searches": 13723
+    },
+    {
+     "month": 202309,
+     "searches": 13075
+    },
+    {
+     "month": 202310,
+     "searches": 12052
+    },
+    {
+     "month": 202311,
+     "searches": 9192
+    },
+    {
+     "month": 202312,
+     "searches": 9438
+    },
+    {
+     "month": 202401,
+     "searches": 13228
+    },
+    {
+     "month": 202402,
+     "searches": 14952
+    },
+    {
+     "month": 202403,
+     "searches": 17594
+    },
+    {
+     "month": 202404,
+     "searches": 17703
+    },
+    {
+     "month": 202405,
+     "searches": 17957
+    },
+    {
+     "month": 202406,
+     "searches": 18182
+    },
+    {
+     "month": 202407,
+     "searches": 19252
+    },
+    {
+     "month": 202408,
+     "searches": 19541
+    },
+    {
+     "month": 202409,
+     "searches": 17950
+    },
+    {
+     "month": 202410,
+     "searches": 16480
+    },
+    {
+     "month": 202411,
+     "searches": 13153
+    },
+    {
+     "month": 202412,
+     "searches": 11785
+    },
+    {
+     "month": 202501,
+     "searches": 16194
+    },
+    {
+     "month": 202502,
+     "searches": 17377
+    },
+    {
+     "month": 202503,
+     "searches": 15442
+    },
+    {
+     "month": 202504,
+     "searches": 15756
+    },
+    {
+     "month": 202505,
+     "searches": 16663
+    },
+    {
+     "month": 202506,
+     "searches": 18304
+    },
+    {
+     "month": 202507,
+     "searches": 18116
+    },
+    {
+     "month": 202508,
+     "searches": 13284
+    },
+    {
+     "month": 202509,
+     "searches": 12766
+    },
+    {
+     "month": 202510,
+     "searches": 11757
+    },
+    {
+     "month": 202511,
+     "searches": 9516
+    },
+    {
+     "month": 202512,
+     "searches": 8092
+    },
+    {
+     "month": 202601,
+     "searches": 11338
+    },
+    {
+     "month": 202602,
+     "searches": 13070
+    },
+    {
+     "month": 202603,
+     "searches": 11312
+    },
+    {
+     "month": 202604,
+     "searches": 12084
+    },
+    {
+     "month": 202605,
+     "searches": 10019
+    },
+    {
+     "month": 202606,
+     "searches": 12381
+    },
+    {
+     "month": 202607,
+     "searches": 12195
+    },
+    {
+     "month": 202608,
+     "searches": 13809
+    },
+    {
+     "month": 202609,
+     "searches": 13784
+    },
+    {
+     "month": 202610,
+     "searches": 9363
+    },
+    {
+     "month": 202611,
+     "searches": 7204
+    }
+   ]
+  },
+  {
+   "keyword": "cat puzzle feeder",
+   "keywordCn": "猫咪拼图喂食器",
+   "keywordJp": "キャットパズルフィーダー",
+   "marketPeriod": "N",
+   "searches": 5473,
+   "trendList": [
+    {
+     "month": 201712,
+     "searches": 1181
+    },
+    {
+     "month": 201801,
+     "searches": 0
+    },
+    {
+     "month": 201802,
+     "searches": 0
+    },
+    {
+     "month": 201803,
+     "searches": 0
+    },
+    {
+     "month": 201804,
+     "searches": 0
+    },
+    {
+     "month": 201805,
+     "searches": 0
+    },
+    {
+     "month": 201806,
+     "searches": 0
+    },
+    {
+     "month": 201807,
+     "searches": 0
+    },
+    {
+     "month": 201808,
+     "searches": 0
+    },
+    {
+     "month": 201809,
+     "searches": 0
+    },
+    {
+     "month": 201810,
+     "searches": 1
+    },
+    {
+     "month": 201811,
+     "searches": 0
+    },
+    {
+     "month": 201812,
+     "searches": 0
+    },
+    {
+     "month": 201901,
+     "searches": 0
+    },
+    {
+     "month": 201902,
+     "searches": 0
+    },
+    {
+     "month": 201903,
+     "searches": 0
+    },
+    {
+     "month": 201904,
+     "searches": 0
+    },
+    {
+     "month": 201905,
+     "searches": 0
+    },
+    {
+     "month": 201906,
+     "searches": 0
+    },
+    {
+     "month": 201907,
+     "searches": 0
+    },
+    {
+     "month": 201908,
+     "searches": 0
+    },
+    {
+     "month": 201909,
+     "searches": 0
+    },
+    {
+     "month": 201910,
+     "searches": 938
+    },
+    {
+     "month": 201911,
+     "searches": 996
+    },
+    {
+     "month": 201912,
+     "searches": 858
+    },
+    {
+     "month": 202001,
+     "searches": 1523
+    },
+    {
+     "month": 202002,
+     "searches": 2943
+    },
+    {
+     "month": 202003,
+     "searches": 1700
+    },
+    {
+     "month": 202004,
+     "searches": 2587
+    },
+    {
+     "month": 202005,
+     "searches": 2470
+    },
+    {
+     "month": 202006,
+     "searches": 4625
+    },
+    {
+     "month": 202007,
+     "searches": 5084
+    },
+    {
+     "month": 202008,
+     "searches": 5576
+    },
+    {
+     "month": 202009,
+     "searches": 6094
+    },
+    {
+     "month": 202010,
+     "searches": 4488
+    },
+    {
+     "month": 202011,
+     "searches": 4760
+    },
+    {
+     "month": 202012,
+     "searches": 4916
+    },
+    {
+     "month": 202101,
+     "searches": 5120
+    },
+    {
+     "month": 202102,
+     "searches": 5403
+    },
+    {
+     "month": 202103,
+     "searches": 5915
+    },
+    {
+     "month": 202104,
+     "searches": 5363
+    },
+    {
+     "month": 202105,
+     "searches": 5754
+    },
+    {
+     "month": 202106,
+     "searches": 5532
+    },
+    {
+     "month": 202107,
+     "searches": 6204
+    },
+    {
+     "month": 202108,
+     "searches": 4739
+    },
+    {
+     "month": 202109,
+     "searches": 4465
+    },
+    {
+     "month": 202110,
+     "searches": 4634
+    },
+    {
+     "month": 202111,
+     "searches": 4522
+    },
+    {
+     "month": 202112,
+     "searches": 5116
+    },
+    {
+     "month": 202201,
+     "searches": 5793
+    },
+    {
+     "month": 202202,
+     "searches": 6327
+    },
+    {
+     "month": 202203,
+     "searches": 5832
+    },
+    {
+     "month": 202204,
+     "searches": 5350
+    },
+    {
+     "month": 202205,
+     "searches": 5146
+    },
+    {
+     "month": 202206,
+     "searches": 5444
+    },
+    {
+     "month": 202207,
+     "searches": 4866
+    },
+    {
+     "month": 202208,
+     "searches": 5969
+    },
+    {
+     "month": 202209,
+     "searches": 5611
+    },
+    {
+     "month": 202210,
+     "searches": 5228
+    },
+    {
+     "month": 202211,
+     "searches": 5123
+    },
+    {
+     "month": 202212,
+     "searches": 4619
+    },
+    {
+     "month": 202301,
+     "searches": 6947
+    },
+    {
+     "month": 202302,
+     "searches": 7641
+    },
+    {
+     "month": 202303,
+     "searches": 5235
+    },
+    {
+     "month": 202304,
+     "searches": 4844
+    },
+    {
+     "month": 202305,
+     "searches": 4596
+    },
+    {
+     "month": 202306,
+     "searches": 3965
+    },
+    {
+     "month": 202307,
+     "searches": 5169
+    },
+    {
+     "month": 202308,
+     "searches": 5583
+    },
+    {
+     "month": 202309,
+     "searches": 5287
+    },
+    {
+     "month": 202310,
+     "searches": 5253
+    },
+    {
+     "month": 202311,
+     "searches": 5967
+    },
+    {
+     "month": 202312,
+     "searches": 7044
+    },
+    {
+     "month": 202401,
+     "searches": 7475
+    },
+    {
+     "month": 202402,
+     "searches": 7516
+    },
+    {
+     "month": 202403,
+     "searches": 6793
+    },
+    {
+     "month": 202404,
+     "searches": 6277
+    },
+    {
+     "month": 202405,
+     "searches": 4577
+    },
+    {
+     "month": 202406,
+     "searches": 4183
+    },
+    {
+     "month": 202407,
+     "searches": 4765
+    },
+    {
+     "month": 202408,
+     "searches": 4822
+    },
+    {
+     "month": 202409,
+     "searches": 4450
+    },
+    {
+     "month": 202410,
+     "searches": 4949
+    },
+    {
+     "month": 202411,
+     "searches": 4245
+    },
+    {
+     "month": 202412,
+     "searches": 4554
+    },
+    {
+     "month": 202501,
+     "searches": 6094
+    },
+    {
+     "month": 202502,
+     "searches": 6199
+    },
+    {
+     "month": 202503,
+     "searches": 5185
+    },
+    {
+     "month": 202504,
+     "searches": 4637
+    },
+    {
+     "month": 202505,
+     "searches": 4809
+    },
+    {
+     "month": 202506,
+     "searches": 4969
+    },
+    {
+     "month": 202507,
+     "searches": 5519
+    },
+    {
+     "month": 202508,
+     "searches": 3868
+    },
+    {
+     "month": 202509,
+     "searches": 4467
+    },
+    {
+     "month": 202510,
+     "searches": 4598
+    },
+    {
+     "month": 202511,
+     "searches": 4598
+    },
+    {
+     "month": 202512,
+     "searches": 5219
+    },
+    {
+     "month": 202601,
+     "searches": 6905
+    },
+    {
+     "month": 202602,
+     "searches": 6607
+    },
+    {
+     "month": 202603,
+     "searches": 5721
+    },
+    {
+     "month": 202604,
+     "searches": 5188
+    },
+    {
+     "month": 202605,
+     "searches": 4061
+    },
+    {
+     "month": 202606,
+     "searches": 3586
+    },
+    {
+     "month": 202607,
+     "searches": 3842
+    },
+    {
+     "month": 202608,
+     "searches": 4854
+    },
+    {
+     "month": 202609,
+     "searches": 5037
+    },
+    {
+     "month": 202610,
+     "searches": 5693
+    },
+    {
+     "month": 202611,
+     "searches": 5473
+    }
+   ]
+  }
+ ],
+ "top_products": [
+  {
+   "asin": "B08MF672HL",
+   "avgPrice": 16.65,
+   "highlight": "Antiseptic Soothing Purifying & Hydrating Pet Wipes for Cats And Dogs, Formulated by Veterinary Dermatologists, 30 Pads",
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/61NMOl3wDfL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 1,
+   "rating": 4.5,
+   "revenue": 49217.19921875,
+   "revenueShare": 0.3829,
+   "reviews": 2919,
+   "sales": 3466,
+   "salesShare": 0.3737,
+   "title": "DOUXO S3 PYO Pads, Antibacterial & Anti-Yeast Dog And Cat Wipes"
+  },
+  {
+   "asin": "B000NE2UH4",
+   "avgPrice": 11.73,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/81JaQ8ND7ZL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 2,
+   "rating": 3.7,
+   "revenue": 17078.880859375,
+   "revenueShare": 0.1329,
+   "reviews": 18290,
+   "sales": 1456,
+   "salesShare": 0.157,
+   "title": "Dog Rocks - Urine Patch Preventer (200g) / Natural Dog Urine Neutraliser for Water Bowls, Grass Repair, Urine Burn Patch Repair"
+  },
+  {
+   "asin": "B00LRKJV1Q",
+   "avgPrice": 11.78,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/51Z80u4uc0L._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 3,
+   "rating": 3.9,
+   "revenue": 9428.33984375,
+   "revenueShare": 0.0733,
+   "reviews": 1403,
+   "sales": 822,
+   "salesShare": 0.0886,
+   "title": "Grannick's Bitter Apple Liquid 1, 8 oz Chewing Deterrent Spray, Anti Chew Behavior Training Aid for Dogs and Cats; Stops Destructive Chewing Licking of Bandages, Paws, Shoes, Fur, Doors and Furniture"
+  },
+  {
+   "asin": "B085VNJ2Z7",
+   "avgPrice": 22.9,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/51u98g3DwHL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 4,
+   "rating": 4.8,
+   "revenue": 14953.7001953125,
+   "revenueShare": 0.1163,
+   "reviews": 628,
+   "sales": 653,
+   "salesShare": 0.0704,
+   "title": "Hibiwash Health Care, 500 Millilitres - 2 Pack"
+  },
+  {
+   "asin": "B00357M8S2",
+   "avgPrice": 7.9,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/71ujQJAHvFL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 5,
+   "rating": 4.1,
+   "revenue": 3147.659912109375,
+   "revenueShare": 0.0245,
+   "reviews": 9727,
+   "sales": 603,
+   "salesShare": 0.065,
+   "title": "Catit Cat Treat Ball, Cat Treat Dispenser Toy for Indoor Cats, Blue"
+  },
+  {
+   "asin": "B0B5TFZRR2",
+   "avgPrice": 9.99,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/61vli7WxZvL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 6,
+   "rating": 4.4,
+   "revenue": 5424.56982421875,
+   "revenueShare": 0.0422,
+   "reviews": 9232,
+   "sales": 543,
+   "salesShare": 0.0586,
+   "title": "LINTPLUS Deep Cleaner Pro Multi-Fabric Pet Hair Remover - Edge & Carpet Rake Scraper for Rugs, Couch & Pet Towers - Easy to Use!"
+  },
+  {
+   "asin": "B01LYHW0TB",
+   "avgPrice": 9.99,
+   "highlight": "Tests 10 Urine Parameters, 50 Test Strips, For Dogs & Cats, Results In 60-120 Seconds, Colour Chart Included",
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/81T9Ce-6nSL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 7,
+   "rating": 4.5,
+   "revenue": 3516.47998046875,
+   "revenueShare": 0.0274,
+   "reviews": 915,
+   "sales": 352,
+   "salesShare": 0.038,
+   "title": "One Step Pet Urine Test Strips - 10 Parameter Tests for Dogs & Cats"
+  },
+  {
+   "asin": "B001FXUNH6",
+   "avgPrice": 12.6,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/51KPAK31iTL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 8,
+   "rating": 4.3,
+   "revenue": 2176.010009765625,
+   "revenueShare": 0.0169,
+   "reviews": 103,
+   "sales": 167,
+   "salesShare": 0.018,
+   "title": "Epi-soothe shampoo for dogs and cats"
+  },
+  {
+   "asin": "B0F4RQYKFS",
+   "avgPrice": 10.99,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/71LNnN95y1L._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 9,
+   "rating": 4.4,
+   "revenue": 1494.6400146484375,
+   "revenueShare": 0.0116,
+   "reviews": 299,
+   "sales": 136,
+   "salesShare": 0.0147,
+   "title": "Set of 4 Dog Buttons for Communication, Voice Recordable Buttons for Classroom, Dog Training Talking Buttons Starter Set, Pet Easy Speaking Buttons Tools"
+  },
+  {
+   "asin": "B0CM3S5NJJ",
+   "avgPrice": 19.99,
+   "highlight": "Easy Home Use, 250g Air Drying Clay, Wooden Roller & Glue Included, 2-3 Imprints, by Oh So Precious",
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/81k+E+3+N4L._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 10,
+   "rating": 4.4,
+   "revenue": 2556.159912109375,
+   "revenueShare": 0.0199,
+   "reviews": 57,
+   "sales": 128,
+   "salesShare": 0.0138,
+   "title": "Paw Print Clay Mould & Photo Frame Kit for Dog or Cat Pet Memorial Keepsake"
+  },
+  {
+   "asin": "B07BYJDZ3D",
+   "avgPrice": 18.95,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/51cXsyoqZZL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 11,
+   "rating": 4.8,
+   "revenue": 2217.14990234375,
+   "revenueShare": 0.0172,
+   "reviews": 370,
+   "sales": 117,
+   "salesShare": 0.0126,
+   "title": "Hibiwash Health Care, 500 ml (Pack-2)"
+  },
+  {
+   "asin": "B0058LTRDM",
+   "avgPrice": 13.95,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/71cZo14R3YL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 12,
+   "rating": 4.5,
+   "revenue": 1436.8499755859375,
+   "revenueShare": 0.0112,
+   "reviews": 4584,
+   "sales": 103,
+   "salesShare": 0.0111,
+   "title": "SmartPetLove 6-Pack of Heat Packs for Pets"
+  },
+  {
+   "asin": "B00WFP7L14",
+   "avgPrice": 47.99,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/81rTXvqL7ZL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 13,
+   "rating": 4.7,
+   "revenue": 3994.199951171875,
+   "revenueShare": 0.0311,
+   "reviews": 154,
+   "sales": 84,
+   "salesShare": 0.0091,
+   "title": "Halo Pet Microchip Reader Scanner, Pink"
+  },
+  {
+   "asin": "B004GH8WEY",
+   "avgPrice": 5.4,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/91m7o+tMjxL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 14,
+   "rating": 4.2,
+   "revenue": 365.3999938964844,
+   "revenueShare": 0.0028,
+   "reviews": 242,
+   "sales": 70,
+   "salesShare": 0.0075,
+   "title": "Starmark Everlasting Dog Treat Chicken, Small"
+  },
+  {
+   "asin": "B0BFX7WTS6",
+   "avgPrice": 12.49,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/71IeOyG9oRL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 15,
+   "rating": 3.8,
+   "revenue": 836.8300170898438,
+   "revenueShare": 0.0065,
+   "reviews": 704,
+   "sales": 67,
+   "salesShare": 0.0072,
+   "title": "Fairy Tails' Pet Pebbles - Mineral Rocks for Dog Water Bowls, Dog Urine Neutralizer Rocks for Lawn Burns, Patch Repair/Preventer Stones & Dog Wee Neutraliser for Grass - Stones for Dogs Water Bowl"
+  },
+  {
+   "asin": "B08H2CYDW9",
+   "avgPrice": 15.99,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/51SnbDPDffL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 16,
+   "rating": 4.1,
+   "revenue": 880.8699951171875,
+   "revenueShare": 0.0069,
+   "reviews": 651,
+   "sales": 59,
+   "salesShare": 0.0064,
+   "title": "Digital Pet Scale, Pet Weight Scale Mini Food Weight Scale with LCD Display, 4 Weighting Modes(oz/ml/lb/g) for Pets and Kitchen Measuring Small Cats, Dogs, Food, Capacity up to 10kg/22lb"
+  },
+  {
+   "asin": "B0CL3JLYVN",
+   "avgPrice": 6.3,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/81cUYT1rLTL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 17,
+   "rating": 5.0,
+   "revenue": 340.20001220703125,
+   "revenueShare": 0.0026,
+   "reviews": 5,
+   "sales": 54,
+   "salesShare": 0.0058,
+   "title": "Poppy Themed Slide on Dog Collar Bandana (S-M)"
+  },
+  {
+   "asin": "B003EGFY62",
+   "avgPrice": 54.69,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/614R1u+jjLL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 18,
+   "rating": 3.9,
+   "revenue": 2146.56005859375,
+   "revenueShare": 0.0167,
+   "reviews": 23,
+   "sales": 39,
+   "salesShare": 0.0042,
+   "title": "Winalot Winalot Shapes 15kg"
+  },
+  {
+   "asin": "B003XLGF48",
+   "avgPrice": 7.02,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/71MyJxTcFpL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 19,
+   "rating": 4.2,
+   "revenue": 259.739990234375,
+   "revenueShare": 0.002,
+   "reviews": 550,
+   "sales": 37,
+   "salesShare": 0.004,
+   "title": "Denes Nux vomica 30c, 15ml"
+  },
+  {
+   "asin": "B0BJ9G1VTR",
+   "avgPrice": 6.8,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/81t0RqO0n7L._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 20,
+   "rating": 4.3,
+   "revenue": 231.1999969482422,
+   "revenueShare": 0.0018,
+   "reviews": 7,
+   "sales": 34,
+   "salesShare": 0.0037,
+   "title": "Purple Poppy Themed Slide on Dog Collar Bandana (S-M)"
+  }
+ ],
+ "enrich": {
+  "enriched_at": "2026-12-09T15:02:23",
+  "official": {
+   "returnRatio": 0.8986,
+   "avgReturnRatio": 1.5437,
+   "searchToPurchaseRatio": 9.80785,
+   "avgSearchToPurchaseRatio": 4.633,
+   "asinCount": 4798,
+   "topKeywords": [
+    {
+     "kw": "dog lights for night walking",
+     "sv": 82835
+    },
+    {
+     "kw": "hibiscrub",
+     "sv": 71657
+    },
+    {
+     "kw": "carpet scraper",
+     "sv": 59026
+    },
+    {
+     "kw": "hibiwash",
+     "sv": 22665
+    },
+    {
+     "kw": "dog rocks",
+     "sv": 10608
+    },
+    {
+     "kw": "douxo s3 pyo pads",
+     "sv": 8741
+    },
+    {
+     "kw": "douxo",
+     "sv": 7840
+    },
+    {
+     "kw": "dog rocks for water bowls",
+     "sv": 7085
+    },
+    {
+     "kw": "bitter apple dog spray",
+     "sv": 4402
+    },
+    {
+     "kw": "grannicks bitter apple spray for dogs",
+     "sv": 1337
+    }
+   ],
+   "weeklyTrend": [
+    {
+     "date": "2026-10-26",
+     "glanceViews": 10275,
+     "unitSold": 2583
+    },
+    {
+     "date": "2026-11-02",
+     "glanceViews": 10747,
+     "unitSold": 3073
+    },
+    {
+     "date": "2026-11-09",
+     "glanceViews": 11234,
+     "unitSold": 2827
+    },
+    {
+     "date": "2026-11-16",
+     "glanceViews": 11008,
+     "unitSold": 2438
+    }
+   ],
+   "dataStatus": "OK"
+  },
+  "structure": {
+   "note": "三方样本口径，items[0]近似匹配",
+   "newSalesRatio": 0.0,
+   "newRatio": 0.0,
+   "newCount": 0,
+   "newAvgSales": 0,
+   "top3SellerCrn": 0.9385,
+   "top10SellerCrn": 0.9906,
+   "totalSales": 501909,
+   "totalProducts": 5845,
+   "avgPrice": 23.95,
+   "avgBsr": 643
+  }
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "site": "UK",
+ "category": "Tech",
+ "query": "computer accessories",
+ "fetched_at": "2026-12-09T11:22:10",
+ "total_nodes": 2,
+ "picked": {
+  "categoryId": "340831031:428654031",
+  "name": "Computers & Accessories:Accessories"
+ },
+ "nodes": [
+  {
+   "categoryId": "319539011:26165310031:26165409031",
+   "name": "Supporters' Gear:Electronics:Computer Accessories",
+   "nodePath": [
+    "Supporters' Gear:Electronics:Computer Accessories"
+   ],
+   "productCount": 4
+  },
+  {
+   "categoryId": "318949011:319539011:26165310031:26165409031",
+   "name": "Sports & Outdoors:Supporters' Gear:Electronics:Computer Accessories",
+   "nodePath": [
+    "Sports & Outdoors:Supporters' Gear:Electronics:Computer Accessories"
+   ],
+   "productCount": 2
+  }
+ ],
+ "picked_by": "manual-2026-12-09"
+}

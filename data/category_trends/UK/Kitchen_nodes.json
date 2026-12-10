@@ -1,0 +1,497 @@
+{
+ "site": "UK",
+ "category": "Kitchen",
+ "query": "kitchen",
+ "fetched_at": "2026-12-09T11:19:47",
+ "total_nodes": 100,
+ "picked": {
+  "categoryId": "11052681:392546011",
+  "name": "Home & Kitchen:Cooking & Dining",
+  "nodePath": [
+   "Home & Kitchen:Cooking & Dining"
+  ],
+  "productCount": 152926
+ },
+ "nodes": [
+  {
+   "categoryId": "11052681",
+   "name": "Home & Kitchen",
+   "nodePath": [
+    "Home & Kitchen"
+   ],
+   "productCount": 569260
+  },
+  {
+   "categoryId": "11052681:392546011",
+   "name": "Home & Kitchen:Cooking & Dining",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining"
+   ],
+   "productCount": 152926
+  },
+  {
+   "categoryId": "11052681:376320011",
+   "name": "Home & Kitchen:Home Accessories",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories"
+   ],
+   "productCount": 136940
+  },
+  {
+   "categoryId": "11052681:3063457031",
+   "name": "Home & Kitchen:Arts & Crafts",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts"
+   ],
+   "productCount": 130531
+  },
+  {
+   "categoryId": "11052681:392546011:3147491",
+   "name": "Home & Kitchen:Cooking & Dining:Kitchen Tools & Gadgets",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Kitchen Tools & Gadgets"
+   ],
+   "productCount": 41393
+  },
+  {
+   "categoryId": "11052681:392546011:10707781",
+   "name": "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation"
+   ],
+   "productCount": 39065
+  },
+  {
+   "categoryId": "11052681:376320011:3028681031",
+   "name": "Home & Kitchen:Home Accessories:Seasonal Décor",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Seasonal Décor"
+   ],
+   "productCount": 35552
+  },
+  {
+   "categoryId": "11052681:392546011:10708551",
+   "name": "Home & Kitchen:Cooking & Dining:Tableware",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Tableware"
+   ],
+   "productCount": 33680
+  },
+  {
+   "categoryId": "11052681:3313444031",
+   "name": "Home & Kitchen:Storage & Organisation",
+   "nodePath": [
+    "Home & Kitchen:Storage & Organisation"
+   ],
+   "productCount": 32157
+  },
+  {
+   "categoryId": "11052681:391784011",
+   "name": "Home & Kitchen:Kitchen & Home Appliances",
+   "nodePath": [
+    "Home & Kitchen:Kitchen & Home Appliances"
+   ],
+   "productCount": 31835
+  },
+  {
+   "categoryId": "11052681:10745681",
+   "name": "Home & Kitchen:Furniture",
+   "nodePath": [
+    "Home & Kitchen:Furniture"
+   ],
+   "productCount": 31744
+  },
+  {
+   "categoryId": "11052681:376320011:3028681031:3028683031",
+   "name": "Home & Kitchen:Home Accessories:Seasonal Décor:Christmas",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Seasonal Décor:Christmas"
+   ],
+   "productCount": 27648
+  },
+  {
+   "categoryId": "11052681:376320011:3028615031",
+   "name": "Home & Kitchen:Home Accessories:Decorative Accessories",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Decorative Accessories"
+   ],
+   "productCount": 26804
+  },
+  {
+   "categoryId": "11052681:11716391",
+   "name": "Home & Kitchen:Home Textiles",
+   "nodePath": [
+    "Home & Kitchen:Home Textiles"
+   ],
+   "productCount": 25562
+  },
+  {
+   "categoryId": "11052681:3063457031:3063845031",
+   "name": "Home & Kitchen:Arts & Crafts:Sewing",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Sewing"
+   ],
+   "productCount": 24692
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies"
+   ],
+   "productCount": 23986
+  },
+  {
+   "categoryId": "11052681:66538820031",
+   "name": "Home & Kitchen:Bathroom",
+   "nodePath": [
+    "Home & Kitchen:Bathroom"
+   ],
+   "productCount": 21125
+  },
+  {
+   "categoryId": "11052681:392546011:10708921",
+   "name": "Home & Kitchen:Cooking & Dining:Bakeware",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Bakeware"
+   ],
+   "productCount": 17479
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories"
+   ],
+   "productCount": 17096
+  },
+  {
+   "categoryId": "11052681:3063457031:3063458031",
+   "name": "Home & Kitchen:Arts & Crafts:Art & Craft Supplies",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Art & Craft Supplies"
+   ],
+   "productCount": 16264
+  },
+  {
+   "categoryId": "11052681:392546011:10707781:3313539031",
+   "name": "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Food Storage",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Food Storage"
+   ],
+   "productCount": 15432
+  },
+  {
+   "categoryId": "11052681:3063457031:3063559031",
+   "name": "Home & Kitchen:Arts & Crafts:Beading & Jewellery-Making",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Beading & Jewellery-Making"
+   ],
+   "productCount": 15113
+  },
+  {
+   "categoryId": "11052681:392546011:10708551:3149369031",
+   "name": "Home & Kitchen:Cooking & Dining:Tableware:Dishware & Serving Pieces",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Tableware:Dishware & Serving Pieces"
+   ],
+   "productCount": 14447
+  },
+  {
+   "categoryId": "11052681:11716391:3229376031",
+   "name": "Home & Kitchen:Home Textiles:Bedding",
+   "nodePath": [
+    "Home & Kitchen:Home Textiles:Bedding"
+   ],
+   "productCount": 13779
+  },
+  {
+   "categoryId": "11052681:376320011:3028508031",
+   "name": "Home & Kitchen:Home Accessories:Artificial Flora",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Artificial Flora"
+   ],
+   "productCount": 13528
+  },
+  {
+   "categoryId": "11052681:392546011:3147491:3187060031",
+   "name": "Home & Kitchen:Cooking & Dining:Kitchen Tools & Gadgets:Barware",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Kitchen Tools & Gadgets:Barware"
+   ],
+   "productCount": 12871
+  },
+  {
+   "categoryId": "11052681:392546011:10708921:3000330031",
+   "name": "Home & Kitchen:Cooking & Dining:Bakeware:Baking Tools & Accessories",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Bakeware:Baking Tools & Accessories"
+   ],
+   "productCount": 12601
+  },
+  {
+   "categoryId": "11052681:391784011:3147441",
+   "name": "Home & Kitchen:Kitchen & Home Appliances:Small Kitchen Appliances",
+   "nodePath": [
+    "Home & Kitchen:Kitchen & Home Appliances:Small Kitchen Appliances"
+   ],
+   "productCount": 12183
+  },
+  {
+   "categoryId": "11052681:3063457031:27345384031:27345385031",
+   "name": "Home & Kitchen:Arts & Crafts:Party Supplies:Decorations",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Party Supplies:Decorations"
+   ],
+   "productCount": 11353
+  },
+  {
+   "categoryId": "11052681:3313444031:3313455031",
+   "name": "Home & Kitchen:Storage & Organisation:Clothing & Wardrobe Storage",
+   "nodePath": [
+    "Home & Kitchen:Storage & Organisation:Clothing & Wardrobe Storage"
+   ],
+   "productCount": 11154
+  },
+  {
+   "categoryId": "11052681:3063457031:3063845031:3063894031",
+   "name": "Home & Kitchen:Arts & Crafts:Sewing:Trim & Embellishments",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Sewing:Trim & Embellishments"
+   ],
+   "productCount": 10914
+  },
+  {
+   "categoryId": "11052681:392546011:10706881",
+   "name": "Home & Kitchen:Cooking & Dining:Coffee, Tea & Espresso",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Coffee, Tea & Espresso"
+   ],
+   "productCount": 10795
+  },
+  {
+   "categoryId": "11052681:392546011:10708551:3149440031",
+   "name": "Home & Kitchen:Cooking & Dining:Tableware:Glassware",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Tableware:Glassware"
+   ],
+   "productCount": 10058
+  },
+  {
+   "categoryId": "11052681:11716391:3229437031",
+   "name": "Home & Kitchen:Home Textiles:Kitchen Linen",
+   "nodePath": [
+    "Home & Kitchen:Home Textiles:Kitchen Linen"
+   ],
+   "productCount": 9937
+  },
+  {
+   "categoryId": "11052681:3063457031:213888031",
+   "name": "Home & Kitchen:Arts & Crafts:Scrapbooking & Stamping",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Scrapbooking & Stamping"
+   ],
+   "productCount": 9599
+  },
+  {
+   "categoryId": "11052681:392546011:10707781:3313562031",
+   "name": "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Racks & Holders",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Kitchen Storage & Organisation:Racks & Holders"
+   ],
+   "productCount": 9480
+  },
+  {
+   "categoryId": "11052681:391784011:3593776031",
+   "name": "Home & Kitchen:Kitchen & Home Appliances:Heating, Cooling & Air Quality",
+   "nodePath": [
+    "Home & Kitchen:Kitchen & Home Appliances:Heating, Cooling & Air Quality"
+   ],
+   "productCount": 9445
+  },
+  {
+   "categoryId": "11052681:10745681:2850889031",
+   "name": "Home & Kitchen:Furniture:Home Office Furniture",
+   "nodePath": [
+    "Home & Kitchen:Furniture:Home Office Furniture"
+   ],
+   "productCount": 9105
+  },
+  {
+   "categoryId": "79903031:1938722031",
+   "name": "DIY & Tools:Kitchen & Bath Fixtures",
+   "nodePath": [
+    "DIY & Tools:Kitchen & Bath Fixtures"
+   ],
+   "productCount": 8318
+  },
+  {
+   "categoryId": "11052681:376320011:3028681031:3028683031:3028692031",
+   "name": "Home & Kitchen:Home Accessories:Seasonal Décor:Christmas:Novelty Decorations",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Seasonal Décor:Christmas:Novelty Decorations"
+   ],
+   "productCount": 7700
+  },
+  {
+   "categoryId": "11052681:376320011:3028508031:3028509031",
+   "name": "Home & Kitchen:Home Accessories:Artificial Flora:Artificial Flowers",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Artificial Flora:Artificial Flowers"
+   ],
+   "productCount": 7633
+  },
+  {
+   "categoryId": "11052681:391784011:3147711",
+   "name": "Home & Kitchen:Kitchen & Home Appliances:Vacuums & Floor Care",
+   "nodePath": [
+    "Home & Kitchen:Kitchen & Home Appliances:Vacuums & Floor Care"
+   ],
+   "productCount": 7613
+  },
+  {
+   "categoryId": "11052681:376320011:3028635031",
+   "name": "Home & Kitchen:Home Accessories:Signs & Plaques",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Signs & Plaques"
+   ],
+   "productCount": 7209
+  },
+  {
+   "categoryId": "11052681:3063457031:3063845031:3063850031",
+   "name": "Home & Kitchen:Arts & Crafts:Sewing:Haberdashery",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Sewing:Haberdashery"
+   ],
+   "productCount": 7204
+  },
+  {
+   "categoryId": "11052681:376320011:3028522031",
+   "name": "Home & Kitchen:Home Accessories:Candles & Holders",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Candles & Holders"
+   ],
+   "productCount": 7134
+  },
+  {
+   "categoryId": "11052681:392546011:10708551:3149369031:3149398031",
+   "name": "Home & Kitchen:Cooking & Dining:Tableware:Dishware & Serving Pieces:Plates & Serving Dishes",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Tableware:Dishware & Serving Pieces:Plates & Serving Dishes"
+   ],
+   "productCount": 7094
+  },
+  {
+   "categoryId": "11052681:10745681:2850899031",
+   "name": "Home & Kitchen:Furniture:Living Room Furniture",
+   "nodePath": [
+    "Home & Kitchen:Furniture:Living Room Furniture"
+   ],
+   "productCount": 7045
+  },
+  {
+   "categoryId": "11052681:66538820031:66538821031:66538824031",
+   "name": "Home & Kitchen:Bathroom:Bathroom Accessories:Holders & Dispensers",
+   "nodePath": [
+    "Home & Kitchen:Bathroom:Bathroom Accessories:Holders & Dispensers"
+   ],
+   "productCount": 6954
+  },
+  {
+   "categoryId": "11052681:392546011:3147471",
+   "name": "Home & Kitchen:Cooking & Dining:Cookware",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Cookware"
+   ],
+   "productCount": 6521
+  },
+  {
+   "categoryId": "11052681:3313444031:3313445031",
+   "name": "Home & Kitchen:Storage & Organisation:Baskets & Bins",
+   "nodePath": [
+    "Home & Kitchen:Storage & Organisation:Baskets & Bins"
+   ],
+   "productCount": 6387
+  },
+  {
+   "categoryId": "11052681:376320011:26287610031",
+   "name": "Home & Kitchen:Home Accessories:Photo Albums, Frames & Accessories",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Photo Albums, Frames & Accessories"
+   ],
+   "productCount": 6313
+  },
+  {
+   "categoryId": "79903031:1938722031:1938723031",
+   "name": "DIY & Tools:Kitchen & Bath Fixtures:Bathroom Fixtures",
+   "nodePath": [
+    "DIY & Tools:Kitchen & Bath Fixtures:Bathroom Fixtures"
+   ],
+   "productCount": 6216
+  },
+  {
+   "categoryId": "11052681:3063457031:28188703031",
+   "name": "Home & Kitchen:Arts & Crafts:Paper & Paper Crafts",
+   "nodePath": [
+    "Home & Kitchen:Arts & Crafts:Paper & Paper Crafts"
+   ],
+   "productCount": 6135
+  },
+  {
+   "categoryId": "11052681:376320011:3028681031:3028706031",
+   "name": "Home & Kitchen:Home Accessories:Seasonal Décor:Halloween",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Seasonal Décor:Halloween"
+   ],
+   "productCount": 6120
+  },
+  {
+   "categoryId": "11052681:376320011:3028681031:3028683031:3028694031",
+   "name": "Home & Kitchen:Home Accessories:Seasonal Décor:Christmas:Tree Decorations",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Seasonal Décor:Christmas:Tree Decorations"
+   ],
+   "productCount": 6038
+  },
+  {
+   "categoryId": "11052681:376320011:3028615031:3028634031",
+   "name": "Home & Kitchen:Home Accessories:Decorative Accessories:Hanging Ornaments",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Decorative Accessories:Hanging Ornaments"
+   ],
+   "productCount": 5979
+  },
+  {
+   "categoryId": "11052681:392546011:10708551:3149291031",
+   "name": "Home & Kitchen:Cooking & Dining:Tableware:Cutlery",
+   "nodePath": [
+    "Home & Kitchen:Cooking & Dining:Tableware:Cutlery"
+   ],
+   "productCount": 5632
+  },
+  {
+   "categoryId": "11052681:376320011:30754514031",
+   "name": "Home & Kitchen:Home Accessories:Cushions & Accessories",
+   "nodePath": [
+    "Home & Kitchen:Home Accessories:Cushions & Accessories"
+   ],
+   "productCount": 5615
+  },
+  {
+   "categoryId": "11052681:11716391:3229376031:3229379031",
+   "name": "Home & Kitchen:Home Textiles:Bedding:Blankets, Throws & Patchwork Quilts",
+   "nodePath": [
+    "Home & Kitchen:Home Textiles:Bedding:Blankets, Throws & Patchwork Quilts"
+   ],
+   "productCount": 5416
+  },
+  {
+   "categoryId": "11052681:3313444031:3313504031",
+   "name": "Home & Kitchen:Storage & Organisation:Laundry & Cleaning",
+   "nodePath": [
+    "Home & Kitchen:Storage & Organisation:Laundry & Cleaning"
+   ],
+   "productCount": 5386
+  }
+ ]
+}

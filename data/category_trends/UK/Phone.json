@@ -1,0 +1,48 @@
+{
+ "site": "UK",
+ "category": "Phone",
+ "categoryId": "10293739031:10293776031",
+ "nodeName": "Electronics Accessories:Mobile Phone Accessories",
+ "fetched_at": "2026-12-09T11:46:27",
+ "keyword_pool": {
+  "items": [],
+  "total": null,
+  "hasNext": false
+ },
+ "trendList": [],
+ "top_products": [],
+ "enrich": {
+  "enriched_at": "2026-12-09T15:03:07",
+  "official": {
+   "returnRatio": 0.0,
+   "avgReturnRatio": 1.8595,
+   "searchToPurchaseRatio": 2.10798,
+   "avgSearchToPurchaseRatio": 3.413,
+   "asinCount": 132,
+   "topKeywords": [],
+   "weeklyTrend": [
+    {
+     "date": "2025-04-21",
+     "glanceViews": 23,
+     "unitSold": 2
+    },
+    {
+     "date": "2025-04-28",
+     "glanceViews": 38,
+     "unitSold": 6
+    },
+    {
+     "date": "2025-05-05",
+     "glanceViews": 67,
+     "unitSold": 2
+    },
+    {
+     "date": "2025-05-12",
+     "glanceViews": 34,
+     "unitSold": null
+    }
+   ],
+   "dataStatus": "OK"
+  }
+ }
+}
