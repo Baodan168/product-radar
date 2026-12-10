@@ -1,0 +1,2302 @@
+{
+  "scan_date": "2026-12-10",
+  "scan_time": "08:16",
+  "scan_ts": "2026-12-10_0816",
+  "stats": {
+    "total_scanned": 358,
+    "passed_filter": 16,
+    "rejected": 337,
+    "channels": {
+      "hotukdeals": 10,
+      "temu_trending": 10,
+      "keyword_search": 16,
+      "multi_source": 13,
+      "youtube_review": 10,
+      "etsy_trending": 10,
+      "tiktok_verified": 10,
+      "google_trends": 6,
+      "event_product": 3
+    },
+    "detail_reject": {
+      "重量超标": 6
+    },
+    "theme_trimmed": [
+      {
+        "asin": "B0BKPZ58HT",
+        "name": "6 Pcs Chinese Japanese Paper Ball Lanterns，Cherry Blossom Lanterns Plum Blossom Lanterns Decorations for Shade Chinese O"
+      },
+      {
+        "asin": "B079KGQPXM",
+        "name": "Caprilite A Pair of 8\" 20cm Red Chinese New Year Lanterns Decorations Set of 2 Fu Good Luck Fabric Decor"
+      },
+      {
+        "asin": "B0834XQGLW",
+        "name": "FEPITO 2027 Chinese New Year Decorations Happy Chinese New Year Banner Year of Goat Party Banner with China Red Lanterns"
+      },
+      {
+        "asin": "B09WD78J38",
+        "name": "Sponsored Ad – ZEAYEA Jute Twine, 16 Rolls 2mm Multi Colour Craft String for DIY Crafts | Gift Wrapping, 3 Ply Natural T"
+      },
+      {
+        "asin": "B0F2M7F5T7",
+        "name": "ERGAOBOY 2Pcs Euro 3/8\" BSP Female Industrial Air Coupler and Plug Kit | Push-to-connect sleeve, internal spring check v"
+      }
+    ],
+    "trend_categories": {
+      "pets": 100,
+      "phone": 100,
+      "seasonal": 100,
+      "lighting": 98,
+      "garden": 97,
+      "kitchen": 95
+    },
+    "supply_demand": {
+      "kitchen": {
+        "ratio": 8.7,
+        "demand": 95,
+        "supply": 58627,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "lighting": {
+        "ratio": 8.4,
+        "demand": 98,
+        "supply": 117852,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "sports": {
+        "ratio": 5.5,
+        "demand": 69,
+        "supply": 258097,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "kitchen_gadgets": {
+        "ratio": 2.2,
+        "demand": 24,
+        "supply": 58627,
+        "label": "⚖️ 平衡",
+        "level": "balanced"
+      },
+      "garden": {
+        "ratio": 0,
+        "demand": 97,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "bathroom": {
+        "ratio": 0,
+        "demand": 65,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "cleaning": {
+        "ratio": 0,
+        "demand": 62,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "car": {
+        "ratio": 0,
+        "demand": 62,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      }
+    },
+    "divergences": {
+      "kitchen": {
+        "current_heat": 99,
+        "previous_heat": 96,
+        "heat_change_pct": 3.1,
+        "direction": "stable",
+        "dates": [
+          "2026-12-09_0851",
+          "2026-12-09_1710"
+        ]
+      },
+      "garden": {
+        "current_heat": 99,
+        "previous_heat": 97,
+        "heat_change_pct": 2.1,
+        "direction": "stable",
+        "dates": [
+          "2026-12-09_0851",
+          "2026-12-09_1710"
+        ]
+      },
+      "bathroom": {
+        "current_heat": 71,
+        "previous_heat": 66,
+        "heat_change_pct": 7.6,
+        "direction": "stable",
+        "dates": [
+          "2026-12-09_0851",
+          "2026-12-09_1710"
+        ]
+      },
+      "cleaning": {
+        "current_heat": 63,
+        "previous_heat": 64,
+        "heat_change_pct": -1.6,
+        "direction": "stable",
+        "dates": [
+          "2026-12-09_0851",
+          "2026-12-09_1710"
+        ]
+      },
+      "car": {
+        "current_heat": 61,
+        "previous_heat": 60,
+        "heat_change_pct": 1.7,
+        "direction": "stable",
+        "dates": [
+          "2026-12-09_0851",
+          "2026-12-09_1710"
+        ]
+      },
+      "office": {
+        "current_heat": 98,
+        "previous_heat": 97,
+        "heat_change_pct": 1.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-09_0851",
+          "2026-12-09_1710"
+        ]
+      },
+      "storage": {
+        "current_heat": 75,
+        "previous_heat": 82,
+        "heat_change_pct": -8.5,
+        "direction": "stable",
+        "dates": [
+          "2026-12-09_0851",
+          "2026-12-09_1710"
+        ]
+      },
+      "lighting": {
+        "current_heat": 92,
+        "previous_heat": 92,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-09_0851",
+          "2026-12-09_1710"
+        ]
+      },
+      "pets": {
+        "current_heat": 100,
+        "previous_heat": 100,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-09_0851",
+          "2026-12-09_1710"
+        ]
+      },
+      "sports": {
+        "current_heat": 63,
+        "previous_heat": 66,
+        "heat_change_pct": -4.5,
+        "direction": "stable",
+        "dates": [
+          "2026-12-09_0851",
+          "2026-12-09_1710"
+        ]
+      },
+      "crafts": {
+        "current_heat": 95,
+        "previous_heat": 89,
+        "heat_change_pct": 6.7,
+        "direction": "stable",
+        "dates": [
+          "2026-12-09_0851",
+          "2026-12-09_1710"
+        ]
+      },
+      "bedding": {
+        "current_heat": 97,
+        "previous_heat": 95,
+        "heat_change_pct": 2.1,
+        "direction": "stable",
+        "dates": [
+          "2026-12-09_0851",
+          "2026-12-09_1710"
+        ]
+      },
+      "travel": {
+        "current_heat": 50,
+        "previous_heat": 48,
+        "heat_change_pct": 4.2,
+        "direction": "stable",
+        "dates": [
+          "2026-12-09_0851",
+          "2026-12-09_1710"
+        ]
+      },
+      "phone": {
+        "current_heat": 100,
+        "previous_heat": 100,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-09_0851",
+          "2026-12-09_1710"
+        ]
+      },
+      "beauty": {
+        "current_heat": 82,
+        "previous_heat": 81,
+        "heat_change_pct": 1.2,
+        "direction": "stable",
+        "dates": [
+          "2026-12-09_0851",
+          "2026-12-09_1710"
+        ]
+      },
+      "home decor": {
+        "current_heat": 94,
+        "previous_heat": 95,
+        "heat_change_pct": -1.1,
+        "direction": "stable",
+        "dates": [
+          "2026-12-09_0851",
+          "2026-12-09_1710"
+        ]
+      },
+      "kitchen_gadgets": {
+        "current_heat": 24,
+        "previous_heat": 25,
+        "heat_change_pct": -4.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-09_0851",
+          "2026-12-09_1710"
+        ]
+      },
+      "eco": {
+        "current_heat": 85,
+        "previous_heat": 83,
+        "heat_change_pct": 2.4,
+        "direction": "stable",
+        "dates": [
+          "2026-12-09_0851",
+          "2026-12-09_1710"
+        ]
+      },
+      "seasonal": {
+        "current_heat": 98,
+        "previous_heat": 96,
+        "heat_change_pct": 2.1,
+        "direction": "stable",
+        "dates": [
+          "2026-12-09_0851",
+          "2026-12-09_1710"
+        ]
+      },
+      "baby": {
+        "current_heat": 61,
+        "previous_heat": 63,
+        "heat_change_pct": -3.2,
+        "direction": "stable",
+        "dates": [
+          "2026-12-09_0851",
+          "2026-12-09_1710"
+        ]
+      }
+    },
+    "gap_opportunities": 17
+  },
+  "products": [
+    {
+      "asin": "B0CMX66RJJ",
+      "name": "HOWAF 6 Chinese New Year Lanterns for Party Decorations, Spring Festival Lanterns Dragon Fu Round Paper Lantern for Year",
+      "price": 9.99,
+      "reviews": 15,
+      "rating": 4.5,
+      "rank": 17,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "15 reviews, 4.5★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0CMX66RJJ",
+      "image_url": "https://m.media-amazon.com/images/I/81GlWieOrIL._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "chinese lantern",
+      "festival_event": "中国春节",
+      "festival_icon": "🧧",
+      "festival_deadline": "2026-12-21",
+      "is_event": false,
+      "sources": [
+        "📅 中国春节",
+        "Google趋势",
+        "YouTube种草",
+        "Temu热销",
+        "HotUKDeals热帖",
+        "Etsy趋势",
+        "TikTok趋势"
+      ],
+      "google_trend": "rising",
+      "profit_margin": 0.337,
+      "net_profit": 3.36,
+      "cost_breakdown": {
+        "vat": 1.67,
+        "commission": 1.5,
+        "fba": 1.46,
+        "ads": 1.0,
+        "returns": 0.2,
+        "sourcing": 0.8,
+        "total_cost": 6.63
+      },
+      "off_season": false,
+      "verify_status": "verified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "Google",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 177,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "📊 Google↑": 15,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(crafts)": 23,
+        "🌊 蓝海": 15,
+        "⭐ 高评分": 5,
+        "💰 高利润": 8,
+        "❓ 品类存疑": -5,
+        "🌴 当季(winter)": 10,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-10",
+      "is_multi": true,
+      "channel_tags": [
+        "hotukdeals",
+        "temu_trending",
+        "keyword_search",
+        "multi_source",
+        "youtube_review",
+        "etsy_trending",
+        "tiktok_verified",
+        "google_trends"
+      ]
+    },
+    {
+      "asin": "B0FWCFHY5T",
+      "name": "HOWAF 6 Chinese New Year Lanterns for Party Decorations, Spring Festival Lanterns Fu Round Paper Lantern for Year of the",
+      "price": 7.49,
+      "reviews": 15,
+      "rating": 4.5,
+      "rank": 27,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "15 reviews, 4.5★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0FWCFHY5T",
+      "image_url": "https://m.media-amazon.com/images/I/81uvkRGTRGL._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "new year lantern",
+      "festival_event": "中国春节",
+      "festival_icon": "🧧",
+      "festival_deadline": "2026-12-21",
+      "is_event": false,
+      "sources": [
+        "📅 中国春节",
+        "Google趋势",
+        "YouTube种草",
+        "Temu热销",
+        "HotUKDeals热帖",
+        "Etsy趋势",
+        "TikTok趋势"
+      ],
+      "google_trend": "rising",
+      "profit_margin": 0.261,
+      "net_profit": 1.96,
+      "cost_breakdown": {
+        "vat": 1.25,
+        "commission": 1.12,
+        "fba": 1.46,
+        "ads": 0.75,
+        "returns": 0.15,
+        "sourcing": 0.8,
+        "total_cost": 5.53
+      },
+      "off_season": false,
+      "verify_status": "verified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "Google",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 173,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "📊 Google↑": 15,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(crafts)": 23,
+        "🌊 蓝海": 15,
+        "⭐ 高评分": 5,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "🌴 当季(winter)": 10,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-10",
+      "is_multi": true,
+      "channel_tags": [
+        "hotukdeals",
+        "temu_trending",
+        "keyword_search",
+        "multi_source",
+        "youtube_review",
+        "etsy_trending",
+        "tiktok_verified",
+        "google_trends"
+      ]
+    },
+    {
+      "asin": "B0CLZXTG5Y",
+      "name": "Konsait Happy Chinese New Year Decorations - 2027 New Years Lanterns, Banners, Paper Fans Set - Red & Gold Joy Chinese N",
+      "price": 9.16,
+      "reviews": 12,
+      "rating": 4.8,
+      "rank": 35,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "12 reviews, 4.8★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0CLZXTG5Y",
+      "image_url": "https://m.media-amazon.com/images/I/81R3d03tTzL._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "new year lantern",
+      "festival_event": "中国春节",
+      "festival_icon": "🧧",
+      "festival_deadline": "2026-12-21",
+      "is_event": false,
+      "sources": [
+        "📅 中国春节",
+        "Reddit需求",
+        "YouTube种草",
+        "Temu热销",
+        "HotUKDeals热帖",
+        "Etsy趋势",
+        "TikTok趋势"
+      ],
+      "profit_margin": 0.316,
+      "net_profit": 2.9,
+      "cost_breakdown": {
+        "vat": 1.53,
+        "commission": 1.37,
+        "fba": 1.46,
+        "ads": 0.92,
+        "returns": 0.18,
+        "sourcing": 0.8,
+        "total_cost": 6.26
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube",
+        "Reddit"
+      ],
+      "internal_sources": [],
+      "score": 159,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "💬 Reddit": 5,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(home decor)": 23,
+        "🌊 蓝海": 15,
+        "⭐ 高评分": 5,
+        "💰 高利润": 8,
+        "❓ 品类存疑": -5,
+        "🌴 当季(winter)": 10,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-10",
+      "is_multi": true,
+      "channel_tags": [
+        "hotukdeals",
+        "temu_trending",
+        "keyword_search",
+        "youtube_review",
+        "etsy_trending",
+        "tiktok_verified",
+        "multi_source"
+      ]
+    },
+    {
+      "asin": "B0FWR9NV7P",
+      "name": "Sponsored Ad – 8mm Natural Jute Rope 30m Strong Garden Crafts, DIY Projects Gift Wrapping | Natural Jute Fibre, 8mm Thic",
+      "price": 7.07,
+      "reviews": 45,
+      "rating": 4.7,
+      "rank": 5,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "45 reviews, 4.7★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0FWR9NV7P",
+      "image_url": "https://m.media-amazon.com/images/I/71f7b4D0-kL._AC_UL320_.jpg",
+      "keyword_source": "discovery",
+      "matched_keyword": "natural jute twine string for crafts",
+      "sources": [
+        "趋势发现",
+        "Google趋势",
+        "Reddit需求",
+        "YouTube种草",
+        "Temu热销",
+        "HotUKDeals热帖",
+        "Etsy趋势",
+        "TikTok趋势"
+      ],
+      "google_trend": "rising",
+      "profit_margin": 0.243,
+      "net_profit": 1.72,
+      "cost_breakdown": {
+        "vat": 1.18,
+        "commission": 1.06,
+        "fba": 1.46,
+        "ads": 0.71,
+        "returns": 0.14,
+        "sourcing": 0.8,
+        "total_cost": 5.35
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "Google",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube",
+        "Reddit"
+      ],
+      "internal_sources": [],
+      "score": 141,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "📊 Google↑": 15,
+        "💬 Reddit": 5,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(garden)": 23,
+        "🟢 低竞争": 10,
+        "⭐ 高评分": 5,
+        "❓ 品类存疑": -5,
+        "📢 广告位": -10,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-10",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "hotukdeals",
+        "temu_trending",
+        "keyword_search",
+        "multi_source",
+        "youtube_review",
+        "etsy_trending",
+        "tiktok_verified",
+        "google_trends"
+      ]
+    },
+    {
+      "asin": "B0FQBV7ZWM",
+      "name": "Sponsored Ad – 3mm Jute Twine String, 300m / 984feet Biodegradable Garden Twine, Jute Rope, Strong, Natural Jute Twine f",
+      "price": 8.32,
+      "reviews": 28,
+      "rating": 4.9,
+      "rank": 4,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "28 reviews, 4.9★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0FQBV7ZWM",
+      "image_url": "https://m.media-amazon.com/images/I/81d2BaK4zmL._AC_UL320_.jpg",
+      "keyword_source": "discovery",
+      "matched_keyword": "natural jute twine string for crafts",
+      "sources": [
+        "趋势发现",
+        "Google趋势",
+        "YouTube种草",
+        "Temu热销",
+        "HotUKDeals热帖",
+        "Etsy趋势",
+        "TikTok趋势"
+      ],
+      "google_trend": "rising",
+      "profit_margin": 0.291,
+      "net_profit": 2.42,
+      "cost_breakdown": {
+        "vat": 1.39,
+        "commission": 1.25,
+        "fba": 1.46,
+        "ads": 0.83,
+        "returns": 0.17,
+        "sourcing": 0.8,
+        "total_cost": 5.9
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "Google",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 140,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "📊 Google↑": 15,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(garden)": 23,
+        "🟢 低竞争": 10,
+        "⭐ 高评分": 5,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "📢 广告位": -10,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-10",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "hotukdeals",
+        "temu_trending",
+        "keyword_search",
+        "multi_source",
+        "youtube_review",
+        "etsy_trending",
+        "tiktok_verified",
+        "google_trends"
+      ]
+    },
+    {
+      "asin": "B0CBWMV8XS",
+      "name": "ONLYQIQIU Jute Twine 1MM Thick for DIY Crafts & Gardening, 100M/328FT Natural Brown",
+      "price": 6.59,
+      "reviews": 26,
+      "rating": 4.5,
+      "rank": 46,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "26 reviews, 4.5★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0CBWMV8XS",
+      "image_url": "https://m.media-amazon.com/images/I/61fEt7+X5RL._AC_UL320_.jpg",
+      "keyword_source": "discovery",
+      "matched_keyword": "natural jute twine string for crafts",
+      "sources": [
+        "趋势发现",
+        "YouTube种草",
+        "Temu热销",
+        "HotUKDeals热帖",
+        "Etsy趋势",
+        "TikTok趋势"
+      ],
+      "profit_margin": 0.22,
+      "net_profit": 1.45,
+      "cost_breakdown": {
+        "vat": 1.1,
+        "commission": 0.99,
+        "fba": 1.46,
+        "ads": 0.66,
+        "returns": 0.13,
+        "sourcing": 0.8,
+        "total_cost": 5.14
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 131,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(garden)": 23,
+        "🟢 低竞争": 10,
+        "⭐ 高评分": 5,
+        "❓ 品类存疑": -5,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-10",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "hotukdeals",
+        "temu_trending",
+        "keyword_search",
+        "youtube_review",
+        "etsy_trending",
+        "tiktok_verified",
+        "multi_source"
+      ]
+    },
+    {
+      "asin": "B0CZQ1JRB9",
+      "name": "Sponsored Ad – Fikiro Mop Broom Holder - 4Pcs Stainless Steel Mop Holder Wall Mounted | Self Adhesive Broom Holder with ",
+      "price": 9.66,
+      "reviews": 28,
+      "rating": 4.5,
+      "rank": 4,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "28 reviews, 4.5★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0CZQ1JRB9",
+      "image_url": "https://m.media-amazon.com/images/I/71PlXsjJD4L._AC_UL320_.jpg",
+      "keyword_source": "discovery",
+      "matched_keyword": "self adhesive mop broom holder wall mount",
+      "sources": [
+        "趋势发现",
+        "YouTube种草",
+        "Temu热销",
+        "HotUKDeals热帖",
+        "Etsy趋势",
+        "TikTok趋势"
+      ],
+      "profit_margin": 0.329,
+      "net_profit": 3.18,
+      "cost_breakdown": {
+        "vat": 1.61,
+        "commission": 1.45,
+        "fba": 1.46,
+        "ads": 0.97,
+        "returns": 0.19,
+        "sourcing": 0.8,
+        "total_cost": 6.48
+      },
+      "off_season": false,
+      "verify_status": "verified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 137,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(phone)": 23,
+        "🟢 低竞争": 10,
+        "⭐ 高评分": 5,
+        "💰 高利润": 8,
+        "❓ 品类存疑": -5,
+        "📢 广告位": -10,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-10",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "hotukdeals",
+        "temu_trending",
+        "keyword_search",
+        "youtube_review",
+        "etsy_trending",
+        "tiktok_verified",
+        "multi_source"
+      ]
+    },
+    {
+      "asin": "B0FRSFDGPZ",
+      "name": "MOXYOY Cellophane Bags, A4 Clear Self-adhesive Bags, 100 Pack, Polypropylene (PP), Clear, Self-sealing, Lightweight, Mul",
+      "price": 6.61,
+      "reviews": 10,
+      "rating": 5.0,
+      "rank": 27,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "10 reviews, 5.0★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0FRSFDGPZ",
+      "image_url": "https://m.media-amazon.com/images/I/714FdNUUN3L._AC_UL320_.jpg",
+      "keyword_source": "discovery",
+      "matched_keyword": "a4 clear cellophane self seal bags",
+      "sources": [
+        "趋势发现",
+        "YouTube种草",
+        "Temu热销",
+        "HotUKDeals热帖",
+        "Etsy趋势",
+        "TikTok趋势"
+      ],
+      "profit_margin": 0.221,
+      "net_profit": 1.46,
+      "cost_breakdown": {
+        "vat": 1.1,
+        "commission": 0.99,
+        "fba": 1.46,
+        "ads": 0.66,
+        "returns": 0.13,
+        "sourcing": 0.8,
+        "total_cost": 5.15
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 136,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(lighting)": 23,
+        "🌊 蓝海": 15,
+        "⭐ 高评分": 5,
+        "❓ 品类存疑": -5,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-10",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "hotukdeals",
+        "temu_trending",
+        "keyword_search",
+        "youtube_review",
+        "etsy_trending",
+        "tiktok_verified",
+        "multi_source"
+      ]
+    },
+    {
+      "asin": "B0DXTLWD65",
+      "name": "100 x A4 Clear Self Seal Bags 23x36cm Clear OPP Cellophane Bags Food Grade Self Seal Bags for Biscuits and Cards",
+      "price": 6.66,
+      "reviews": 29,
+      "rating": 4.3,
+      "rank": 8,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "29 reviews, 4.3★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0DXTLWD65",
+      "image_url": "https://m.media-amazon.com/images/I/515G-8wwYJL._AC_UL320_.jpg",
+      "keyword_source": "discovery",
+      "matched_keyword": "a4 clear cellophane self seal bags",
+      "sources": [
+        "趋势发现",
+        "Reddit需求"
+      ],
+      "profit_margin": 0.224,
+      "net_profit": 1.49,
+      "cost_breakdown": {
+        "vat": 1.11,
+        "commission": 1.0,
+        "fba": 1.46,
+        "ads": 0.67,
+        "returns": 0.13,
+        "sourcing": 0.8,
+        "total_cost": 5.17
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "weak",
+      "signal_label": "🟡 弱信号",
+      "external_sources": [
+        "Reddit"
+      ],
+      "internal_sources": [],
+      "score": 40,
+      "score_breakdown": {
+        "💬 Reddit": 5,
+        "📈 趋势(car)": 8,
+        "🟢 低竞争": 10,
+        "❓ 品类存疑": -5,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 2,
+      "is_new": true,
+      "first_seen": "2026-12-10",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "keyword_search",
+        "multi_source"
+      ]
+    },
+    {
+      "asin": "B0FMTW2QSJ",
+      "name": "Sponsored Ad – BrightOn® 10 Stainless Steel Wall Holders – Mop, Broom & Tool Organizer for Home & Garden - With 10 3M Ad",
+      "price": 12.03,
+      "reviews": 55,
+      "rating": 4.6,
+      "rank": 2,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "55 reviews, 4.6★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0FMTW2QSJ",
+      "image_url": "https://m.media-amazon.com/images/I/810+gX7C0CL._AC_UL320_.jpg",
+      "keyword_source": "discovery",
+      "matched_keyword": "self adhesive mop broom holder wall mount",
+      "sources": [
+        "趋势发现",
+        "TikTok趋势",
+        "Reddit需求",
+        "YouTube种草",
+        "Temu热销",
+        "HotUKDeals热帖",
+        "Etsy趋势"
+      ],
+      "profit_margin": 0.375,
+      "net_profit": 4.51,
+      "cost_breakdown": {
+        "vat": 2.01,
+        "commission": 1.8,
+        "fba": 1.46,
+        "ads": 1.2,
+        "returns": 0.24,
+        "sourcing": 0.8,
+        "total_cost": 7.52
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube",
+        "Reddit"
+      ],
+      "internal_sources": [],
+      "score": 133,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "💬 Reddit": 5,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(garden)": 23,
+        "🟡 中等竞争": 5,
+        "⭐ 高评分": 5,
+        "💰 超高利润": 12,
+        "❓ 品类存疑": -5,
+        "📢 广告位": -10,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-10",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "hotukdeals",
+        "temu_trending",
+        "keyword_search",
+        "youtube_review",
+        "etsy_trending",
+        "tiktok_verified",
+        "multi_source"
+      ]
+    },
+    {
+      "asin": "B08J846L6G",
+      "name": "Craft UK 2359-100 C5 Xmas Envelopes (50 Red & 50 Green) | Red and green Xmas envelopes, A5 envelopes, festive card makin",
+      "price": 12.17,
+      "reviews": 88,
+      "rating": 4.4,
+      "rank": 14,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "88 reviews, 4.4★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B08J846L6G",
+      "image_url": "https://m.media-amazon.com/images/I/81-LcFLKI6L._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "red envelope",
+      "festival_event": "中国春节",
+      "festival_icon": "🧧",
+      "festival_deadline": "2026-12-21",
+      "is_event": false,
+      "sources": [
+        "📅 中国春节",
+        "YouTube种草",
+        "Temu热销",
+        "HotUKDeals热帖",
+        "Etsy趋势",
+        "TikTok趋势"
+      ],
+      "profit_margin": 0.377,
+      "net_profit": 4.59,
+      "cost_breakdown": {
+        "vat": 2.03,
+        "commission": 1.83,
+        "fba": 1.46,
+        "ads": 1.22,
+        "returns": 0.24,
+        "sourcing": 0.8,
+        "total_cost": 7.58
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 118,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "📈 趋势(car)": 8,
+        "🟡 中等竞争": 5,
+        "💰 超高利润": 12,
+        "❓ 品类存疑": -5,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-10",
+      "is_multi": true,
+      "channel_tags": [
+        "hotukdeals",
+        "temu_trending",
+        "keyword_search",
+        "youtube_review",
+        "etsy_trending",
+        "tiktok_verified",
+        "multi_source"
+      ]
+    },
+    {
+      "asin": "B0FWRYWDX2",
+      "name": "M METERXITY 2-Pack Trailer Coupler Pin 12x120mm(DxL) Carbon Steel D Shape | Galvanized Trailer Coupler Pin,Wire Lock Pin",
+      "price": 7.07,
+      "reviews": 14,
+      "rating": 4.0,
+      "rank": 19,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "14 reviews, 4.0★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0FWRYWDX2",
+      "image_url": "https://m.media-amazon.com/images/I/61ToG8yQ36L._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "spring couplets",
+      "festival_event": "中国春节",
+      "festival_icon": "🧧",
+      "festival_deadline": "2026-12-21",
+      "is_event": false,
+      "sources": [
+        "📅 中国春节",
+        "Google趋势"
+      ],
+      "google_trend": "rising",
+      "profit_margin": 0.243,
+      "net_profit": 1.72,
+      "cost_breakdown": {
+        "vat": 1.18,
+        "commission": 1.06,
+        "fba": 1.46,
+        "ads": 0.71,
+        "returns": 0.14,
+        "sourcing": 0.8,
+        "total_cost": 5.35
+      },
+      "off_season": false,
+      "verify_status": "verified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "weak",
+      "signal_label": "🟡 弱信号",
+      "external_sources": [
+        "Google"
+      ],
+      "internal_sources": [],
+      "score": 63,
+      "score_breakdown": {
+        "📊 Google↑": 15,
+        "📈 趋势(car)": 8,
+        "🌊 蓝海": 15,
+        "❓ 品类存疑": -5,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 3,
+      "is_new": true,
+      "first_seen": "2026-12-10",
+      "is_multi": true,
+      "channel_tags": [
+        "keyword_search",
+        "multi_source",
+        "google_trends"
+      ]
+    },
+    {
+      "asin": "B0GBWSTN3Q",
+      "name": "FEIHS 60 Pieces Burgundy Envelopes, 15.5 x 10.5cm | Kraft paper, triangular seal design, DIY project, ideal for festival",
+      "price": 6.66,
+      "reviews": 42,
+      "rating": 4.0,
+      "rank": 31,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "42 reviews, 4.0★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0GBWSTN3Q",
+      "image_url": "https://m.media-amazon.com/images/I/51kRsbqW7uL._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "red envelope",
+      "festival_event": "中国春节",
+      "festival_icon": "🧧",
+      "festival_deadline": "2026-12-21",
+      "is_event": false,
+      "sources": [
+        "📅 中国春节",
+        "Google趋势"
+      ],
+      "google_trend": "rising",
+      "profit_margin": 0.224,
+      "net_profit": 1.49,
+      "cost_breakdown": {
+        "vat": 1.11,
+        "commission": 1.0,
+        "fba": 1.46,
+        "ads": 0.67,
+        "returns": 0.13,
+        "sourcing": 0.8,
+        "total_cost": 5.17
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "weak",
+      "signal_label": "🟡 弱信号",
+      "external_sources": [
+        "Google"
+      ],
+      "internal_sources": [],
+      "score": 42,
+      "score_breakdown": {
+        "📊 Google↑": 15,
+        "🟢 低竞争": 10,
+        "❓ 品类存疑": -5,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 2,
+      "is_new": true,
+      "first_seen": "2026-12-10",
+      "is_multi": true,
+      "channel_tags": [
+        "keyword_search",
+        "multi_source",
+        "google_trends"
+      ]
+    },
+    {
+      "asin": "B0DDSK6K61",
+      "name": "ERGAOBOY 2 Set Euro 1/4\" BSP Female Thread Air Coupler and Plug Kit | Push-to-connect sleeve, internal spring check valv",
+      "price": 9.16,
+      "reviews": 10,
+      "rating": 4.3,
+      "rank": 12,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "10 reviews, 4.3★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0DDSK6K61",
+      "image_url": "https://m.media-amazon.com/images/I/61kQuMnS4rL._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "spring couplets",
+      "festival_event": "中国春节",
+      "festival_icon": "🧧",
+      "festival_deadline": "2026-12-21",
+      "is_event": true,
+      "sources": [
+        "📅 中国春节"
+      ],
+      "profit_margin": 0.316,
+      "net_profit": 2.9,
+      "cost_breakdown": {
+        "vat": 1.53,
+        "commission": 1.37,
+        "fba": 1.46,
+        "ads": 0.92,
+        "returns": 0.18,
+        "sourcing": 0.8,
+        "total_cost": 6.26
+      },
+      "off_season": false,
+      "verify_status": "verified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 10,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🌊 蓝海": 15,
+        "💰 高利润": 8,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 品类过密": -10,
+        "🎯 事件过密": -8,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-10",
+      "channel_tags": [
+        "keyword_search",
+        "event_product"
+      ]
+    },
+    {
+      "asin": "B0DDSTWJ47",
+      "name": "ERGAOBOY 2 Set Euro 1/4\" BSP Male Thread Air Coupler and Plug Kit | Push-to-connect sleeve, internal spring check valve,",
+      "price": 7.91,
+      "reviews": 30,
+      "rating": 4.5,
+      "rank": 5,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "30 reviews, 4.5★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0DDSTWJ47",
+      "image_url": "https://m.media-amazon.com/images/I/611Wg5w1oeL._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "spring couplets",
+      "festival_event": "中国春节",
+      "festival_icon": "🧧",
+      "festival_deadline": "2026-12-21",
+      "is_event": true,
+      "sources": [
+        "📅 中国春节"
+      ],
+      "profit_margin": 0.277,
+      "net_profit": 2.19,
+      "cost_breakdown": {
+        "vat": 1.32,
+        "commission": 1.19,
+        "fba": 1.46,
+        "ads": 0.79,
+        "returns": 0.16,
+        "sourcing": 0.8,
+        "total_cost": 5.72
+      },
+      "off_season": false,
+      "verify_status": "verified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 6,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🟢 低竞争": 10,
+        "⭐ 高评分": 5,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 品类过密": -10,
+        "🎯 事件过密": -8,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-10",
+      "channel_tags": [
+        "keyword_search",
+        "event_product"
+      ]
+    },
+    {
+      "asin": "B0F2M3L98H",
+      "name": "ERGAOBOY 2Pcs Euro 1/2\" BSP Female Industrial Air Coupler and Plug Kit | Push-to-connect sleeve, internal spring check v",
+      "price": 7.91,
+      "reviews": 26,
+      "rating": 4.2,
+      "rank": 7,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "26 reviews, 4.2★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0F2M3L98H",
+      "image_url": "https://m.media-amazon.com/images/I/61cx3OFTHxL._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "spring couplets",
+      "festival_event": "中国春节",
+      "festival_icon": "🧧",
+      "festival_deadline": "2026-12-21",
+      "is_event": true,
+      "sources": [
+        "📅 中国春节"
+      ],
+      "profit_margin": 0.277,
+      "net_profit": 2.19,
+      "cost_breakdown": {
+        "vat": 1.32,
+        "commission": 1.19,
+        "fba": 1.46,
+        "ads": 0.79,
+        "returns": 0.16,
+        "sourcing": 0.8,
+        "total_cost": 5.72
+      },
+      "off_season": false,
+      "verify_status": "verified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 1,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🟢 低竞争": 10,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 品类过密": -10,
+        "🎯 事件过密": -8,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-10",
+      "channel_tags": [
+        "keyword_search",
+        "event_product"
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "keyword": "garden",
+      "category": "garden",
+      "heat": 97,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "outdoor",
+        "grill",
+        "garden",
+        "bird",
+        "flower"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "outdoor",
+        "grill",
+        "garden tool set",
+        "garden light",
+        "garden decor",
+        "bird feeder",
+        "bird bath",
+        "bird house"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 97,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=outdoor",
+      "url_google": "https://trends.google.com/trends/explore?q=outdoor&geo=GB"
+    },
+    {
+      "keyword": "office",
+      "category": "office",
+      "heat": 93,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "pen",
+        "desk",
+        "notebook",
+        "mouse",
+        "office"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "pen holder",
+        "pen set",
+        "fountain pen",
+        "desk organizer",
+        "desk lamp",
+        "desk mat",
+        "notebook",
+        "mouse"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 93,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=pen+holder",
+      "url_google": "https://trends.google.com/trends/explore?q=pen+holder&geo=GB"
+    },
+    {
+      "keyword": "pets",
+      "category": "pets",
+      "heat": 100,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "collar",
+        "grooming",
+        "bed",
+        "dog",
+        "toy"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "dog collar",
+        "cat collar",
+        "pet collar",
+        "pet grooming brush",
+        "dog grooming kit",
+        "deshedding tool",
+        "cat bed",
+        "dog bed"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=dog+collar",
+      "url_google": "https://trends.google.com/trends/explore?q=dog+collar&geo=GB"
+    },
+    {
+      "keyword": "crafts",
+      "category": "crafts",
+      "heat": 90,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "tape",
+        "sewing",
+        "craft",
+        "stickers",
+        "art"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "washi tape",
+        "decorative tape",
+        "masking tape",
+        "sewing",
+        "craft knife",
+        "craft supplies",
+        "DIY craft kit",
+        "stickers"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 90,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=washi+tape",
+      "url_google": "https://trends.google.com/trends/explore?q=washi+tape&geo=GB"
+    },
+    {
+      "keyword": "bedding",
+      "category": "bedding",
+      "heat": 91,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "sheet",
+        "throw",
+        "cushion",
+        "bedding",
+        "pillow"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "sheet",
+        "throw",
+        "cushion",
+        "bedding",
+        "pillow",
+        "blanket"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 91,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=sheet",
+      "url_google": "https://trends.google.com/trends/explore?q=sheet&geo=GB"
+    },
+    {
+      "keyword": "phone",
+      "category": "phone",
+      "heat": 100,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "case",
+        "phone",
+        "cable",
+        "charger",
+        "stand"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "case",
+        "phone case",
+        "phone holder",
+        "phone stand",
+        "charging cable",
+        "USB cable",
+        "phone cable",
+        "phone charger"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=case",
+      "url_google": "https://trends.google.com/trends/explore?q=case&geo=GB"
+    },
+    {
+      "keyword": "seasonal",
+      "category": "seasonal",
+      "heat": 100,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "gift",
+        "valentine",
+        "birthday",
+        "christmas",
+        "halloween"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "gift ideas",
+        "gift set",
+        "gift box",
+        "valentine gift",
+        "valentine card",
+        "birthday gift",
+        "birthday decoration",
+        "birthday card"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=gift+ideas",
+      "url_google": "https://trends.google.com/trends/explore?q=gift+ideas&geo=GB"
+    },
+    {
+      "keyword": "home decor",
+      "category": "home decor",
+      "heat": 87,
+      "score": 74,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "mirror",
+        "frame",
+        "wall art",
+        "candle",
+        "vase"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "makeup mirror",
+        "vanity mirror",
+        "LED mirror",
+        "photo frame",
+        "picture frame",
+        "wall frame",
+        "wall art print",
+        "wall hanging"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 87,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=makeup+mirror",
+      "url_google": "https://trends.google.com/trends/explore?q=makeup+mirror&geo=GB"
+    },
+    {
+      "keyword": "eco",
+      "category": "eco",
+      "heat": 82,
+      "score": 72,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "eco",
+        "zero waste",
+        "bamboo",
+        "reusable",
+        "organic"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "eco products",
+        "reusable bag",
+        "bamboo products",
+        "zero waste",
+        "bamboo cutlery",
+        "bamboo toothbrush",
+        "bamboo organizer",
+        "reusable food wrap"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 82,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=eco+products",
+      "url_google": "https://trends.google.com/trends/explore?q=eco+products&geo=GB"
+    },
+    {
+      "keyword": "storage",
+      "category": "storage",
+      "heat": 77,
+      "score": 70,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "drawer",
+        "box",
+        "basket",
+        "shelf",
+        "storage"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "drawer",
+        "basket",
+        "floating shelf",
+        "wall shelf",
+        "corner shelf",
+        "food storage",
+        "kitchen storage",
+        "container set"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 77,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=drawer",
+      "url_google": "https://trends.google.com/trends/explore?q=drawer&geo=GB"
+    },
+    {
+      "keyword": "beauty",
+      "category": "beauty",
+      "heat": 77,
+      "score": 70,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "mirror",
+        "hair",
+        "makeup",
+        "nail",
+        "skincare"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "makeup mirror",
+        "vanity mirror",
+        "LED mirror",
+        "hair clip",
+        "hair accessories",
+        "hair band",
+        "hair tie",
+        "makeup brush set"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 77,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=makeup+mirror",
+      "url_google": "https://trends.google.com/trends/explore?q=makeup+mirror&geo=GB"
+    },
+    {
+      "keyword": "bathroom",
+      "category": "bathroom",
+      "heat": 65,
+      "score": 66,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "toilet",
+        "mirror",
+        "towel",
+        "bath",
+        "bathroom"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "toilet",
+        "makeup mirror",
+        "vanity mirror",
+        "LED mirror",
+        "towel rail",
+        "towel rack",
+        "towel hook",
+        "bath mat"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 65,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=toilet",
+      "url_google": "https://trends.google.com/trends/explore?q=toilet&geo=GB"
+    },
+    {
+      "keyword": "cleaning",
+      "category": "cleaning",
+      "heat": 62,
+      "score": 65,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "sponge",
+        "duster",
+        "cleaning",
+        "vacuum",
+        "brush"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "sponge",
+        "duster",
+        "cleaning",
+        "vacuum",
+        "brush",
+        "cleaner"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 62,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=sponge",
+      "url_google": "https://trends.google.com/trends/explore?q=sponge&geo=GB"
+    },
+    {
+      "keyword": "car",
+      "category": "car",
+      "heat": 62,
+      "score": 65,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "phone holder",
+        "vehicle",
+        "automotive",
+        "dashboard",
+        "car"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "phone holder",
+        "vehicle",
+        "automotive",
+        "dashboard",
+        "car accessories",
+        "car organizer",
+        "car phone holder",
+        "motorcycle accessories"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 62,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=phone+holder",
+      "url_google": "https://trends.google.com/trends/explore?q=phone+holder&geo=GB"
+    },
+    {
+      "keyword": "baby",
+      "category": "baby",
+      "heat": 57,
+      "score": 64,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "toddler",
+        "baby",
+        "child",
+        "kids",
+        "nursery"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "toddler",
+        "baby",
+        "child",
+        "kids",
+        "nursery"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 57,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=toddler",
+      "url_google": "https://trends.google.com/trends/explore?q=toddler&geo=GB"
+    },
+    {
+      "keyword": "travel",
+      "category": "travel",
+      "heat": 52,
+      "score": 62,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "packing",
+        "travel",
+        "toiletry",
+        "luggage",
+        "passport"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "packing",
+        "travel",
+        "toiletry",
+        "luggage",
+        "passport"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 52,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=packing",
+      "url_google": "https://trends.google.com/trends/explore?q=packing&geo=GB"
+    },
+    {
+      "keyword": "kitchen",
+      "category": "kitchen",
+      "heat": 95,
+      "score": 55,
+      "gap_level": "weak",
+      "amazon_count": 6,
+      "amazon_reviews": 58627,
+      "evidence": [
+        "cup",
+        "mug",
+        "spice",
+        "cooking",
+        "utensil"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "spice rack",
+        "spice jar set",
+        "spice organizer",
+        "cooking",
+        "utensil",
+        "baking set",
+        "baking tray",
+        "cake mould"
+      ],
+      "sd_info": {
+        "ratio": 8.7,
+        "demand": 95,
+        "supply": 58627,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=spice+rack",
+      "url_google": "https://trends.google.com/trends/explore?q=spice+rack&geo=GB"
+    }
+  ],
+  "trend_summary": {
+    "top_categories": [
+      [
+        "pets",
+        100
+      ],
+      [
+        "phone",
+        100
+      ],
+      [
+        "seasonal",
+        100
+      ],
+      [
+        "lighting",
+        98
+      ],
+      [
+        "garden",
+        97
+      ],
+      [
+        "kitchen",
+        95
+      ]
+    ],
+    "cross_validated": [
+      "kitchen",
+      "garden",
+      "bathroom",
+      "cleaning",
+      "car",
+      "office",
+      "storage",
+      "lighting",
+      "pets",
+      "sports",
+      "crafts",
+      "bedding",
+      "travel",
+      "phone",
+      "beauty",
+      "home decor",
+      "baby",
+      "kitchen_gadgets",
+      "eco",
+      "seasonal"
+    ],
+    "demand_keywords": [
+      "${this.params.keyword}",
+      "${this.sensitivekeyword}",
+      "/> if i love your stuff",
+      "7×24-hour",
+      "acne treatments",
+      "add to cart.",
+      "affordability and",
+      "align=",
+      "all seasons gazebo",
+      "amazon basics"
+    ],
+    "season": "winter",
+    "sources_scanned": [
+      "tiktok",
+      "hotukdeals",
+      "temu",
+      "etsy",
+      "youtube",
+      "google_trends",
+      "reddit",
+      "market_intel"
+    ]
+  }
+}
