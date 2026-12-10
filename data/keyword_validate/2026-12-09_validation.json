@@ -1,0 +1,832 @@
+{
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T09:16:31",
+ "keywords": [
+  "mop holder",
+  "jute twine",
+  "cellophane bags",
+  "gutter guard",
+  "christmas garland"
+ ],
+ "results": [
+  {
+   "keyword": "mop holder",
+   "source": "aba",
+   "searches": 1403,
+   "impressions": 38108,
+   "clicks": 658,
+   "purchases": 101,
+   "purchaseRate": 0.0723000019788742,
+   "avgPrice": 9.99,
+   "searchRank": 140910,
+   "searchRankGrowthRate": -0.1968,
+   "top3Asins": [
+    "B0B156FLPL",
+    "B00U82D0PM",
+    "B0B6WCB46V"
+   ],
+   "top3ClickShare": [
+    0.1144,
+    0.0998,
+    0.0754
+   ],
+   "verdict": "PASS",
+   "note": "月搜索1403，均价£9.99，Top3点击集中度29%，购买率7.23%，排名环比-0.2%"
+  },
+  {
+   "keyword": "jute twine",
+   "source": "aba",
+   "searches": 4309,
+   "impressions": 117270,
+   "clicks": 1663,
+   "purchases": 289,
+   "purchaseRate": 0.06710000336170197,
+   "avgPrice": 6.32,
+   "searchRank": 37433,
+   "searchRankGrowthRate": 0.3192,
+   "top3Asins": [
+    "B0G62958BN",
+    "B0847JDJ6X",
+    "B01F8IQPSY"
+   ],
+   "top3ClickShare": [
+    0.1702,
+    0.1488,
+    0.0692
+   ],
+   "verdict": "PASS",
+   "note": "月搜索4309，均价£6.32，Top3点击集中度39%，购买率6.71%，排名环比+0.3%"
+  },
+  {
+   "keyword": "cellophane bags",
+   "source": "aba",
+   "searches": 37056,
+   "impressions": 865767,
+   "clicks": 17944,
+   "purchases": 2008,
+   "purchaseRate": 0.05420000106096268,
+   "avgPrice": 6.99,
+   "searchRank": 1924,
+   "searchRankGrowthRate": 0.5209,
+   "top3Asins": [
+    "B09CFRC9H1",
+    "B0DJX3HRM5",
+    "B0DPMYW49H"
+   ],
+   "top3ClickShare": [
+    0.1523,
+    0.0426,
+    0.0412
+   ],
+   "verdict": "PASS",
+   "note": "月搜索37056，均价£6.99，Top3点击集中度24%，购买率5.42%，排名环比+0.5%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "cellophane bags",
+    "marketplace": "UK",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [
+      {
+       "date": "2025-11-01",
+       "value": 1550
+      },
+      {
+       "date": "2025-12-01",
+       "value": 1155
+      },
+      {
+       "date": "2026-01-01",
+       "value": 6517
+      },
+      {
+       "date": "2026-02-01",
+       "value": 3832
+      },
+      {
+       "date": "2026-03-01",
+       "value": 2672
+      },
+      {
+       "date": "2026-04-01",
+       "value": 6153
+      },
+      {
+       "date": "2026-05-01",
+       "value": 7551
+      },
+      {
+       "date": "2026-06-01",
+       "value": 5667
+      },
+      {
+       "date": "2026-07-01",
+       "value": 4154
+      },
+      {
+       "date": "2026-08-01",
+       "value": 7511
+      },
+      {
+       "date": "2026-09-01",
+       "value": 4969
+      },
+      {
+       "date": "2026-10-01",
+       "value": 4016
+      },
+      {
+       "date": "2026-11-01",
+       "value": 1924
+      }
+     ],
+     "abaSearchVolume": [
+      {
+       "date": "2025-11-01",
+       "value": 44856
+      },
+      {
+       "date": "2025-12-01",
+       "value": 54820
+      },
+      {
+       "date": "2026-01-01",
+       "value": 16824
+      },
+      {
+       "date": "2026-02-01",
+       "value": 22674
+      },
+      {
+       "date": "2026-03-01",
+       "value": 28974
+      },
+      {
+       "date": "2026-04-01",
+       "value": 17187
+      },
+      {
+       "date": "2026-05-01",
+       "value": 15534
+      },
+      {
+       "date": "2026-06-01",
+       "value": 17987
+      },
+      {
+       "date": "2026-07-01",
+       "value": 20876
+      },
+      {
+       "date": "2026-08-01",
+       "value": 15379
+      },
+      {
+       "date": "2026-09-01",
+       "value": 18707
+      },
+      {
+       "date": "2026-10-01",
+       "value": 20735
+      },
+      {
+       "date": "2026-11-01",
+       "value": 37056
+      }
+     ],
+     "top3ClickShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.2362
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.3068
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.29540000000000005
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.35810000000000003
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.3588
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.3422
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.3247
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.3373
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.353
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.3054
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.2982
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.23970000000000002
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.23609999999999998
+      }
+     ],
+     "top3ConversionShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.1659
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.1615
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.1695
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.2254
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.1888
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.1983
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.17959999999999998
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.20650000000000002
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.2358
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.1441
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.1426
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.1405
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.13
+      }
+     ]
+    }
+   }
+  },
+  {
+   "keyword": "gutter guard",
+   "source": "aba",
+   "searches": 12887,
+   "impressions": 332673,
+   "clicks": 5413,
+   "purchases": 1443,
+   "purchaseRate": 0.1120000034570694,
+   "avgPrice": 10.99,
+   "searchRank": 9476,
+   "searchRankGrowthRate": -0.0184,
+   "top3Asins": [
+    "B0BTS2VHZ5",
+    "B09Y22GG9L",
+    "B00O7P9EA6"
+   ],
+   "top3ClickShare": [
+    0.2444,
+    0.127,
+    0.0563
+   ],
+   "verdict": "PASS",
+   "note": "月搜索12887，均价£10.99，Top3点击集中度43%，购买率11.20%，排名环比-0.0%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "gutter guard",
+    "marketplace": "UK",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [
+      {
+       "date": "2025-11-01",
+       "value": 16237
+      },
+      {
+       "date": "2025-12-01",
+       "value": 40951
+      },
+      {
+       "date": "2026-01-01",
+       "value": 28655
+      },
+      {
+       "date": "2026-02-01",
+       "value": 21318
+      },
+      {
+       "date": "2026-03-01",
+       "value": 21297
+      },
+      {
+       "date": "2026-04-01",
+       "value": 19730
+      },
+      {
+       "date": "2026-05-01",
+       "value": 19358
+      },
+      {
+       "date": "2026-06-01",
+       "value": 18875
+      },
+      {
+       "date": "2026-07-01",
+       "value": 23036
+      },
+      {
+       "date": "2026-08-01",
+       "value": 10866
+      },
+      {
+       "date": "2026-09-01",
+       "value": 11122
+      },
+      {
+       "date": "2026-10-01",
+       "value": 9305
+      },
+      {
+       "date": "2026-11-01",
+       "value": 9476
+      }
+     ],
+     "abaSearchVolume": [
+      {
+       "date": "2025-11-01",
+       "value": 8761
+      },
+      {
+       "date": "2025-12-01",
+       "value": 3822
+      },
+      {
+       "date": "2026-01-01",
+       "value": 5395
+      },
+      {
+       "date": "2026-02-01",
+       "value": 7069
+      },
+      {
+       "date": "2026-03-01",
+       "value": 7035
+      },
+      {
+       "date": "2026-04-01",
+       "value": 7406
+      },
+      {
+       "date": "2026-05-01",
+       "value": 7564
+      },
+      {
+       "date": "2026-06-01",
+       "value": 7839
+      },
+      {
+       "date": "2026-07-01",
+       "value": 6653
+      },
+      {
+       "date": "2026-08-01",
+       "value": 11516
+      },
+      {
+       "date": "2026-09-01",
+       "value": 12321
+      },
+      {
+       "date": "2026-10-01",
+       "value": 13961
+      },
+      {
+       "date": "2026-11-01",
+       "value": 12887
+      }
+     ],
+     "top3ClickShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.26180000000000003
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.2816
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.26890000000000003
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.3381
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.32839999999999997
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.2831
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.3419
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.322
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.2389
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.3006
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.2825
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.2853
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.4277
+      }
+     ],
+     "top3ConversionShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.2196
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.22160000000000002
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.2219
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.2696
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.29960000000000003
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.2661
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.2857
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.24600000000000002
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.1537
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.2716
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.1985
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.27909999999999996
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.3289
+      }
+     ]
+    }
+   }
+  },
+  {
+   "keyword": "christmas garland",
+   "source": "aba",
+   "searches": 180821,
+   "impressions": 4530174,
+   "clicks": 87971,
+   "purchases": 1970,
+   "purchaseRate": 0.010900000110268593,
+   "avgPrice": 14.99,
+   "searchRank": 157,
+   "searchRankGrowthRate": 0.9373,
+   "top3Asins": [
+    "B0DJQVM16N",
+    "B0DHKNCZC2",
+    "B0D8T8YGC9"
+   ],
+   "top3ClickShare": [
+    0.0453,
+    0.0397,
+    0.0289
+   ],
+   "verdict": "PASS",
+   "note": "月搜索180821，均价£14.99，Top3点击集中度11%，购买率1.09%，排名环比+0.9%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "christmas garland",
+    "marketplace": "UK",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [
+      {
+       "date": "2025-11-01",
+       "value": 105
+      },
+      {
+       "date": "2025-12-01",
+       "value": 411
+      },
+      {
+       "date": "2026-01-01",
+       "value": 33197
+      },
+      {
+       "date": "2026-02-01",
+       "value": 126162
+      },
+      {
+       "date": "2026-03-01",
+       "value": 153167
+      },
+      {
+       "date": "2026-04-01",
+       "value": 146162
+      },
+      {
+       "date": "2026-05-01",
+       "value": 139630
+      },
+      {
+       "date": "2026-06-01",
+       "value": 94479
+      },
+      {
+       "date": "2026-07-01",
+       "value": 46065
+      },
+      {
+       "date": "2026-08-01",
+       "value": 19435
+      },
+      {
+       "date": "2026-09-01",
+       "value": 6423
+      },
+      {
+       "date": "2026-10-01",
+       "value": 2503
+      },
+      {
+       "date": "2026-11-01",
+       "value": 157
+      }
+     ],
+     "abaSearchVolume": [
+      {
+       "date": "2025-11-01",
+       "value": 207819
+      },
+      {
+       "date": "2025-12-01",
+       "value": 99135
+      },
+      {
+       "date": "2026-01-01",
+       "value": 4767
+      },
+      {
+       "date": "2026-02-01",
+       "value": 1526
+      },
+      {
+       "date": "2026-03-01",
+       "value": 1320
+      },
+      {
+       "date": "2026-04-01",
+       "value": 1290
+      },
+      {
+       "date": "2026-05-01",
+       "value": 1391
+      },
+      {
+       "date": "2026-06-01",
+       "value": 1806
+      },
+      {
+       "date": "2026-07-01",
+       "value": 3447
+      },
+      {
+       "date": "2026-08-01",
+       "value": 7503
+      },
+      {
+       "date": "2026-09-01",
+       "value": 16674
+      },
+      {
+       "date": "2026-10-01",
+       "value": 31249
+      },
+      {
+       "date": "2026-11-01",
+       "value": 180821
+      }
+     ],
+     "top3ClickShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.1384
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.1696
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.2399
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.5839
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.6102000000000001
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.5594
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.5607
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.4189
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.2747
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.1754
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.28259999999999996
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.1762
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.1139
+      }
+     ],
+     "top3ConversionShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.051699999999999996
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.1008
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.0796
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.0588
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.0
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.1429
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.0
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.25
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.0
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.06
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.0616
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.09899999999999999
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.048
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

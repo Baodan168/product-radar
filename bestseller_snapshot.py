@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""bestseller_snapshot.py — DE 站畅销榜快照 + 趋势 diff（P1，2026-12-05）
+"""bestseller_snapshot.py — UK 站畅销榜快照 + 趋势 diff（P1，2026-12-05）
 
 背景：Amazon 榜单无记忆，Movers & Shakers 是低基数放大器（几十件销量
-就能刷出大涨幅），单日上榜≠真趋势。本脚本每天对已验证的 DE 榜单类目
+就能刷出大涨幅），单日上榜≠真趋势。本脚本每天对已验证的 UK 榜单类目
 抓 Top50 快照，落盘后与昨天 diff：
   - 新上榜 ASIN（今日有、昨日无）
   - 连续上榜 streak ≥2 的 ASIN（连续多日上榜 = 真实趋势的最便宜过滤）
@@ -11,7 +11,10 @@
   data/bestseller_snapshots/{YYYY-MM-DD}.json   全量快照
   data/bestseller_snapshots/trend_digest.json   趋势摘要（供发现 cron 读取）
 
-抓取通道复用 sources/amazon_uk.py 的 _cloakbrowser_fetch（2026-12-05 实测可过）。低频日频，不触发反爬。UK 反爬严格，curl_cffi 直连必被拦（3.8KB 挑战页），只用 CloakBrowser 通道。
+抓取通道（2026-12-10 优化）：抓类目前先预热 CloakBrowser 会话（访问首页
+建 cookie，后续页复用同一 thread-local context，冷请求是 UK 高失败率主因）；
+每页 CloakBrowser 主通道 + BrowserAct 兜底（原单一通道被拦即失败）。
+UK 反爬最严，curl_cffi 直连必被拦（3.8KB 挑战页）。
 
 用法: python3 bestseller_snapshot.py
 """
@@ -25,7 +28,7 @@ from bs4 import BeautifulSoup
 
 BASE = Path(__file__).parent
 sys.path.insert(0, str(BASE / "sources"))
-from amazon_uk import _cloakbrowser_fetch, AMAZON_URLS  # noqa: E402
+from amazon_uk import _cloakbrowser_fetch, _get_browser, AMAZON_URLS  # noqa: E402
 
 SNAP_DIR = BASE / "data" / "bestseller_snapshots"
 TOP_N = 50
@@ -99,6 +102,28 @@ def compute_streak(asin, snapshots, date, channel="categories"):
     return streak
 
 
+def _fetch_page_uk(url):
+    """UK 快照专用抓取：CloakBrowser 主通道 + BrowserAct 兜底。
+
+    2026-12-10 优化：原脚本只用 _cloakbrowser_fetch 单一通道，被拦即失败。
+    BrowserAct 指纹不同（慢但能过），作为兜底通道。预热见 main()。
+    """
+    html = _cloakbrowser_fetch(url)
+    if html:
+        return html
+    # 兜底：BrowserAct（慢，不同指纹）
+    try:
+        from browseract_fetcher import is_available, fetch_page_html
+        if is_available():
+            html = fetch_page_html(url)
+            if html:
+                print(f"  BrowserAct 兜底 OK (len={len(html)})", file=sys.stderr)
+                return html
+    except Exception as e:
+        print(f"  BrowserAct 兜底异常: {str(e)[:60]}", file=sys.stderr)
+    return ""
+
+
 def main():
     today = datetime.now()
     today_str = today.strftime("%Y-%m-%d")
@@ -116,6 +141,25 @@ def main():
     n_pages = len(bsr_cats) + len(nr_cats)
     print(f"📸 UK 榜单快照 {today_str}（{len(bsr_cats)}+{len(nr_cats)} 个类目页，双渠道）...")
     import time, random
+    # 2026-12-10: 会话预热——先访问 UK 首页建 cookie，后续类目页复用同一
+    # thread-local 浏览器 context（冷请求是 UK 高失败率主因，DE 同款范式）。
+    # 预热失败不致命，继续走原逻辑。
+    try:
+        browser, ctx = _get_browser()
+        page = ctx.new_page()
+        page.goto("https://www.amazon.co.uk/", timeout=30000)
+        page.wait_for_timeout(1500)
+        try:
+            accept = page.query_selector("#sp-cc-accept")
+            if accept:
+                accept.click()
+                page.wait_for_timeout(500)
+        except Exception:
+            pass
+        page.close()
+        print("  🔥 UK 会话已预热（首页 cookie 已建）", file=sys.stderr)
+    except Exception as e:
+        print(f"  🔥 UK 预热失败，按原逻辑冷启动: {str(e)[:60]}", file=sys.stderr)
     # 2026-12-07: 间隔加大+随机抖动（Amazon 限流按短窗口频率触发），重试 20-30s、类目间 25-45s。
     # 2026-12-08 页数翻倍（bsr+nr），deadline 480→840s，仍留足发现任务前窗口
     deadline = time.time() + 840
@@ -128,21 +172,21 @@ def main():
                 break
             cat = key.split("|")[0]
             items = []
-            # 每个类目最多 2 次尝试，尝试间隔 20-30s 随机，类目间 25-45s 随机
-            for attempt in range(2):
-                html = _cloakbrowser_fetch(url)
+            # 每个类目最多 3 次尝试（2026-12-10 对齐 DE），尝试间隔 20-30s 随机，类目间 25-45s 随机
+            for attempt in range(3):
+                html = _fetch_page_uk(url)
                 if html:
                     items = parse_bestsellers(html)
                     if items:
                         break
-                if attempt < 1:
+                if attempt < 2:
                     time.sleep(random.uniform(20, 30))
             snapshot[snap_key][cat] = [{"rank": r, "asin": a, "title": t, "image_url": i} for r, a, t, i in items]
             _done += 1
             if items:
                 print(f"  ✅ [{label}] {cat}: {len(items)} 个 ASIN")
             else:
-                print(f"  ⚠️ [{label}] {cat}: 2 次尝试均失败（反爬/网络），次日重试")
+                print(f"  ⚠️ [{label}] {cat}: 3 次尝试均失败（反爬/网络），次日重试")
             time.sleep(random.uniform(25, 45))
 
     fn = SNAP_DIR / f"{today_str}.json"
