@@ -121,7 +121,9 @@ def test_scanner_has_no_sigalrm():
 def test_scanner_uses_portable_timeout():
     src = (BASE / 'run_scan_v2.py').read_text(encoding='utf-8')
     assert 'concurrent.futures' in src
-    assert 'TimeoutError' in src
+    # 2026-12-11：超时实现已从 TimeoutError 子句改为 daemon 线程 + join(timeout)
+    # （12-07 修复非守护线程挂死进程），断言对齐当前机制
+    assert 'daemon=True' in src
 
 
 def test_all_python_files_parse():
