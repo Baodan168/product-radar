@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at": "2026-12-11T08:45:00+08:00",
+  "updated_at": "2026-12-11T08:46:00+08:00",
   "scan_date": "2026-12-11",
   "scan_time": "08:35",
   "summary": "今日扫描Amazon UK榜单趋势+TikTok UK趋势+1688供应链+16类目需求库。候选5个方向，关键词量化验证（keyword_validate.py）：PASS 4个（wreath ring 月搜19,155、wreath making supplies 月搜53,114购买率8.42%、mini resin animals 月搜7,952、gift bags 月搜45,568、wicker basket 月搜24,400）、NO_DATA 1个（thumb knife，无数据已剔除）。14天品类去重检查通过：12-07~12-10无主品类冲突（12-10花艺铁丝与本次wreath ring为主品类不同的互补品：线材vs底环，非重复推荐）。最终输出4个机会：wreath ring（strong_buy）、mini resin animals（buy）、gift bags（watch）、wicker basket（watch）。红线检查：4个均为非电子无电池无液体轻小件，包装≤32×22×6cm可走空运。利润口径：佣金按家居/手工8%计，FBA Small Standard费用按轻小件标准，定价落在£5.99-12.99价格带（wicker basket均价£15.99超带，需小号差异化定价拉回带内）。",
@@ -86,7 +86,7 @@
     {
       "keyword": "小号藤编收纳篮",
       "keyword_cn": "小号藤编收纳篮（桌面/置物）",
-      "amazon_keyword": "small wicker storage basket",
+      "amazon_keyword": "small wicker basket storage organizer",
       "search_1688": "藤编收纳篮 小号 手工 批发",
       "demand_signals": [
         "类目需求库Storage：wicker basket 月搜24,400、mom 0.34；wicker mom 1.27——藤编收纳近3月环比上升（来源：category_trends/UK/_index.json）",
