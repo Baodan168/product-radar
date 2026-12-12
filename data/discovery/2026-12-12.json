@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-12",
+  "updated_at": "2026-12-12T08:40:00+08:00",
+  "scan_date": "2026-12-12",
+  "scan_time": "2026-12-12 08:40 CST",
+  "summary": "2026-12-12 UK选品发现：基于bestseller榜单摘要（连续上榜信号）+16类目需求库（Crafts类目wreath系列mom+14~16为全库最强）+ABA关键词验证（5词全部PASS）。发现5个机会：圣诞花环制作套件（强买）、圣诞花环扎带、Karcher窗吸替换刮条、黄麻绳编织、自粘防水贴膜（观察）。全部为非电子、非液体轻小件，符合≤200g/≤32×22×6cm约束。14天品类去重已执行，5项均为新品，0复扫。",
+  "trend_forecast": "① 第4-5周（2027-01-09~01-22）新年翻新清洁窗口：驱动事件为元旦后英国家庭「new year reset」深度清洁与厨房/家具翻新，TikTok/Pinterest上 kitchen refresh、contact paper 内容进入年度峰值，租赁房翻新需求同步上行。品类方向：自粘防水贴膜（sticky back plastic）、厨房收纳小件。最晚空运下单死线12/22（窗口开始1/9倒推3周：备货+空运10-15天+入仓上架≈3周）。② 第5-6周（2027-01-16~01-29）开年手作编织潮：驱动事件为圣诞手作热度延续——Hobbycraft节后财报显示wreath-making kits与手作材料持续上行，「Tom Daley效应」带动编织类内容，一月中旬为新年DIY采购高峰，黄麻绳编织壁挂教程视频量处于高位。品类方向：黄麻绳多卷装+编织配件、macrame基础材料包。死线12/29。③ 第7-8周（2027-01-30~02-13）情人节DIY礼物窗口：驱动事件为2月14日情人节，手作礼物、个性化小家居装饰的搜索在1月底至2月初上行，与1688小批量定制配件对齐。品类方向：编织/手作材料包、节庆小家居装饰。死线01/16。④ 第4周起全年长尾：驱动事件为Karcher窗吸在英保有量持续扩大，刮条/胶条为高复购消耗件，1月深度清洁季叠加一次小峰（ABA购买率4.98%、环比+0.5%）。品类方向：窗吸替换刮条/胶条配件。死线12/22。注意：圣诞花环制作套件主峰在12月圣诞前，不进入4-8周窗口，12/19前未入仓则放弃本轮，等2027年10月重启。",
+  "insights": [
+    {
+      "keyword": "圣诞花环制作套件",
+      "keyword_cn": "圣诞花环制作套件/材料包",
+      "amazon_keyword": "christmas wreath making kit",
+      "search_1688": "圣诞花环制作材料包 泡沫花环圈 配件套装",
+      "demand_signals": [
+        "「类目库」Crafts类目：wreath making supplies mom +14.05、wreath making kit mom +16.62、wreath ring mom +3.99，为全部16类目中最强环比信号（2026-12-09更新）",
+        "「ABA验证」christmas wreath making kit 月搜索1,511、购买率4.93%、均价£9.49、Top3点击集中度仅12%（2026-12-12 keyword_validate，PASS）",
+        "「榜单摘要」花环制作相关条目连续4天新上榜（wreath ring/garland ties多条streak 4，榜单无记忆下连续上榜=真趋势）",
+        "「站外」Hobbycraft 2025圣诞季wreath-making kits销量激增、velvet ribbon +206%（internetretailing.net 2026-01）；Smithers-Oasis 2026-06推出Grab and Go Wreath Kits，零售端正式进场",
+        "「竞品」Amazon UK：Fox·Bunny 248件套£13.99/262评4.5★、Trimits pom pom套装£15.35/49评、3D fabric poke kit £17.99"
+      ],
+      "trend_score": 90,
+      "trend_direction": "上升（圣诞旺季加速）",
+      "reason": "类目库mom+14~16为全库最强且正值圣诞前3周主峰，现在入场正好赶在12/25前出单；ABA购买率4.93%+Top3仅12%意味着需求真实且无品牌垄断，竞品集中在£13-18带，£9.49均价带供给不足，是确定性最强的旺季品类。",
+      "action": "322店主推（圣诞主峰确定性最高，成熟店吃确定性），定价£9.49-9.99；1688搜「圣诞花环制作材料包 泡沫花环圈+配件」，选25cm泡沫圈+小件配件控制整包≤200g、包装≤32×22×6cm（避免金属圈+松枝大套件超重）；首批40-50套，12/19前空运下单，12/24前上架。",
+      "competition": "Top3点击集中度仅12%，极度分散、无头部品牌；在售竞品多为新上架中小卖家，评论数普遍<300；价格带£13-18集中，£9-10带竞争薄弱，差异化空间大。",
+      "signal_scores": {
+        "trend": 90,
+        "gap": 78,
+        "profit": 82,
+        "final": 85,
+        "recommendation": "strong_buy",
+        "profit_window": "12月圣诞主峰，12/19前必须入仓"
+      }
+    },
+    {
+      "keyword": "圣诞花环扎带（楼梯栏杆装饰）",
+      "keyword_cn": "圣诞花环扎带/栏杆装饰扎带",
+      "amazon_keyword": "christmas garland ties for stairs",
+      "search_1688": "圣诞花环扎带 蝴蝶结缎带扎带 可调节",
+      "demand_signals": [
+        "「ABA验证」christmas garland ties for stairs 月搜索1,460、均价£7.99、Top3点击集中度36%（2026-12-12 keyword_validate，PASS）",
+        "「榜单摘要」garland ties相关新条目连续4天上榜（Kitchen类streak_top_nr中8条含garland ties），节庆装饰材料集群上扬",
+        "「榜单摘要」同榜jute twine/cotton twine连续4天多条新上榜，装饰扎带与绳材互为拉动",
+        "「竞品」Amazon UK多条garland ties新品上架，价格£6-12，评论普遍<100，新品窗口期明确"
+      ],
+      "trend_score": 82,
+      "trend_direction": "上升",
+      "reason": "榜单连续4天多条新上榜是节庆材料集群上扬的直接证据；均价£7.99正好落在价格带中段，竞品评论普遍浅，现在用新链接入场能吃到12月装饰季末段+明年复购的双重流量。",
+      "action": "007店测品（增长店测新），定价£7.99；1688搜「圣诞花环扎带 蝴蝶结缎带扎带 可调节」，选10只装+可重复使用款；首批20-30套，12/19前空运下单，12/24前上架。",
+      "competition": "Top3集中度36%中等；在售多为新品、评论浅（多数<100），无绝对头部；同品类新品持续入场但价格带未打透，先发链接有窗口。",
+      "signal_scores": {
+        "trend": 82,
+        "gap": 75,
+        "profit": 85,
+        "final": 80,
+        "recommendation": "buy",
+        "profit_window": "12月中-12/25装饰主峰，12/19前入仓"
+      }
+    },
+    {
+      "keyword": "Karcher窗吸替换刮条",
+      "keyword_cn": "Karcher窗吸替换胶条/刮片",
+      "amazon_keyword": "karcher window vac replacement blade",
+      "search_1688": "窗吸刮条 硅胶刮片 280mm 通用替换",
+      "demand_signals": [
+        "「ABA验证」karcher window vac 月搜索58,214、购买率4.98%、环比+0.5%、均价£25.95（2026-12-12 keyword_validate，PASS）——5个词中基础盘最硬",
+        "「类目库」DIY类目：karcher window vac mom +0.88、近3月搜索58,214，高搜索量高增长",
+        "「榜单摘要」Karcher配件类条目新上榜持续，替换件为消耗型复购需求",
+        "「竞品」Kärcher官方2件套£8.39/6,135评4.6★；第三方Masterpart £12.99仅7评、Dozylive £13/86评——第三方供给少、评价浅，低价切入空间明确"
+      ],
+      "trend_score": 80,
+      "trend_direction": "缓升（全年长尾+1月深清洁小峰）",
+      "reason": "5.8万月搜+4.98%购买率是最硬的基础盘，且刮条是高复购消耗件、不受节庆季节性约束；第三方配件评价普遍极浅（7评/86评），用£9.99低价截官方设备流量，现在切入可在1月深度清洁季前完成入仓。",
+      "action": "322店上架（成熟店吃长尾复购），定价£9.99-10.99（2件套+附赠清洁布做差异化）；1688搜「窗吸刮条 硅胶刮片 280mm 通用」，确认适配WV2/WV5主流型号；首批30-40套，12/22前空运下单，按消耗件节奏滚动补货。",
+      "competition": "官方Kärcher一家独大（6,135评），但官方只卖£8.39基础款、不做组合差异化；第三方供给少、评论浅，组合装+低评论竞争窗口存在，注意与官方做型号适配说明降低退货。",
+      "signal_scores": {
+        "trend": 80,
+        "gap": 68,
+        "profit": 85,
+        "final": 78,
+        "recommendation": "buy",
+        "profit_window": "全年长尾+1月深清洁小峰，12/22前入仓"
+      }
+    },
+    {
+      "keyword": "黄麻绳（手作编织）",
+      "keyword_cn": "黄麻绳/编织绳卷",
+      "amazon_keyword": "jute twine roll for crafts",
+      "search_1688": "黄麻绳 2mm 100米 卷装 手作",
+      "demand_signals": [
+        "「ABA验证」jute twine 月搜索4,309、购买率6.71%（5个词中最高）、环比+0.3%、均价£6.32（2026-12-12 keyword_validate，PASS）",
+        "「榜单摘要」jute twine/rope连续4天多条新上榜（250m大卷、4卷装、绿色麻绳等新品持续入场）",
+        "「类目库」Crafts类目ribbon/jute系mom+0.34，花环制作趋势直接拉动黄麻绳需求",
+        "「站外」Hobbycraft报告：手作/编织趋势延续（Tom Daley效应），velvet ribbon +206%佐证手作材料整体上行"
+      ],
+      "trend_score": 75,
+      "trend_direction": "上升（双峰：12月装饰+1月手作）",
+      "reason": "购买率6.71%为全场最高，且被花环制作与节庆装饰两个趋势同时拉动，1688成本极低（单卷¥2左右），毛利空间大；均价£6.32低于价格带下限，用多卷组合装把定价拉进£6.99-7.99带，既吃12月装饰又接1月手作。",
+      "action": "007店测品，定价£6.99-7.99（100m 2mm单卷+木夹/标签小配件组合，整包≤200g）；1688搜「黄麻绳 2mm 100米 卷装」；首批20-30套，12/24前空运下单。",
+      "competition": "Top3集中度39%、购买率6.71%说明需求散而真实；在售以单卷基础款为主（£3-6），组合装+配件的差异化供给少，新链接机会明确。",
+      "signal_scores": {
+        "trend": 75,
+        "gap": 60,
+        "profit": 80,
+        "final": 72,
+        "recommendation": "buy",
+        "profit_window": "12月装饰+1月手作双峰，12/24前入仓"
+      }
+    },
+    {
+      "keyword": "自粘防水贴膜",
+      "keyword_cn": "自粘防水贴膜/背胶膜",
+      "amazon_keyword": "self adhesive sticky back plastic",
+      "search_1688": "自粘防水贴膜 40x300cm PVC 透明",
+      "demand_signals": [
+        "「ABA验证」sticky back plastic 月搜索13,889、购买率4.39%，但环比-0.3%（2026-12-12 keyword_validate，PASS）",
+        "「类目库」Office/Home类目sticky back plastic mom+0.73（近3月高增长），但ABA环比已转负，动能减弱",
+        "「竞品」Fantasnight 40×300cm £9.99/2,760评4.3★、Decoroom £9.99/1,302评4.1★——需求真实但头部集中",
+        "「榜单摘要」DIY/Kitchen类无该品类新上榜条目，榜单动能弱于其余四个方向"
+      ],
+      "trend_score": 62,
+      "trend_direction": "高位微降",
+      "reason": "1.4万月搜验证真实需求，但ABA环比-0.3%、榜单无连续上榜、头部评论超2700，属于需求成立但动能转弱的方向；按Lee的决策原则不追弱趋势，仅小批量试单观察1月新年翻新窗口。",
+      "action": "027店小批量试（≤20件，测品启动店标准试单），定价£9.99；1688搜「自粘防水贴膜 40x300cm PVC 透明」；12/22前空运下单，若1月数据弱则放弃、不追加。",
+      "competition": "头部集中（Top3集中度43%，两家头部合计超4,000评），新链接无评论优势，仅靠组合/规格差异化；此方向竞争强度为5项中最高。",
+      "signal_scores": {
+        "trend": 62,
+        "gap": 55,
+        "profit": 78,
+        "final": 65,
+        "recommendation": "watch",
+        "profit_window": "1月新年翻新窗口，12/22前入仓，仅小批量试"
+      }
+    }
+  ]
+}
