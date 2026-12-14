@@ -4,6 +4,10 @@ import json, subprocess, re, sys, random, os, threading, time, urllib.parse
 from pathlib import Path
 
 BASE = Path(__file__).parent.parent
+# 2026-12-14 修复：browseract_fetcher.py 在仓库根目录，导入前先把仓库根加入
+# sys.path（此前调用方只把 sources/ 加入，BrowserAct 兜底层一直 ImportError 失效）
+if str(BASE) not in sys.path:
+    sys.path.insert(0, str(BASE))
 CONFIG = json.loads((BASE / "config.json").read_text())
 
 # Amazon UK URLs with channel type
