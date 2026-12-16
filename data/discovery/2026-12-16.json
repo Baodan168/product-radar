@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-16",
+  "updated_at": "2026-12-16T08:35:00+08:00",
+  "scan_date": "2026-12-16",
+  "scan_time": "08:35",
+  "summary": "四路扫描完成（UK榜单趋势摘要+16类目需求库+TikTok UK+Amazon UK榜单+1688供应链）。ABA关键词量化验证：PASS 5个（反光狗项圈/羊卫生纸架/人道捕鼠器/车用冰铲/旅行急救包），NO_DATA弃用6词（宠物自洁梳/阳光捕手/喷水嘴清洁针等，不写入推荐）。14天品类去重检查：5个方向均不在近14天推荐史内，全部为新品方向。推荐4个buy+1个watch，主抓冬季三大刚需：霜冻车用、室内防鼠、夜间遛狗，辅以节日出行急救包与趣味礼品。",
+  "trend_forecast": "① 1月13日起（第4周窗口）：冬季车用除霜与室内防鼠双高峰。驱动事件：英国1月霜冻加深，圣诞后车辆除冰与居家防鼠需求集中释放；12月ABA已显示car ice scraper排名环比+0.9%、mouse traps indoor月搜1.8万且人道捕鼠器购买率高达15.18%。品类方向：车用冰铲/除霜刷、人道捕鼠器（6只装组合）、车用冬季小工具。最晚空运下单死线12/23（按空运10-15天+入仓上架约3周倒推，1/13前必须完成到仓上架，否则错过霜冻高峰）。② 1月20日起（第5周窗口）：节日出行与新年收纳启动。驱动事件：圣诞-新年假期返程、1月出行整理季，travel first aid kit月搜7099需求稳定，Amazon UK榜单Sports类目92件迷你急救包新上榜验证品类活跃。品类方向：迷你旅行急救包（选无药版，仅包扎耗材）、出行收纳小件。最晚空运下单死线12/27。③ 2月3日起（第6-7周窗口）：冬季夜间遛狗安全与趣味礼品延续。驱动事件：2月仍是英国夜长遛狗高峰，宠物夜间出行需求承接类目库dog lights for night walking环比+1303%的底层趋势（电子款禁做，反光平替持续受益）；情人节前趣味礼品搜索开始预热（类目库sister gifts环比+0.68、personalised gifts环比+2.43）。品类方向：反光狗项圈、羊卫生纸架等novelty礼物、礼盒化趣味家居。最晚空运下单死线1/13。④ 2月10-16日（第8周窗口）：情人节礼物冲刺周。驱动事件：2月14日情人节前一周礼品搜索达峰值，个性化与趣味礼物承接溢出需求，personalised gifts近3月环比+2.43为全库最高增速词。品类方向：可定制/礼盒化趣味家居小件、宠物配件的礼品包装款、反光遛狗装备的情侣/家庭组合装。最晚空运下单死线1/20。以上窗口均按空运10-15天+入仓上架约3周倒推，1月中旬之后新下单将赶不上对应旺季，采购必须按死线执行，过线窗口不再推荐。",
+  "insights": [
+    {
+      "keyword": "reflective dog collar",
+      "keyword_cn": "反光狗项圈（夜间遛狗安全）",
+      "amazon_keyword": "reflective dog collar night walking",
+      "search_1688": "反光狗项圈 编织 调节 铃铛",
+      "demand_signals": [
+        "类目库：Pets类目「dog lights for night walking」月搜23521、近3月环比+13.03、「light up dog collar」月搜41340、环比+9.7——夜间遛狗安全需求爆发，电子发光款禁做，反光款承接同一底层需求（来源：类目库）",
+        "ABA量化验证：reflective dog collar月搜3255、均价£8.99、购买率12.07%、排名环比-0.1%——需求稳定有量（来源：keyword_validate）",
+        "TikTok UK：宠物用品为TikTok UK头部品类，FindNiche 12-01英国宠物用品Top100榜单中出行/护理类大量在榜，7天订单量达千级（来源：FindNiche TikTok榜单）",
+        "1688供应链：反光编织项圈¥0.68-2.9多款现货、48小时发货，义乌/东莞产业带成熟（来源：1688）"
+      ],
+      "trend_score": 85,
+      "trend_direction": "上升（承接电子款被禁的溢出需求，冬季遛狗高峰延续至2月）",
+      "reason": "类目库最强信号dog lights（mom+1303%）指向夜间遛狗安全，但电子发光款违反选品红线；反光项圈是同需求、无电子、轻小（约60g）、宠物佣金仅5%的合规平替，竞争集中度仅20%极度分散，现在入场正好承接电子款让出的需求。",
+      "action": "007店测品，首单20件空运试单；定价£8.99；1688采购关键词「反光狗项圈 编织 调节」；12/23前完成空运下单（赶1月中遛狗高峰窗口），看出单与复购再决定补货。",
+      "competition": "Top3点击集中度仅20%——极度分散，无头部品牌垄断，大量白牌在售，新卖家可入；差异化靠「反光+铃铛+多尺寸可调+夜间遛狗场景主图」。",
+      "signal_scores": {
+        "trend": 85,
+        "gap": 78,
+        "profit": 82,
+        "final": 82,
+        "recommendation": "buy",
+        "profit_window": "12月中-2月（冬季遛狗高峰）"
+      }
+    },
+    {
+      "keyword": "sheep toilet roll holder",
+      "keyword_cn": "羊卫生纸架（趣味novelty礼物）",
+      "amazon_keyword": "sheep toilet roll holder gift",
+      "search_1688": "绵羊纸巾架 壁挂 创意",
+      "demand_signals": [
+        "ABA量化验证：sheep toilet roll holder月搜5000、均价£10.99、购买率4.50%、排名环比-0.2%（来源：keyword_validate）",
+        "类目库：Home类目「sister gifts」环比+0.68、「personalised gifts」环比+2.43——趣味/情感礼物搜索高增长（来源：类目库）",
+        "Amazon UK：趣味礼品处于上升通道——Funny Coasters 4.8分冲上Kitchen Tools & Gadgets第1、Snort Funny桌游冲上Home & Kitchen第2（来源：Amazon UK Best Sellers 12-15）",
+        "1688供应链：绵羊纸巾架义乌购¥12.2、chinagoods ¥12.5-18.5有货（来源：1688/义乌购）"
+      ],
+      "trend_score": 72,
+      "trend_direction": "平稳偏升（novelty礼物季支撑，冬季礼赠场景延续）",
+      "reason": "趣味礼物是当前Amazon UK上升最快的细分（搞笑杯垫、桌游霸榜），羊卫生纸架自带话题性和送礼属性，ABA有5000月搜的真实需求；但Top3集中度55%偏高、购买率4.5%一般，且义乌购页面标注1kg/件需核实单件净重，故列观察位先验货再动。",
+      "action": "007店观察位：先向供应商寄样核实单件净重≤200g（义乌购1kg为整包重量，以单件实重为准）；通过后定价£10.99，首单20件空运；1688采购关键词「绵羊纸巾架 壁挂 创意」；12/27前完成样品确认。",
+      "competition": "Top3点击集中度55%——头部集中，需礼盒化包装+多色组合做差异化才能突破；竞品多为义乌白牌，无强品牌。",
+      "signal_scores": {
+        "trend": 72,
+        "gap": 60,
+        "profit": 78,
+        "final": 70,
+        "recommendation": "watch",
+        "profit_window": "12月-2月（趣味礼品季）"
+      }
+    },
+    {
+      "keyword": "humane mouse trap",
+      "keyword_cn": "人道捕鼠器（冬季室内防鼠）",
+      "amazon_keyword": "humane mouse trap indoor live catch",
+      "search_1688": "猛咬式捕鼠器 6只装 跨境",
+      "demand_signals": [
+        "ABA量化验证：humane mouse trap月搜4314、购买率15.18%（本轮所有候选最高）、均价£9.99、环比+0.1%（来源：keyword_validate）",
+        "ABA量化验证：mouse traps indoor月搜18135、购买率12.63%、均价£10.94——大词基本盘稳（来源：keyword_validate）",
+        "Amazon UK：Garden新releases出现Roshield捕鼠毒饵(£5.99)、Racan人道捕鼠笼(£10.99)——冬季防鼠品类新入场者增多，需求活跃（来源：Amazon UK新releases）",
+        "1688供应链：猛咬式高灵敏塑料鼠夹6只装¥18（单只50g、11×4.8×3.6cm，轻小合规）、小号鼠夹¥1.7起（来源：1688/义乌购）"
+      ],
+      "trend_score": 88,
+      "trend_direction": "上升（12月-2月冬季室内防鼠高峰，购买率全候选最高）",
+      "reason": "冬季是英国室内鼠患高峰，人道捕鼠器购买率15.18%为本轮最高，说明搜索该词的人下单意愿极强；6只装组合客单价与差异化空间大，品类竞争分散（Top3集中度33%）且新入场者多，正好在霜冻季前入场。",
+      "action": "027店启动，首单30件空运试单；定价£9.99（6只装组合）；1688采购关键词「猛咬式捕鼠器 6只装 跨境」；12/23前完成空运下单（赶1月防鼠高峰），按出单节奏决定是否补第二批。",
+      "competition": "Top3点击集中度33%——分散，Roshield/Racan等新入场者证明品类未固化；避开与粘鼠板、毒饵同图竞争，主打「人道活捕+可重复使用+宠物友好」。",
+      "signal_scores": {
+        "trend": 88,
+        "gap": 80,
+        "profit": 85,
+        "final": 86,
+        "recommendation": "buy",
+        "profit_window": "12月-2月（冬季防鼠高峰）"
+      }
+    },
+    {
+      "keyword": "car ice scraper",
+      "keyword_cn": "车用冰铲（冬季除霜）",
+      "amazon_keyword": "car ice scraper de froster winter",
+      "search_1688": "汽车除雪铲 除冰 不伤玻璃",
+      "demand_signals": [
+        "ABA量化验证：car ice scraper月搜20434、排名环比+0.9%（本轮最强上升信号）、购买率8.25%、均价£8.40（来源：keyword_validate）",
+        "榜单摘要：DIY类目连续2天在榜含车用冬季工具，汽车冬季护理需求启动（来源：trend_digest streak_top）",
+        "Amazon UK：Hot New Releases大量冬季车用/保暖品类上架，卖家侧已在抢冬季窗口（来源：Amazon UK新releases）",
+        "1688供应链：除雪除冰铲¥2.85-6.18多款现货，义乌智驭成交1239-5760笔，供应链成熟（来源：1688）"
+      ],
+      "trend_score": 92,
+      "trend_direction": "强上升（霜冻季启动，排名环比+0.9%且12-2月为年度峰值）",
+      "reason": "这是本轮最强的时点信号：ABA月搜2万+且环比仍在上升，12月中下旬英国进入霜冻期，冰铲是即时刚需、单价£8.40在价格带内、Top3集中度34%竞争分散，1688¥3左右采购毛利空间大，现在是最佳的入场窗口。",
+      "action": "027店启动，首单30件空运试单；定价£8.49；1688采购关键词「汽车除雪铲 除冰 不伤玻璃」；12/23前完成空运下单（霜冻高峰1月到仓即卖），2月视余量清货。",
+      "competition": "Top3点击集中度34%——分散，多为义乌白牌；差异化主打「不伤玻璃+可伸缩+双头」，避开廉价单头款的价格战。",
+      "signal_scores": {
+        "trend": 92,
+        "gap": 76,
+        "profit": 80,
+        "final": 84,
+        "recommendation": "buy",
+        "profit_window": "12月-2月（霜冻季峰值）"
+      }
+    },
+    {
+      "keyword": "travel first aid kit",
+      "keyword_cn": "迷你旅行急救包",
+      "amazon_keyword": "travel first aid kit compact",
+      "search_1688": "迷你急救包 八件套 无药版",
+      "demand_signals": [
+        "ABA量化验证：travel first aid kit月搜7099、均价£10.81、购买率6.58%、环比-0.1%——需求稳定有量（来源：keyword_validate）",
+        "Amazon UK：Sports类目General Medi 92件迷你急救包新上榜，头部listing销量上升验证品类活跃（来源：trend_digest new_entries）",
+        "类目库：Travel类目需求稳定，圣诞-新年出行季带动急救/出行收纳搜索（来源：类目库）",
+        "1688供应链：八件套迷你急救包¥3.00（16×11cm、毛重91g，轻小合规）、EVA款¥5.00有货（来源：1688/义乌购）"
+      ],
+      "trend_score": 78,
+      "trend_direction": "平稳（节日出行季支撑，需求全年稳定）",
+      "reason": "急救包是全年稳定刚需+节日出行叠加，Amazon UK榜单新上榜验证活跃；采购价极低（¥3）、毛利空间大，12月中下单赶上圣诞-新年出行与1月返程高峰；需选无药版避免触发禁售词，差异化靠套装件数与分类隔层。",
+      "action": "007店测品，首单20件空运试单；定价£10.99；1688采购关键词「迷你急救包 八件套」，务必选无药版（仅包扎耗材，避免含药品触发禁售词）；12/27前完成空运下单。",
+      "competition": "Top3点击集中度46%——中高，General Medi等品牌占位；用「92件大套装+分类隔层+赠品」打差异化，避开低价小件的红海。",
+      "signal_scores": {
+        "trend": 78,
+        "gap": 68,
+        "profit": 84,
+        "final": 78,
+        "recommendation": "buy",
+        "profit_window": "12月-1月（节日出行+新年）"
+      }
+    }
+  ]
+}
