@@ -1,0 +1,808 @@
+{
+  "scan_date": "2026-12-17",
+  "scan_time": "17:10",
+  "scan_ts": "2026-12-17_1710",
+  "stats": {
+    "total_scanned": 65,
+    "passed_filter": 0,
+    "rejected": 65,
+    "channels": {},
+    "detail_reject": {},
+    "theme_trimmed": [],
+    "trend_categories": {
+      "kitchen": 100,
+      "pets": 100,
+      "phone": 100,
+      "lighting": 95,
+      "home decor": 95,
+      "crafts": 85
+    },
+    "supply_demand": {
+      "pets": {
+        "ratio": 22.6,
+        "demand": 100,
+        "supply": 82,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "home decor": {
+        "ratio": 9.0,
+        "demand": 95,
+        "supply": 38414,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "garden": {
+        "ratio": 8.2,
+        "demand": 70,
+        "supply": 5182,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "lighting": {
+        "ratio": 7.7,
+        "demand": 95,
+        "supply": 224809,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "kitchen": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "car": {
+        "ratio": 0,
+        "demand": 75,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "crafts": {
+        "ratio": 0,
+        "demand": 85,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "phone": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      }
+    },
+    "divergences": {
+      "kitchen": {
+        "current_heat": 100,
+        "previous_heat": 89,
+        "heat_change_pct": 12.4,
+        "direction": "stable",
+        "dates": [
+          "2026-12-16_1710",
+          "2026-12-17_0815"
+        ]
+      },
+      "car": {
+        "current_heat": 58,
+        "previous_heat": 61,
+        "heat_change_pct": -4.9,
+        "direction": "stable",
+        "dates": [
+          "2026-12-16_1710",
+          "2026-12-17_0815"
+        ]
+      },
+      "office": {
+        "current_heat": 86,
+        "previous_heat": 89,
+        "heat_change_pct": -3.4,
+        "direction": "stable",
+        "dates": [
+          "2026-12-16_1710",
+          "2026-12-17_0815"
+        ]
+      },
+      "lighting": {
+        "current_heat": 100,
+        "previous_heat": 100,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-16_1710",
+          "2026-12-17_0815"
+        ]
+      },
+      "pets": {
+        "current_heat": 100,
+        "previous_heat": 100,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-16_1710",
+          "2026-12-17_0815"
+        ]
+      },
+      "sports": {
+        "current_heat": 39,
+        "previous_heat": 66,
+        "heat_change_pct": -40.9,
+        "direction": "falling",
+        "dates": [
+          "2026-12-16_1710",
+          "2026-12-17_0815"
+        ]
+      },
+      "phone": {
+        "current_heat": 91,
+        "previous_heat": 100,
+        "heat_change_pct": -9.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-16_1710",
+          "2026-12-17_0815"
+        ]
+      },
+      "beauty": {
+        "current_heat": 58,
+        "previous_heat": 81,
+        "heat_change_pct": -28.4,
+        "direction": "falling",
+        "dates": [
+          "2026-12-16_1710",
+          "2026-12-17_0815"
+        ]
+      },
+      "kitchen_gadgets": {
+        "current_heat": 5,
+        "previous_heat": 24,
+        "heat_change_pct": -79.2,
+        "direction": "falling",
+        "dates": [
+          "2026-12-16_1710",
+          "2026-12-17_0815"
+        ]
+      },
+      "eco": {
+        "current_heat": 72,
+        "previous_heat": 83,
+        "heat_change_pct": -13.3,
+        "direction": "stable",
+        "dates": [
+          "2026-12-16_1710",
+          "2026-12-17_0815"
+        ]
+      },
+      "cleaning": {
+        "current_heat": 44,
+        "previous_heat": 58,
+        "heat_change_pct": -24.1,
+        "direction": "falling",
+        "dates": [
+          "2026-12-16_1710",
+          "2026-12-17_0815"
+        ]
+      },
+      "crafts": {
+        "current_heat": 100,
+        "previous_heat": 84,
+        "heat_change_pct": 19.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-16_1710",
+          "2026-12-17_0815"
+        ]
+      },
+      "bathroom": {
+        "current_heat": 34,
+        "previous_heat": 64,
+        "heat_change_pct": -46.9,
+        "direction": "falling",
+        "dates": [
+          "2026-12-16_1710",
+          "2026-12-17_0815"
+        ]
+      },
+      "travel": {
+        "current_heat": 39,
+        "previous_heat": 46,
+        "heat_change_pct": -15.2,
+        "direction": "stable",
+        "dates": [
+          "2026-12-16_1710",
+          "2026-12-17_0815"
+        ]
+      },
+      "seasonal": {
+        "current_heat": 82,
+        "previous_heat": 87,
+        "heat_change_pct": -5.7,
+        "direction": "stable",
+        "dates": [
+          "2026-12-16_1710",
+          "2026-12-17_0815"
+        ]
+      },
+      "garden": {
+        "current_heat": 91,
+        "previous_heat": 88,
+        "heat_change_pct": 3.4,
+        "direction": "stable",
+        "dates": [
+          "2026-12-16_1710",
+          "2026-12-17_0815"
+        ]
+      },
+      "bedding": {
+        "current_heat": 82,
+        "previous_heat": 87,
+        "heat_change_pct": -5.7,
+        "direction": "stable",
+        "dates": [
+          "2026-12-16_1710",
+          "2026-12-17_0815"
+        ]
+      },
+      "home decor": {
+        "current_heat": 82,
+        "previous_heat": 89,
+        "heat_change_pct": -7.9,
+        "direction": "stable",
+        "dates": [
+          "2026-12-16_1710",
+          "2026-12-17_0815"
+        ]
+      },
+      "storage": {
+        "current_heat": 44,
+        "previous_heat": 72,
+        "heat_change_pct": -38.9,
+        "direction": "falling",
+        "dates": [
+          "2026-12-16_1710",
+          "2026-12-17_0815"
+        ]
+      },
+      "baby": {
+        "current_heat": 10,
+        "previous_heat": 58,
+        "heat_change_pct": -82.8,
+        "direction": "falling",
+        "dates": [
+          "2026-12-16_1710",
+          "2026-12-17_0815"
+        ]
+      }
+    },
+    "gap_opportunities": 13
+  },
+  "products": [],
+  "gaps": [
+    {
+      "keyword": "kitchen",
+      "category": "kitchen",
+      "heat": 100,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "mug",
+        "gadget",
+        "kitchen",
+        "organiser"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "gadget",
+        "kitchen",
+        "organiser"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=gadget",
+      "url_google": "https://trends.google.com/trends/explore?q=gadget&geo=GB"
+    },
+    {
+      "keyword": "phone",
+      "category": "phone",
+      "heat": 100,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "charger",
+        "ring light",
+        "phone",
+        "earbuds",
+        "stand"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 6,
+      "suggestions": [
+        "phone charger",
+        "wireless charger",
+        "car charger",
+        "ring light",
+        "phone case",
+        "phone holder",
+        "phone stand",
+        "earbuds case"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=phone+charger",
+      "url_google": "https://trends.google.com/trends/explore?q=phone+charger&geo=GB"
+    },
+    {
+      "keyword": "crafts",
+      "category": "crafts",
+      "heat": 85,
+      "score": 73,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "craft",
+        "tape",
+        "art",
+        "brush",
+        "stickers"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "craft knife",
+        "craft supplies",
+        "DIY craft kit",
+        "washi tape",
+        "decorative tape",
+        "masking tape",
+        "art supplies",
+        "paint set"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 85,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=craft+knife",
+      "url_google": "https://trends.google.com/trends/explore?q=craft+knife&geo=GB"
+    },
+    {
+      "keyword": "eco",
+      "category": "eco",
+      "heat": 80,
+      "score": 71,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "reusable",
+        "eco"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 6,
+      "suggestions": [
+        "reusable food wrap",
+        "reusable straws",
+        "reusable bags",
+        "eco products",
+        "reusable bag",
+        "bamboo products"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 80,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=reusable+food+wrap",
+      "url_google": "https://trends.google.com/trends/explore?q=reusable+food+wrap&geo=GB"
+    },
+    {
+      "keyword": "seasonal",
+      "category": "seasonal",
+      "heat": 80,
+      "score": 71,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "gift",
+        "christmas"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 5,
+      "suggestions": [
+        "gift ideas",
+        "gift set",
+        "gift box",
+        "christmas decoration",
+        "christmas gift",
+        "christmas stocking"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 80,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=gift+ideas",
+      "url_google": "https://trends.google.com/trends/explore?q=gift+ideas&geo=GB"
+    },
+    {
+      "keyword": "car",
+      "category": "car",
+      "heat": 75,
+      "score": 70,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "car",
+        "organiser"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "car accessories",
+        "car organizer",
+        "car phone holder",
+        "organiser"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 75,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=car+accessories",
+      "url_google": "https://trends.google.com/trends/explore?q=car+accessories&geo=GB"
+    },
+    {
+      "keyword": "office",
+      "category": "office",
+      "heat": 75,
+      "score": 70,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "organiser",
+        "laptop",
+        "desk",
+        "pen"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 5,
+      "suggestions": [
+        "organiser",
+        "laptop stand",
+        "laptop sleeve",
+        "laptop cooler",
+        "desk organizer",
+        "desk lamp",
+        "desk mat",
+        "pen holder"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 75,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=organiser",
+      "url_google": "https://trends.google.com/trends/explore?q=organiser&geo=GB"
+    },
+    {
+      "keyword": "bedding",
+      "category": "bedding",
+      "heat": 50,
+      "score": 61,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "pillow",
+        "duvet",
+        "blanket",
+        "bedding",
+        "throw"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 4,
+      "suggestions": [
+        "pillow",
+        "duvet",
+        "blanket",
+        "bedding",
+        "throw"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 50,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=pillow",
+      "url_google": "https://trends.google.com/trends/explore?q=pillow&geo=GB"
+    },
+    {
+      "keyword": "storage",
+      "category": "storage",
+      "heat": 50,
+      "score": 61,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "box",
+        "storage",
+        "basket",
+        "organiser"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 5,
+      "suggestions": [
+        "food storage",
+        "kitchen storage",
+        "container set",
+        "basket",
+        "organiser"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 50,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=food+storage",
+      "url_google": "https://trends.google.com/trends/explore?q=food+storage&geo=GB"
+    },
+    {
+      "keyword": "beauty",
+      "category": "beauty",
+      "heat": 45,
+      "score": 60,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "nail",
+        "organiser",
+        "skincare",
+        "brush",
+        "hair"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 4,
+      "suggestions": [
+        "nail art kit",
+        "nail tools",
+        "nail stickers",
+        "organiser",
+        "face roller",
+        "gua sha",
+        "face mask",
+        "brush"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 45,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=nail+art+kit",
+      "url_google": "https://trends.google.com/trends/explore?q=nail+art+kit&geo=GB"
+    },
+    {
+      "keyword": "travel",
+      "category": "travel",
+      "heat": 40,
+      "score": 58,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "luggage",
+        "travel"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 3,
+      "suggestions": [
+        "luggage",
+        "travel"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 40,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=luggage",
+      "url_google": "https://trends.google.com/trends/explore?q=luggage&geo=GB"
+    },
+    {
+      "keyword": "home decor",
+      "category": "home decor",
+      "heat": 95,
+      "score": 55,
+      "gap_level": "weak",
+      "amazon_count": 8,
+      "amazon_reviews": 38414,
+      "evidence": [
+        "candle",
+        "clock",
+        "decor",
+        "frame"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 6,
+      "suggestions": [
+        "candle holder",
+        "scented candle",
+        "candle set",
+        "wall clock",
+        "desk clock",
+        "digital clock",
+        "home decor",
+        "room decor"
+      ],
+      "sd_info": {
+        "ratio": 9.0,
+        "demand": 95,
+        "supply": 38414,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=candle+holder",
+      "url_google": "https://trends.google.com/trends/explore?q=candle+holder&geo=GB"
+    },
+    {
+      "keyword": "garden",
+      "category": "garden",
+      "heat": 70,
+      "score": 48,
+      "gap_level": "weak",
+      "amazon_count": 5,
+      "amazon_reviews": 5182,
+      "evidence": [
+        "flower",
+        "solar",
+        "plant",
+        "garden",
+        "outdoor"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 5,
+      "suggestions": [
+        "flower",
+        "solar light",
+        "solar garden light",
+        "solar lamp",
+        "plant pot",
+        "plant stand",
+        "plant hanger",
+        "garden tool set"
+      ],
+      "sd_info": {
+        "ratio": 8.2,
+        "demand": 70,
+        "supply": 5182,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=flower",
+      "url_google": "https://trends.google.com/trends/explore?q=flower&geo=GB"
+    }
+  ],
+  "trend_summary": {
+    "top_categories": [
+      [
+        "kitchen",
+        100
+      ],
+      [
+        "pets",
+        100
+      ],
+      [
+        "phone",
+        100
+      ],
+      [
+        "lighting",
+        95
+      ],
+      [
+        "home decor",
+        95
+      ],
+      [
+        "crafts",
+        85
+      ]
+    ],
+    "cross_validated": [
+      "kitchen",
+      "car",
+      "lighting",
+      "pets",
+      "crafts",
+      "phone",
+      "beauty",
+      "eco",
+      "cleaning",
+      "sports",
+      "travel",
+      "seasonal",
+      "office",
+      "bedding",
+      "home decor",
+      "garden",
+      "storage"
+    ],
+    "demand_keywords": [
+      "addressing the",
+      "all the",
+      "amazon discount code",
+      "best purchases that made your",
+      "best way to save on",
+      "edible gardens",
+      "electric garden equipment",
+      "electric retractable awning",
+      "explore trending products",
+      "four trends that will reshape"
+    ],
+    "season": "winter",
+    "sources_scanned": [
+      "tiktok",
+      "hotukdeals",
+      "temu",
+      "etsy",
+      "youtube",
+      "google_trends",
+      "reddit",
+      "market_intel"
+    ]
+  }
+}
