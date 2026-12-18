@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-18",
+  "updated_at": "2026-12-18T08:45:00+08:00",
+  "scan_date": "2026-12-18",
+  "scan_time": "08:35",
+  "summary": "12-18扫描：榜单连续上榜品类（圣诞装饰、DIY耗材、黄麻绳）被14天去重卡死，转向类目库高mom方向。定案4个机会：蜡烛护理套装（类目库candle warmer mom 2.39 + ABA购买率13.87%）、雪花钥匙扣多功能工具（Amazon Multitools畅销榜霸榜 + ABA购买率15.53%）、机械上链闹钟（ABA月搜80030大词 + 头部评分3.2-3.8差异化空间，watch）、猫漏食益智玩具（ABA月搜5473 + 宠物5%佣金）。全部通过关键词ABA验证，无14天品类重复。",
+  "trend_forecast": "① 1月第3周（1/15-1/21）新年家居整理窗口：圣诞后英国家庭进入年度家居整理与蜡烛/香薰消耗补充期，驱动事件为新年除旧布新+1月家居类搜索回升，具体品类方向为蜡烛护理套装（灭烛罩+烛芯剪）与厨房/家居小件整理工具，该窗口起步日1/15，最晚空运下单死线12/25（按窗口开始日倒推3周，考虑到圣诞假期工厂提前放假，实际建议12/23前下单，空运10-15天可赶上上架）。② 1月第4周至2月第1周（1/22-2/1）情人节备货窗口：驱动事件为2/14情人节前2-3周礼品搜索上升，类目库显示gifts for him mom 0.66、sister gifts mom 0.68，具体品类方向为蜡烛护理礼盒装、雪花钥匙扣多功能工具等£6-10男士/通用礼赠品，该窗口起步日1/22，最晚空运下单死线1/1，现在（12/18）距死线尚有两周，是本次最紧迫的备货节点。③ 2月第2周（2/9-2/15）冬日室内陪伴窗口：驱动事件为英国冬季深夜长、室内活动时间增加，宠物主寻求室内猫益智消耗工具，具体品类方向为猫漏食益智玩具与室内手工小物，该窗口起步日2/9，最晚空运下单死线1/19，现在备货完全来得及，可与②合并采购降低物流成本。以上三个窗口均按空运10-15天时效倒推死线，过线窗口未写入以免误导采购。",
+  "insights": [
+    {
+      "keyword": "蜡烛护理套装（灭烛罩+烛芯剪）",
+      "keyword_cn": "蜡烛护理套装（灭烛罩+烛芯剪）",
+      "amazon_keyword": "candle wick trimmer snuffer set",
+      "search_1688": "蜡烛灭烛罩 烛芯修剪器套装 不锈钢",
+      "demand_signals": [
+        "类目库：candle warmer 月搜索78984、mom 2.39（近3月环比+239%），蜡烛周边护理需求随香薰蜡烛热潮放大（来源：类目需求库 UK/_index.json）",
+        "ABA验证：candle wick trimmer 月搜索3969、购买率13.87%、排名环比+0.3%；candle snuffer 月搜索8814、购买率6.58%（来源：keyword_validate.py ABA口径）",
+        "Amazon UK：YURROAD 3合1套装 4.6星/1039评、Topiky 3件套 £8.87 2026-09新上架即活跃，olor.co.uk £20、madebyomni £12 独立站高价在售证明溢价空间（来源：Amazon UK搜索）",
+        "BuzzFeed 2026-11-21 TikTok Made Me Buy It礼物合集收录蜡烛熄灭器类礼品，TikTok蜡烛护理内容带动礼赠需求（来源：BuzzFeed）"
+      ],
+      "trend_score": 82,
+      "trend_direction": "rising",
+      "reason": "香薰蜡烛在英国持续高热，蜡烛护理是低客单、高复购的配套品类；ABA购买率13.87%为本次所有候选中最高，说明搜的人购买意愿强；圣诞+新年送礼季叠加，£8左右礼赠品定位精准。",
+      "action": "007店测品：定价£8.99，1688采购不锈钢灭烛罩+烛芯剪3件套（约¥7-9/套），首批20件空运；12/23前下单可赶新年窗口，与情人节礼盒装共用包装。",
+      "competition": "中等偏分散：YURROAD 1039评、Topiky为2026-09新入场，Top3点击集中度24-58%，无绝对头部，新卖家仍可切入；独立站£12-20定价证明品牌溢价空间。",
+      "signal_scores": {
+        "trend": 82,
+        "gap": 75,
+        "profit": 85,
+        "final": 78,
+        "recommendation": "strong_buy",
+        "profit_window": "定价£8.99，佣金8%+FBA£1.46+采购约£1.2，毛利率约60%"
+      }
+    },
+    {
+      "keyword": "雪花多功能钥匙扣工具",
+      "keyword_cn": "雪花多功能钥匙扣工具",
+      "amazon_keyword": "snowflake multi tool keychain gift",
+      "search_1688": "雪花扳手 多功能钥匙扣 五金工具",
+      "demand_signals": [
+        "Amazon UK Multitools畅销榜被stocking filler款霸榜：BIIB 12合1 £10.43/7945评、Hinshark 18合1雪花款 £7.24/5405评、多条雪花款进榜，12月圣诞礼赠需求峰值（来源：Amazon UK畅销榜）",
+        "ABA验证：snowflake multi tool 月搜索2379、购买率15.53%（来源：keyword_validate.py）",
+        "类目库：gifts for him mom 0.66、gadgets for men mom 0.5、gifts for dad mom 0.39，男士小礼品近3月持续上升（来源：类目需求库）",
+        "TikTok/社媒礼赠内容带动stocking filler品类，雪花造型自带传播点，多账号内容反复出现（来源：Amazon榜单与类目库交叉）"
+      ],
+      "trend_score": 78,
+      "trend_direction": "rising",
+      "reason": "12月是英国圣诞礼赠最高峰，雪花多功能工具是典型的stocking filler（圣诞袜小礼物），Amazon畅销榜已验证销量；ABA购买率15.53%高，£7-10价格带正好落在我们的£5.99-12.99区间。",
+      "action": "027店测款启动：定价£8.99，1688采购雪花多功能钥匙扣（约¥4-6/个），首批20件空运；12/23前下单赶圣诞礼赠尾段+新年补货，情人节前可二次补单。",
+      "competition": "中等偏热：Top3点击集中度66%略高，BIIB/Hinshark等头部已积累数千评，但多为泛品牌铺货，差异化在配色与礼盒包装；注意避开带锁定刀片款（UK刀具法规）。",
+      "signal_scores": {
+        "trend": 78,
+        "gap": 65,
+        "profit": 80,
+        "final": 74,
+        "recommendation": "buy",
+        "profit_window": "定价£8.99，佣金15%+FBA£1.46+采购约£0.7，毛利率约55%"
+      }
+    },
+    {
+      "keyword": "机械上链闹钟",
+      "keyword_cn": "机械上链闹钟",
+      "amazon_keyword": "mechanical wind up alarm clock",
+      "search_1688": "机械上链闹钟 复古闹钟 无电池",
+      "demand_signals": [
+        "ABA验证：alarm clock 月搜索80030（超大词）、类目库 alarm clocks bedside mom 0.5、digital clock mom 0.46、clock mom 0.3，近3月环比持续上升（来源：keyword_validate.py + 类目需求库）",
+        "Amazon UK：KEYPOWER 1663评、Equity 1696评、Mebus 892评、Acctim 690-729评，多款在架多年且评论数大，证明稳定存量需求（来源：Amazon UK搜索）",
+        "头部评分仅3.2-3.8：差评高频抱怨走时误差大、上链后停摆、夜间噪音，存在明确产品改进差异化空间（来源：Amazon UK头部竞品差评）",
+        "无电池/无辐射卖点契合环保与应急备灾叙事，近年复古家电内容在社媒回潮（来源：类目库+竞品卖点）"
+      ],
+      "trend_score": 70,
+      "trend_direction": "rising",
+      "reason": "ABA 8万月搜的大词且环比上升，类目库bedside/digital/clock三词齐升；但头部评分普遍低于4，说明供给质量差，做好品控（走时精度、静音）即可形成口碑差；客单价略超我们价格带需靠定价策略验证。",
+      "action": "322老店试水：定价£12.99（卡价格带上限），1688采购塑料壳静音上链款（约¥8-10，需验货走时精度），首批15件空运；不急，1/19前下单可赶冬日室内陪伴窗口。",
+      "competition": "需求大但供给质量差：4个头部品牌合计约5000评但评分3.2-3.8，Top3点击集中度仅19%——市场分散无强品牌，差评即机会；注意ABA均价£21，£12.99定价需靠评分与详情页弥补。",
+      "signal_scores": {
+        "trend": 70,
+        "gap": 80,
+        "profit": 60,
+        "final": 65,
+        "recommendation": "watch",
+        "profit_window": "定价£12.99，佣金15%+FBA£1.46+采购约£1.3，毛利率约55%，需验证价格带接受度"
+      }
+    },
+    {
+      "keyword": "猫漏食益智玩具",
+      "keyword_cn": "猫漏食益智玩具",
+      "amazon_keyword": "cat puzzle feeder interactive toy",
+      "search_1688": "猫漏食玩具 益智喂食器 慢食球",
+      "demand_signals": [
+        "ABA验证：cat puzzle feeder 月搜索5473、cat treat puzzle 月搜索3147、购买率3.57-4.58%、排名环比+0.1%（来源：keyword_validate.py）",
+        "类目库：cat puzzle feeder mom 0.32，宠物类需求稳定增长（来源：类目需求库 UK/_index.json）",
+        "Amazon UK：Catit Senses 2.0 Digger 4.4星/14903评、Catit Food Tree 4.4星/9558评，头部单品评论量证明品类真实需求（来源：Amazon UK畅销榜）",
+        "冬季室内时间变长，宠物主增加室内猫互动消耗工具的采购，与2月冬日室内陪伴窗口吻合（来源：趋势推算+Amazon评论数据）"
+      ],
+      "trend_score": 72,
+      "trend_direction": "stable_rising",
+      "reason": "ABA双词合计近9000月搜且环比微升，宠物佣金仅5%是利润优势；冬季室内陪伴场景在1-2月强化；头部Catit价格£12-20，我们做£9.99平价替代有明确空位。",
+      "action": "007店测品：定价£9.99，1688采购慢食漏食球/益智盘（约¥5-7，必须选重量<200g款），首批20件空运；1/19前下单，与蜡烛套装、雪花工具合并发货摊薄物流成本。",
+      "competition": "品牌集中度高：Catit与Nina Ottosson（Catstages）合计占头部，14903评的单品壁垒存在；差异化靠低价+设计差异化（多难度、可清洗结构），避开与Catit同款造型。",
+      "signal_scores": {
+        "trend": 72,
+        "gap": 55,
+        "profit": 90,
+        "final": 72,
+        "recommendation": "buy",
+        "profit_window": "定价£9.99，佣金5%+FBA£1.46+采购约£0.8，毛利率约74%"
+      }
+    }
+  ]
+}
