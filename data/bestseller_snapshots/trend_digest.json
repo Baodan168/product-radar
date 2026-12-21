@@ -1,498 +1,630 @@
 {
- "date": "2026-12-19",
- "prev_date": "2026-12-18",
+ "date": "2026-12-21",
+ "prev_date": "2026-12-19",
  "new_entries": {
   "Kitchen": [
    {
-    "asin": "B0F2JJRR2W",
-    "title": "OHS Cuddle Cushion Teddy Fleece, Reading Pillow Seat Cushions - Stone | Back Support Cushion with Arms Super Soft Cosy Hug Pi"
+    "asin": "B0B8VS9GKK",
+    "title": "Kinforse Scented Candles Gifts for Women, Owl Design Sweet Orange Candle | Natural Soy Wax, 30+ Hours Clean Burning, Aromathe"
    },
    {
-    "asin": "B0DP99C2ZC",
-    "title": "Candeldo Gold Candle Warmer Lamp with Timer, Gifts for Women Christmas | Wax Melt Lamp, Height Adjustable, Dimmable, Gift for"
+    "asin": "B08FXLSSTP",
+    "title": "Mia&Coco Electric Heated Blanket Throw for Home Office Use,120x160cm Grey | Heated Blanket Flannel Sherpa Fast Heating,10 Hea"
+   },
+   {
+    "asin": "B07MB5N887",
+    "title": "LE CREUSET Stoneware Coffee Mug, 350 ml, Volcanic, 70302350900002"
+   }
+  ],
+  "Garden": [
+   {
+    "asin": "B09KCCDDFL",
+    "title": "TempPro TP03H Meat Thermometers with IPX6 Waterproof, Cooking Thermometer | Foldable Temperature Probe with Calibration&Lock"
+   },
+   {
+    "asin": "B07P7X78ZL",
+    "title": "Pronto Seed Grow Your Own Bonsai Tree Kit - Indoor Gardening Gifts for Men | Larch, Pine, Juniper, Sweet Gum & red Bud Seeds."
+   },
+   {
+    "asin": "B09MZFRJ9P",
+    "title": "Scott&Co. Flower Seed Variety Pack - 30 Different Varieties of Flower Seeds to Grow Your Own. Butterfly and Bee Attracting, G"
+   },
+   {
+    "asin": "B0DZ6RYTCY",
+    "title": "RSPB - Fat Balls for Wild and Small Birds, High Energy Suet Balls, Made in the UK, Delicious and Nutritious, Suitable for Yea"
+   },
+   {
+    "asin": "B07CQSP9XV",
+    "title": "200 Firelighters - Ecoblaze Natural Firelighters | Fast lighting & Odourless, Fire Lighters For Wood Burners & BBQ Ovens, Sto"
+   },
+   {
+    "asin": "B07HRTFW3V",
+    "title": "Ecolighters 200 Natural Firelighters, Wood Wool Fire Lighters for Wood Burners, BBQ, Stove, Pizza Oven and Fire Starters, Lar"
+   },
+   {
+    "asin": "B076QDYF7K",
+    "title": "ROSHIELD- Rat/Mouse Poisoning,Poison Blocks 300g, Super Strength, Single-Feed Fast Acting Rat & Mouse Killer, Rat Poison Bloc"
+   },
+   {
+    "asin": "B086CC8D6R",
+    "title": "Premium Dried Mealworms, 5L Bag"
+   },
+   {
+    "asin": "B0DB2P3LRS",
+    "title": "Premium Wild Bird Seed Food 5L Refill, (5L Bag, Wild Bird Mix) | Refill"
+   },
+   {
+    "asin": "B0HDCLKBZ4",
+    "title": "Best Nanny Gifts From Grandchildren, Crystal Suncatcher, Birthday Gifts for Nanny, Gift for Nan Gran, Granny Grandmother, Pre"
+   },
+   {
+    "asin": "B0DFQM9SFQ",
+    "title": "Fuzzy Cactus Magical Reindeer Food - Bag, Food & Charm - Father Christmas Eve Box Stocking Filler Magic Kids Tradition - Wild"
+   },
+   {
+    "asin": "B08MF1F8HB",
+    "title": "Garden Ting Peanuts Wild Bird Food Tub, 5 Litre"
+   },
+   {
+    "asin": "B09PV8Z575",
+    "title": "Blooven 30 PCS Fruit Fly Traps, Double-sided Fungus Gnat Sticky Catcher For Multiple Insects, Plant Fly Control Indoor (30 PC"
+   },
+   {
+    "asin": "B08JSV2322",
+    "title": "RatKil Rat Poison (6 x25g) Rat Bait & Mouse Poison Grain - Strongest Maximum Strength Rodent Killer - Fast Acting, All Weathe"
+   },
+   {
+    "asin": "B00CX3TX3C",
+    "title": "8 BUTANE GAS BOTTLES CANISTER CAMPING HEATER COOKER BBQ…"
    }
   ],
   "DIY": [
    {
-    "asin": "B0BN6VM4MH",
-    "title": "Gorilla Super Glue XL 25g"
+    "asin": "B003CT4XT0",
+    "title": "Gorilla Super Glue All Purpose, Impact Tough, 15g"
    },
    {
-    "asin": "B08CGN39ZM",
-    "title": "Hinshark Gifts for Men Him, LED Magnetic Tool, Dad Birthday Gifts for Men | Stocking Fillers Stuffers Gadgets for Men, Secret"
+    "asin": "B099K79ZPP",
+    "title": "BIIB Gifts for Men, LED Magnetic Tool Gadgets, Stcoking Fillers for Men | Secret Santa Gifts for Men, Mens Gifts for Xmas Gif"
+   },
+   {
+    "asin": "B097YBXHTW",
+    "title": "Tapo P110 Smart Plug, Energy Monitoring WiFi Plug, Max 13A | Energy Monitoring, Compact Design, Away Mode & Auto-Off, Voice C"
+   },
+   {
+    "asin": "B0001GRVPK",
+    "title": "Loctite Precision Super Glue, Clear Fast-Setting Liquid Adhesive, 1 x 5 g | Instant and Accurate Repairs, Bonds Wood, Metal,"
+   },
+   {
+    "asin": "B0CKWGSX22",
+    "title": "FireAngel FA6813 Portable Carbon Monoxide Detector/Alarm, 10 Year CO Alarm | 1-Pack, Battery Powered Carbon Monoxide Alarm fo"
    }
   ],
   "Sports": [
    {
-    "asin": "B0DXL2X4VF",
-    "title": "Stanley 1913 Flip Straw Sports Water Bottle 0.7L - Rose Quartz | 10 Hours Cold - 3 Days Iced - BPA-Free - Leak Resistant - Di"
+    "asin": "B0CG28Q9P3",
+    "title": "Hy-Pro Liverpool F.C 750ml Metal UV Sports Water Bottle | Officially Licensed, Liverpool Water Bottle with Integrated Folding"
    },
    {
-    "asin": "B0CG98CH4D",
-    "title": "Lepwings Rechargeable Hand Warmers 2 Pack, 6000mAh Battery Long Lasting, 3 Levels Heating Electric Pocket Hand Warmer, Winter"
+    "asin": "B0BZVHN72J",
+    "title": "Sparrow Insulated Water Bottle 500ml/750ml/1L/1.2L Metal Drinks Bottle | Stainless Steel, Vacuum, Thermal, Cold, Flask, Leakp"
    },
    {
-    "asin": "B078X8H61Q",
-    "title": "TEKXYZ Reflex Ball with Counter App & Online Community, 2 Difficulty Levels Boxing Ball with Headband, Perfect for Reaction,"
+    "asin": "B0GHSNQKXX",
+    "title": "Fitbit Google Air - Screenless Activity Tracker with Fitness, Heart Rate, and Sleep Tracking - Personalized AI-Powered Coachi"
    },
    {
-    "asin": "B07Q5N81YQ",
-    "title": "BEAR GRIP Weight Lifting Straps - Wrist Strap for Men and Women | Anti-slip hand grip, 100% cotton straps with neoprene paddi"
+    "asin": "B0CSPJ69YG",
+    "title": "Target Darts Luke Littler Brass 22G Steel Tip Darts Set 22G, The Nuke Player Edition Dart Set, Dart Flights & Shafts | Option"
    },
    {
-    "asin": "B0DPN6VTHN",
-    "title": "Titleist Pro V1 Golf Ball"
+    "asin": "B0BS691J24",
+    "title": "SONGMICS Set of 2 Hex Dumbbells with Neoprene Coating for Strength Training, Fitness, Home Workout"
+   },
+   {
+    "asin": "B0C26PBKCT",
+    "title": "illusion Microfibre Gym Towel for Active Sport 40x80cm, Sweat Towel for Gym | Easy to Carry, Lightweight Quick Dry Towel, Gym"
+   },
+   {
+    "asin": "B07FF436N5",
+    "title": "Log Barn Natural Firelighters Box of 200. Fire Lighters for Wood Burners, Pizza Ovens, Open Fires, BBQ Lighters, Fire Starter"
+   },
+   {
+    "asin": "B0CPP19BMP",
+    "title": "BEAST RAGE Weight Lifting Gloves for men and women, Gym Gloves for Crossfit.Breathable,Non-Slip Silicon padded palm Protectio"
+   },
+   {
+    "asin": "B0FTMV9KHD",
+    "title": "PUMA STELLAR Play PL Reactivity 26/27 Training Ball"
+   }
+  ],
+  "Office": [
+   {
+    "asin": "B0D1RD24H4",
+    "title": "Sellotape Original Golden Multi-Purpose Clear Tape for Household Objects, 24mmx50m (Pack of 2)"
+   },
+   {
+    "asin": "B00F1DNRV0",
+    "title": "Sellotape On-Hand Refills, Extra Strong Adhesive Tape, Clear Tape Refills for Arts & Crafts, Strong Tape for the On-Hand Tape"
+   },
+   {
+    "asin": "B09XFT8B5Z",
+    "title": "The Dining Out Physical Gift Card | UK Redemption - Delivered by Post - £50"
+   },
+   {
+    "asin": "B0FTXLRTLH",
+    "title": "Simply Gifted Christmas Money Wallets Pack of 4/8/12– Xmas Money Wallets for Cash Gifts 4 Santa HoHo Design with Envelopes &"
+   },
+   {
+    "asin": "B0H371SZL5",
+    "title": "Kraft & Co Christmas Wrapping Paper 2 Pack, 2 x 44.5cm x 25m, Dasher | Recyclable Festive Kraft Design, for Christmas, Birthd"
+   },
+   {
+    "asin": "B0GTMHPWNG",
+    "title": "Pritt Stick Glue, Craft Glue, Safe & Child-Friendly, 3 x 22 g | For Arts & Crafts Activities, Strong-Hold adhesive for School"
+   },
+   {
+    "asin": "B0GFXNPZ7Y",
+    "title": "Rainberg 300mm x 20m Heavy Duty Bubble Wrap Roll, Air Bubble Premium Quality Protection for Packaging, Storage, Fragile Items"
+   },
+   {
+    "asin": "B0CT3JS59T",
+    "title": "Zebra Pen Z Grip Black Ballpoint Pens with Pocket"
+   },
+   {
+    "asin": "B0GSGXQZ71",
+    "title": "K Pop Demon Hunters Erasable Gel Pen 3 Pack, Official Licensed Anime K Pop Stationery Set, Retractable Erasable Ink Pens for"
+   },
+   {
+    "asin": "B01N7V3GEX",
+    "title": "Packatape Cellotape 9 Clear Transparent Rolls 18mm x 33m | Tape Dispenser Included | Ideal for Gift Wrap Christmas Birthday H"
+   },
+   {
+    "asin": "B0F54L4Q9T",
+    "title": "Stick Well A4 Printer Paper - White A4 Paper, Compatible with Inkjet, Laser Printers & Copiers, Multipurpose, Ideal for Home"
+   },
+   {
+    "asin": "B0CLRLX51T",
+    "title": "Bostik Blu Tack, Multipurpose Reusable Adhesive, Clean, Safe & Easy to Use, Non-Toxic, Handy Size, Colour: Blue (Pack of 2)"
+   },
+   {
+    "asin": "B0H9YY2T2J",
+    "title": "Macmillan Winter Forest Charity Christmas Cards – Pack of 10 Luxury and Eco-Friendly Christmas Cards. Made in the UK."
+   },
+   {
+    "asin": "B0FPCZQLQW",
+    "title": "ezkart 28m (4x7m) Xmas Wrapping Paper Perfect for gift wrapping paper xmas | Cute xmas wrapping paper Party Gift & Festive De"
+   },
+   {
+    "asin": "B0CNT56KRF",
+    "title": "G2PLUS 10mm Red Satin Ribbons: 22m Gift Wrapping Ribbon | for Crafting, Christmas, Wedding Party Decoration"
+   }
+  ],
+  "Cleaning": [
+   {
+    "asin": "B0C9VVCL12",
+    "title": "Magnesium Glycinate 3-in-1 Complex 1800mg as Bisglycinate, Citrate & Malate | 120 Vegan Capsules (2 Month Supply), Bioavailab"
+   },
+   {
+    "asin": "B003AIF4Q4",
+    "title": "HIGH5 ZERO Electrolyte Tablets for Hydration, Berry, 20 Tablets | Zero calories and sugar free. Enhanced with Vitamin C. Elec"
+   },
+   {
+    "asin": "B084ZGV3Y7",
+    "title": "Grenade Chocolate Chip Salted Caramel Protein Bars, 12 x 60 g | High Protein, Low Sugar Bars, Over 20 g Protein & 1.4 g Sugar"
+   },
+   {
+    "asin": "B004RDYI04",
+    "title": "Sudafed Blocked Nose Spray, Relief, 1 x 15ml"
+   },
+   {
+    "asin": "B0DNG35BVM",
+    "title": "Oral-B iO2 Electric Toothbrush for Adults, Night Black, with Travel Case | Long-Lasting Battery for Travel, Includes Travel C"
+   },
+   {
+    "asin": "B0DQQDZGCW",
+    "title": "Pure Creatine Monohydrate Powder - 315g (90 Servings) - Easy Dissolve Creatine Powder, Unflavoured & Micronised (Not Creatine"
+   },
+   {
+    "asin": "B0C1H4M1YD",
+    "title": "Oral-B Pro Cross Action Electric Toothbrush Heads, 4 Count, Black | X-Shaped & 16° Angled Bristles, Deep Plaque Removal, Usag"
+   },
+   {
+    "asin": "B003VQZC3U",
+    "title": "Vitabiotics Ultra Vitamin D3 1000IU, Vitamin D3 Tablets, 96 Tablets | Optimum-level vitamin D supplement providing 25µg (1000"
+   },
+   {
+    "asin": "B07MVFSLTQ",
+    "title": "Retainer Fresh Retainer Cleaner Tablets 36 Tablets Denture Cleaner | Also Cleans Mouth Guards, dentures & Clear aligners. Rem"
+   },
+   {
+    "asin": "B0B18V92KS",
+    "title": "Oral-B Vitality Pro Electric Toothbrushes"
+   },
+   {
+    "asin": "B088W5HWVX",
+    "title": "Turmeric Tablets 2000mg with Black Pepper & Ginger - 120 High Strength Curcumin Supplements - Easy Swallow Tablets (Not Turme"
+   },
+   {
+    "asin": "B0D9YDFGHD",
+    "title": "Oral-B iO3 Electric Toothbrush, Black, with Travel Case and Spare Head | Pressure Sensor, with 2 Toothbrush Heads, Long-Lasti"
+   },
+   {
+    "asin": "B013V4FSAS",
+    "title": "TePe Interdental Brush, Original, Blue, 0.6mm/ISO 3, 8pcs | Plaque removal, Effective clean between the teeth, Brush for smal"
+   },
+   {
+    "asin": "B09CZ68WV3",
+    "title": "MyHalos Blackout Sleep Mask, Eye Mask for Sleeping, Zero Pressure, Travel | 3D Sleeping Mask, Sleep Eye Mask, Blindfold, Soft"
+   },
+   {
+    "asin": "B07PHZCQYB",
+    "title": "Hycosan Extra - Eye Drops with Hyaluronic Acid for Soothing Relief of Severe and Persistent Dry Eyes - Contact Lens Compatibl"
    }
   ],
   "Pets": [
    {
-    "asin": "B09XDHHJ4G",
-    "title": "Wagg Active Goodness Complete Dry Adult Dog Food Beef 12kg | Meaty Ingredients Come 1st - 100% Balanced with Natural Ingredie"
+    "asin": "B0DVGF4RLS",
+    "title": "Scrumbles • Cat Treats • Krunchies • Calming • All Lifestages • 60g Bag • Hypoallergenic • No Added Sugar • Valerian & Chamom"
    },
    {
-    "asin": "B003ZGF0ZG",
-    "title": "PEDIGREE BISCROK Biscuits Multi Mix Dog Treats 500g"
-   },
-   {
-    "asin": "B0DVGJXG16",
-    "title": "Scrumbles • Cat Treats • Krunchies • Dental • All Lifestages • 60g Bag • Active CHMP Ingredient • Hypoallergenic • No Added S"
+    "asin": "B000F4AVPA",
+    "title": "Chuckit! Ultra Ball Durable Rubber Dog Toy, Medium, 6.5 cm (2-Pack) | High Bounce & Visibility, Natural Rubber, Floats in Wat"
    }
   ]
  },
- "streak_top": [
-  {
-   "asin": "B07T8TR863",
-   "title": "by Amazon Blue Disposable Nitrile Gloves, Powder-free, Latex-free, Size M, Pack of 100",
-   "cat": "DIY",
-   "streak": 3
-  },
-  {
-   "asin": "B08TWZD1H4",
-   "title": "DESIRETECH Extension Lead 4 Way 2m, 4 Gang Plug Socket Extension, White | BS1363/A 4 Socket Extension Lead, 13A Fused UK Plug",
-   "cat": "DIY",
-   "streak": 3
-  },
-  {
-   "asin": "B0FHJ91JY5",
-   "title": "Ring Battery Video Doorbell 2K (newest gen) | DIY Wireless Doorbell Camera, Retinal 2K, 6x Zoom, Two-Way Talk, Easy to instal",
-   "cat": "DIY",
-   "streak": 3
-  },
-  {
-   "asin": "B00D8Z8L3C",
-   "title": "UNIGLOVES Black Pearl Nitrile Examination Gloves - Multipurpose, Powder Free and Latex Free Disposable Gloves - Box of 100 Gl",
-   "cat": "DIY",
-   "streak": 3
-  },
-  {
-   "asin": "B09KTDPWLV",
-   "title": "6 Pack - Cellotape Rolls Strong Clear Packing Tape Extra Long | Packaging Sellotape Transparent Stationary Gift Wrap Tape Ref",
-   "cat": "DIY",
-   "streak": 3
-  },
-  {
-   "asin": "B0CBCZR4NZ",
-   "title": "PRAIMA Black Nitrile Disposable Gloves - Latex-Free, Powder-Free, Pack of 100, Strong and Puncture-Resistant, Medical, Food H",
-   "cat": "DIY",
-   "streak": 3
-  },
-  {
-   "asin": "B0084M66PY",
-   "title": "Command Medium Hooks, Clear, 2 Hooks and 4 Adhesive Strips | Adhesive Wall Hooks, Damage-Free Hanging for Jackets, Bags and A",
-   "cat": "DIY",
-   "streak": 3
-  },
-  {
-   "asin": "B0875CTMGH",
-   "title": "Tapo P100(4-pack) Smart Plug, Mini WiFi Plug Works with Alexa & Google | Schedule & Timer, Away Mode, Device Sharing, Voice C",
-   "cat": "DIY",
-   "streak": 3
-  },
-  {
-   "asin": "B0DPG6XCXX",
-   "title": "Status IONOS 24 Hour Plug-in Timer Switch, Mechanical Option B, White | 24 Hour Segment Timer, UK Plug, Socket Timer, Energy",
-   "cat": "DIY",
-   "streak": 3
-  },
-  {
-   "asin": "B01ABXS42Q",
-   "title": "Packatape - 6 Rolls Per Pack 48MM x 66M Brown Packaging Tape for Parcels and Boxes. This 6 rolls pack of Heavy Duty Brown Pac",
-   "cat": "DIY",
-   "streak": 3
-  },
-  {
-   "asin": "B07WSX4NCV",
-   "title": "Kidde K5CO Carbon Monoxide Detector Alarm with 10-Year Sensor Life | Battery Powered, 2 x AA Batteries Included, Wall Mount o",
-   "cat": "DIY",
-   "streak": 3
-  },
-  {
-   "asin": "B0B42R2GKP",
-   "title": "Blukar LED Torch Rechargeable, 2000L Super Bright Adjustable Focus Torches | 4 Lighting Modes, Long Battery Life, Waterproof",
-   "cat": "DIY",
-   "streak": 3
-  },
-  {
-   "asin": "B086N961L2",
-   "title": "Command Strips for Picture Hanging, Mixed Pack, 16 Pairs (32 Adhesive Strips)",
-   "cat": "DIY",
-   "streak": 3
-  },
-  {
-   "asin": "B005FEGYCO",
-   "title": "Lepro LE LED Torch Battery Powered, Camping Flashlight, Adjustable Focus | LE1000 Bright Hand Flashlight, Water Resistant, Li",
-   "cat": "DIY",
-   "streak": 3
-  },
-  {
-   "asin": "B0BZJZT57V",
-   "title": "PRAIMA Surgicals Powder Free Nitrile Gloves, Food Grade, Hand Disposable Gloves - 100 Count - Blue (100, Medium)",
-   "cat": "DIY",
-   "streak": 3
-  },
-  {
-   "asin": "B00LOQMCDM",
-   "title": "Command Picture Hanging Strips, Large, 12 Pairs (24 Adhesive Strips) | Value Pack, Damage Free Hangers, White, for Pictures F",
-   "cat": "DIY",
-   "streak": 3
-  },
-  {
-   "asin": "B0875DFSD3",
-   "title": "Tapo P100(2-pack) Smart Plug, Mini WiFi Plug Works with Alexa & Google | Schedule & Timer, Away Mode, Device Sharing, Voice C",
-   "cat": "DIY",
-   "streak": 3
-  },
-  {
-   "asin": "B09F999KT5",
-   "title": "Jsdoin Christmas Wreath Door Hanger, 12.5 Inches Metal Front Door Wreath Hook for Christmas Home Office Wall Wedding Wreaths",
-   "cat": "DIY",
-   "streak": 3
-  },
-  {
-   "asin": "B07XJFH54B",
-   "title": "Masterplug Four Socket Extension Lead, 2 Metre Cable, Surge Protection, Individual Switches, Power and Surge LED Indicators,",
-   "cat": "DIY",
-   "streak": 3
-  },
-  {
-   "asin": "B009PIQHLY",
-   "title": "Gorilla Wood Glue, 118ml – Strong, Fast-Setting & Water Resistant (D3) | Anti-clog Cap | Suitable for all Wood | PVA Wood Glu",
-   "cat": "DIY",
-   "streak": 3
-  },
-  {
-   "asin": "B0D33P2W2P",
-   "title": "Stick Well Packaging Tape, Industrial Brown Parcel Tape 3 Rolls With Low Noise - 48mm X 66m, Secure Sticky Brown Tape For Box",
-   "cat": "DIY",
-   "streak": 3
-  },
-  {
-   "asin": "B0FBCQ74TR",
-   "title": "Ring Chime (3rd Gen) | Audio Notifications for Ring Video Doorbells and Security Cameras, Bluetooth and Wi-Fi Connectivity, E",
-   "cat": "DIY",
-   "streak": 3
-  },
-  {
-   "asin": "B01FMXKIOM",
-   "title": "Gorilla Double Sided Mounting Tape Clear 1.5m, Pack of 1",
-   "cat": "DIY",
-   "streak": 3
-  },
-  {
-   "asin": "B086NCXFBF",
-   "title": "Command Picture Hanging Strips, Large, 14 Pairs (28 Adhesive Strips) | Value Pack, Damage Free Hangers, White, for Pictures F",
-   "cat": "DIY",
-   "streak": 3
-  },
-  {
-   "asin": "B0H427K3Z1",
-   "title": "Gorilla Kitchen & Bathroom White Silicone Sealant, 295ml – Mould Resistant, 100% Waterproof Sealant, Shower Ready in 30 Minut",
-   "cat": "DIY",
-   "streak": 3
-  },
-  {
-   "asin": "B0084M66QS",
-   "title": "Command Decoration Clips (20 clips) | Adhesive Clips for Hanging Fairy Lights, String Lights, Small Decorations, Cables and C",
-   "cat": "Kitchen",
-   "streak": 3
-  },
-  {
-   "asin": "B0HCVKDVSK",
-   "title": "Snort Funny - Award-Winning Laugh-You-Lose Funny Game for Kids & Adults | 150 Oinkcredible Challenges for 4-8 Players, Ages 8",
-   "cat": "Kitchen",
-   "streak": 3
-  },
-  {
-   "asin": "B0DSQ6JR6Y",
-   "title": "Misheard Music - Guess The Song Music Card Game for Family & Adults | 500 Lyrical Nonsense Cards, 2-8 Players for Ages 12+. P",
-   "cat": "Kitchen",
-   "streak": 3
-  },
-  {
-   "asin": "B0HJ7QG4WP",
-   "title": "Funny Coasters, Funny Secret Santa Gifts For Women, Novelty Gag Presents for Birthday Christmas, Wooden Coaster, Rude Office",
-   "cat": "Kitchen",
-   "streak": 3
-  },
-  {
-   "asin": "B0FJN3BTPV",
-   "title": "Owala FreeSip Insulated Steel Water Bottle with Straw, Black Cherry, 710 ml | Insulated steel, 2-in-1 straw spout and locking",
-   "cat": "Kitchen",
-   "streak": 3
-  }
- ],
+ "streak_top": [],
  "new_entries_nr": {
   "Kitchen": [
    {
-    "asin": "B0HPT3181T",
-    "title": "180m Brown Jute Twine String, 2mm Natural Jute String for Crafts | 2 Ply Thin Hessian String Cord for Gift Wrapping, Gardenin"
+    "asin": "B0CPFHTJ31",
+    "title": "GTPLAYER Racing Simulator Cockpit with Seat, Sim Racing Cockpit Multi-Function Adjustable Gaming Wheel Stand for G25 G27 G29"
    },
    {
-    "asin": "B0HVP94GQY",
-    "title": "Bad Parking Stickers, You Park Like a Dick Funny Car Decal (#B,30pc) | Peel and Reveal Parking Prank Sticker, Sarcastic Bumpe"
+    "asin": "B0HKVRKZ5Q",
+    "title": "25-Piece Railing Ties 50cm Garland Ties for Stairs, Flexible Decorative Ropes for Banisters, Handrails and Holiday Event Styl"
    },
    {
-    "asin": "B0HL42RPT3",
-    "title": "20 Inches Christmas Garland Ties for Stairs, 8Pcs Banister Ties, Railing Ties Christmas Decorations Twisted Rope Ornament Hol"
+    "asin": "B0HQF5JV5H",
+    "title": "Lifesystems Water Filter & Purifier Soft Flask, Collapsible 1000ml Bottle | Removes waterborne viruses, bacteria and protozoa"
    },
    {
-    "asin": "B0HFY84BQ6",
-    "title": "Ocanify 25 ft Tree Ties, Adjustable PVC Chain Lock Straps | 7.6 m cut-to-length plant tie roll, flexible and reusable, for yo"
+    "asin": "B0HMWKVP3R",
+    "title": "KYJSW High Stretch Caravan Couch Seat Cover Backrest Cover Double Non-Slip RV Dinette Cushion Covers With Elasticated And Tie"
    },
    {
-    "asin": "B0HJCN5JKV",
-    "title": "Meralo 40m Garden Wire for Climbing Plants, Soft Flexible Plant Ties | For Outdoor and Indoor Support, 2.5mm Thick Green Twis"
+    "asin": "B0HDS9TLNL",
+    "title": "200Pcs Pipe Cleaners, Fuzzy Christmas Garland Ties, Crafting Chenille Stem | Plush, for Craft Flowers Christmas Wreath Making"
    },
    {
-    "asin": "B0HJ7WCTVF",
-    "title": "12 Pack Christmas Garland Ties,Reusable Xmas Twist Ties Banister | Garland Ties,15.7\" Reusable,Flexible Twist Ties for Wreath"
+    "asin": "B0HLQ2TTGW",
+    "title": "Elf On The Move Sticker - Naughty Elf Goodbye & Arrival Christmas Decal | Elf Goodbye Scene with Suitcase & North Pole Signpo"
+   }
+  ],
+  "Garden": [
+   {
+    "asin": "B0HDCLKBZ4",
+    "title": "Best Nanny Gifts From Grandchildren, Crystal Suncatcher, Birthday Gifts for Nanny, Gift for Nan Gran, Granny Grandmother, Pre"
    },
    {
-    "asin": "B0HJGXMP8S",
-    "title": "800 Pack Metal Twist Ties Bag & Garden Wire Ties Kit UK, 10cm (Silver) | Plastic-coated wire ties for food bags, plant suppor"
+    "asin": "B0HF86RZG3",
+    "title": "Spring Bulbs for Planting Now UK, 50 Mixed Spring Flowering Bulbs, Bulbella"
+   },
+   {
+    "asin": "B0HJ4CFZCB",
+    "title": "Dokon Outside Tap Cover Frost Protector, Large Tap Covers for Winter | Heavy Duty 420D Oxford, Waterproof PU Coating, Frostpr"
+   },
+   {
+    "asin": "B0HV39TF4S",
+    "title": "Rose Fiesta Fresh Cut Flower Bouquet, Christmas"
+   },
+   {
+    "asin": "B0HN3XSKXQ",
+    "title": "Kideerly Granny Gifts, Granny Birthday Gifts, Crystal Suncatcher, Gifts for Granny from Grandchildren, Best Presents for Moth"
+   },
+   {
+    "asin": "B0HH9D1LZT",
+    "title": "Smart Bird Feeder with Camera, 11000+ AI Bird Recognition, 2K HD Color Night Vision, IP65 Waterproof Solar Powered Bird Feede"
+   },
+   {
+    "asin": "B0HDY4J4MC",
+    "title": "Gifts for Mum, Pink Butterfly Crystal Suncatcher, Mum Birthday Gifts | From Son Daughter for Mums Gift Presents On Christmas,"
+   },
+   {
+    "asin": "B0HTHHK7BG",
+    "title": "4 Pack Ultrasonic Pest Repeller Plug In, Repel Mice Rats Mosquito | Repel Mice Rats Cockroaches Ants, for Home Flat Garage Of"
+   },
+   {
+    "asin": "B0HC8JHDG7",
+    "title": "Command Outdoor Light Clips Black 20 Clips + 26 Strips - Clips for Hanging Decorations and Fairy Lights Outdoors - Damage Fre"
+   },
+   {
+    "asin": "B0HK45HF6K",
+    "title": "Indoor Outdoor Thermometer Wireless Weather Station with Outdoor Sensor | USB&Battery Powered Humidity Monitor, Adjustable Ba"
+   },
+   {
+    "asin": "B0HK33GVQJ",
+    "title": "Maxricus 12Pack Natural Peppermint Oil Rodent Repellent Balls Rat Repellent | Rodent Control, 30-day long-lasting protection"
+   },
+   {
+    "asin": "B0HRVQ4CCP",
+    "title": "Racan Rat Traps That Kill Instantly, Heavy Duty Large Rat Trap 2 Pack | 20% Stronger, Bait Cup in the Trigger Plate, Steel Ki"
+   },
+   {
+    "asin": "B0HM7ZL4WY",
+    "title": "Racan Humane Mouse Traps for Indoors, Live Catch & Release Mouse Trap | Highly Sensitive Trigger, Clear Visible Capture, Easy"
+   },
+   {
+    "asin": "B0H9QBPZ2L",
+    "title": "Outside Tap Cover Frost Protector 2-Packs, Garden Tap Insulation Cover | 22cm W x 15cm, Thick Waterproof Tap Jacket, Frost Pr"
+   },
+   {
+    "asin": "B0HK1J1H8B",
+    "title": "Xttsix Metal Robin Garden Ornament, 3 Robins & Dandelion Garden Stake | 53cm Above Soil, 40cm-Wide 3-Robin Feature, Weather R"
    }
   ],
   "DIY": [
    {
-    "asin": "B0F8J2KGQV",
-    "title": "Fadayunn Wreath Hanger for Front Door Wreath Hanger Metal Wreath Door Hanger Hook 12 in Wreath Door Hangers Hanging for Chris"
+    "asin": "B0HRFP3RNW",
+    "title": "ZBELLO Multi-Function Adjustable Plumbing Wrench Set,10.6 Inch Faucet Wrench (Red(with Box))"
    },
    {
-    "asin": "B0HMH8MSD6",
-    "title": "TESMEN TWM-236 Rechargeable Moisture Meter for Drywall, Masonry & Wood | Non-Invasive Pinless Moisture Meter with Spherical S"
+    "asin": "B0F61TSPJL",
+    "title": "Ceecysaa Adjustable Bathroom Towel Rack, Matte Black Towel Bar 14.5-22.5\" | Self Adhesive Stainless Steel Towel Holder, Wall"
    },
    {
-    "asin": "B0HPNSQM16",
-    "title": "Outlet Tap for DIN 51 DIN 61 Canisters, Plastic Drainage Valve for 20L 30L Water Containers, Liquid Dispensing Spout for IBC"
+    "asin": "B0HNK54MPF",
+    "title": "Zoswj UK Black Toilet Flush Button Replacement for Optima 49 | Black Adjustable Toilet Cistern Flush Button Replacement for C"
    },
    {
-    "asin": "B0HJCJ7M21",
-    "title": "Bottle Cage Mounting Screws, 4 Black Hex Socket Bolts for Bicycle Frames | For road and mountain bike maintenance; check the"
+    "asin": "B0HBBSJQ6L",
+    "title": "NexiGo Hall Effect RGB Backlit Wireless Controller (No Drift, No Deadzone) for Switch 2 and Switch, Bluetooth Controller with"
    },
    {
-    "asin": "B0HRK2MHFR",
-    "title": "Car Side Mirror Rain Visors 2pcs, Carbon Fibre Pattern with Reinforced Edges for Daily Commutes and Long Journeys"
+    "asin": "B0HCV66Q4C",
+    "title": "BINTA Pinless Moisture Meter Non-Invasive Ball Probe 40mm Depth Color LCD | Moisture Detector with Backlight, Audible/Visual"
+   },
+   {
+    "asin": "B0HHJ8DCWK",
+    "title": "Qikaide Diesel Heater Air Outlet Vent Black Square Rotating Grille (60mm / 2.36in)"
+   },
+   {
+    "asin": "B0HMQJ5HJV",
+    "title": "Ergonomic Thumb Knives with Nail Devices 12 pcs Set, Finger Gardening Cutter for Weeding, Trimming, Harvesting, Fruit Vegetab"
+   },
+   {
+    "asin": "B0HN79XK6W",
+    "title": "TESMEN TWM-567 Pinless Moisture Meter for Wood & Drywall, Rechargeable | Non-Destructive Scanning, USB-C Rechargeable, TFT Co"
+   },
+   {
+    "asin": "B0HQNJMDDY",
+    "title": "Symbolic Protection Decor Hanging Bell Charm Witch Wind Chime Door Handle Pendant, 1 Pcs with Key, Symbolic Protection Wall D"
+   },
+   {
+    "asin": "B0HGQ8T764",
+    "title": "Multi-purpose Car Bumper Repair Adhesive, 20ml Automotive Super Glue Gel, Quick Bond Bumper Glue, Fix Cracks & Breaks DIY, Fo"
    }
   ],
   "Sports": [
    {
-    "asin": "B0HH92BZTW",
-    "title": "Fbee Go Flow Rechargeable Hand Warmers 2 Pack, Enhanced SafeWarm Technology | 3s Fast Heating, Smart NTC Temperature Control,"
+    "asin": "B0DPN6VTHN",
+    "title": "Titleist Pro V1 Golf Ball"
    },
    {
-    "asin": "B0HMD8DS8D",
-    "title": "Topps Flagship Premier League 2026/27 Trading Cards - Golden Boot Tin | The Golden Boot Tin contains 59 cards including 9 exc"
+    "asin": "B0HBRFF3ZW",
+    "title": "Topps Flagship Premier League 2026/27 Trading Cards - Mega Tin 1 | Each Mega Tin contains 40 cards including 2 On Fire cards"
    },
    {
-    "asin": "B0HF8BPJXC",
+    "asin": "B0H5HLSNLH",
+    "title": "Hand Warmers Rechargeable 2 Pack, 2-in-1 Electric Handwarmers | 3 Heat Levels, Fits in Gloves, 4000mAh Electric Portable Pock"
+   },
+   {
+    "asin": "B0HSMXNM8P",
+    "title": "Fitness Tracker, 1.47\" Smart Watch for Women Men, Health Activity Trackers with 24/7 Heart Rate/Blood Pressure/Blood Oxygen,"
+   },
+   {
+    "asin": "B0HF8G5M8N",
     "title": "Hand Warmers Rechargeable, 2 Pack Electric Hand Warmers Reusable, 4 Setting | Magnetic Design, Ultra Slim, 3s Instant Warmth,"
    },
    {
-    "asin": "B0HDNW1GGY",
-    "title": "gabless Hand Warmers Rechargeable, 2 Pack Magnetic Electric Hand Warmer Reusable USB Handwarmers Portable Pocket Warmers with"
+    "asin": "B0H86XV213",
+    "title": "Xiaomi Smart Band 11, Fitness Tracker, 1.72'', 21-Day Battery, Black | 150+ Sports Modes, Heart Rate & Sleep Tracking, Multi-"
+   },
+   {
+    "asin": "B0H97QPTN1",
+    "title": "VOSFEEL Rechargeable Hand Warmers, Penguin Design, Reusable | Magnetic 2 Pack, 3 Heat Levels, Portable, Fast Heating, Tech Gi"
+   },
+   {
+    "asin": "B0HCTKDRSD",
+    "title": "Music Boxing Machine for Kids Adults,12 Speed & 9 Mode Levels Bluetooth | Wall-Mounted Punching Machine Smart LED Rhythm Ligh"
+   }
+  ],
+  "Cleaning": [
+   {
+    "asin": "B0HSNVY6ML",
+    "title": "Waterproof Adult Bib and Eating Apron for the Elderly,Funny Adult Bibs | I Don't Mean to Spill Things,Waterproof Adult Dining"
+   },
+   {
+    "asin": "B0HMKYMCDL",
+    "title": "Over-Door Neck Stretching Sling for Adults, Padded U-Shaped Neck Support with Adjustable Straps, Door Hooks, Breathable Fabri"
+   },
+   {
+    "asin": "B0FS7GZ881",
+    "title": "Scratch Remover for Eye Glass Lenses, Anti-Fog | Scratch-resistant Repair Paste for Protective Glasses for Mobile Phones, Lap"
+   },
+   {
+    "asin": "B0HN5363CX",
+    "title": "Clinique Moisture Surge Intense Hydrating Rich Cream"
+   },
+   {
+    "asin": "B09RTFL5NJ",
+    "title": "Sea to Summit - Airlite Microfibre Towel L - Bath Towel - Ultra Absorbent & Quick Dry - Ultra-Lightweight - Tiny Pack - For T"
+   },
+   {
+    "asin": "B0HQ4LQ2TF",
+    "title": "Emergency Bag Large UK Capacity Survival Kit Outdoor Responder Bags First Emergency Backpack Premium Durable Holdall with Mul"
+   },
+   {
+    "asin": "B0HNKC7C9J",
+    "title": "12 Black Metal Anti-Theft Zipper Clips, Double-Gate Zipper Pull Connectors for Backpacks, Suitcases and Handbags, 3.5 cm, Not"
+   },
+   {
+    "asin": "B0HQC9WQ56",
+    "title": "Cordless Neck Massager with Heat & Remote Control, 2026 Upgraded"
+   },
+   {
+    "asin": "B0HS4CTX32",
+    "title": "JYANLINX Forefoot Pads, 10 Pcs Perforated Foot Cushions for Wearing Across the Ball of the Foot"
+   },
+   {
+    "asin": "B0HS7N5JNP",
+    "title": "5 Pack Long Burning Emergency Candles for Power Cuts, Survival Kit, Camping & Home Outages – Unscented Windproof Tin Candles,"
+   },
+   {
+    "asin": "B0HSQTP14L",
+    "title": "Waterproof Adult Bib and Eating Apron for the Elderly | Funny Spill Slogan Adult Bib Apron – Waterproof & Washable, Adjustabl"
+   },
+   {
+    "asin": "B08QTP216F",
+    "title": "Anomalies"
+   },
+   {
+    "asin": "B0CCQXKLJC",
+    "title": "CTRLZS 10 Pcs Black Elastic Finger Sleeves Basketball Sports Support Wrap"
+   },
+   {
+    "asin": "B0H834WN5V",
+    "title": "VIKICON Foil Shaver for Men, Mini Electric Razor for Face, Travel Shaver | Dual Floating Blades for Close Shaving, USB-C Rech"
+   },
+   {
+    "asin": "B0HL8BHFF2",
+    "title": "Ear Plugs for Sleep, Reusable 45dB Silicone Music Earplug Noise Cancelling | Hearing Protection for Sleep & Snoring, Washable"
+   }
+  ],
+  "Office": [
+   {
+    "asin": "B0HS7HSJ2K",
+    "title": "Legami - Set of 3 Erasable Gel Pens Harry Potter | 3 Erasable Gel Pens Harry Potter, Harry, Hermione, Ron, Black, Red, Blue I"
+   },
+   {
+    "asin": "B0HS7NXHQD",
+    "title": "Legami - Erasable Gel Pen Harry Potter, Gryffindor Common Room | Erasable Gel Pen Harry Potter, Heat-Sensitive Black Ink, Ref"
+   },
+   {
+    "asin": "B0HS7N67JW",
+    "title": "Legami - Erasable Gel Pen Harry Potter, Hedwig and Hogwarts Castle | Erasable Gel Pen Harry Potter, Heat-Sensitive Blue Ink,"
+   },
+   {
+    "asin": "B0HNSXCSBM",
+    "title": "ZAOKORAXEA Dog Memo Pad, Peeking Dog Design Notepad, Cute Stationery for Office, School and Desk Notes"
+   },
+   {
+    "asin": "B0HS7TGD5R",
+    "title": "Legami Set of 2 Lovely Friends Gel Pens Harry Potter, Voldemort and Nagini | 2 Non-Erasable Lovely Friends Gel Pens Harry Pot"
+   },
+   {
+    "asin": "B0HTDHBQC8",
+    "title": "Decorative Cartoon Stickers Matte Racing 50-Piece Pack for Backpacks, Die-Cut Car Illustrations"
+   },
+   {
+    "asin": "B0HP674Z2Y",
+    "title": "JYANLINX Don’t Touch My Tools Vinyl Stickers, 4 Pcs Skull & Crossbones Decals for Toolbox Garage Workshop"
+   },
+   {
+    "asin": "B0HTQHHSPT",
+    "title": "3D Magic Popcorn Pens, 3D Relief Art Pens, 12PCS Magic Puffy Bubble | DIY Bubble Popcornpens for Kids, Colourful Graffiti Sta"
+   },
+   {
+    "asin": "B0FGYFDKR8",
+    "title": "N21 Bluetooth Presentation Clicker with Telescopic Pointer for Powerpoint | ①Retractable Stick②Stylus Pen for Touch Screen③Co"
+   },
+   {
+    "asin": "0901549436",
+    "title": "Scottish Gardens Open For Charity 2027"
+   },
+   {
+    "asin": "B0HS7YBGYD",
+    "title": "Legami - Set of 4 Mini Highlighters Harry Potter with Hogwarts Houses | 4 Mini Highlighters Harry Potter, Hogwarts House Colo"
+   },
+   {
+    "asin": "B0HMHYGLKW",
+    "title": "Retractable ID Badge Reels, 2 Pack with Snap Straps for Access Passes | for Office Workers, School Staff and Security Personn"
+   },
+   {
+    "asin": "B0FG4TG8VW",
+    "title": "Moleskine Kaweco Sakura Pen - ABS Plastic Ballpoint Pen for Note-Taking, Refillable with Included 1.0 mm Blue Ink"
+   },
+   {
+    "asin": "B0DPJCJHSC",
+    "title": "Rand McNally Easy to Read: North Dakota, South Dakota State Map"
+   },
+   {
+    "asin": "B0C8H38HRL",
+    "title": "SANRUI Business Card Holder for Desk,Clear Business Card Display Stand Acrylic Card Holder,Fits 50-60 Business Cards"
+   }
+  ],
+  "Pets": [
+   {
+    "asin": "B0GZLZTQXF",
+    "title": "Blink Mini Pan-Tilt 2K+ (newest gen), Plug-In Indoor Camera | Smart Security Camera, Two-Way Audio, Night Vision, Motion Dete"
+   },
+   {
+    "asin": "B0HJ27YN9T",
+    "title": "Amazon Echo Dot (2022 model), Charcoal + Blink Mini 2K+ Indoor Camera, White - Voice-control your camera with Alexa, with Ale"
+   },
+   {
+    "asin": "B0GWSJ2T7P",
+    "title": "Blink Mini 4K+ (newest gen), Plug-In Indoor Camera | Smart Security Camera, Two-Way Audio, Night Vision, Motion Detection, Wo"
+   },
+   {
+    "asin": "B0HNLP63D4",
+    "title": "Ever Clean Clumping Cat Litter, Kitten, Unscented, 10L | Unbeatable clumping strength"
+   },
+   {
+    "asin": "B0HCWGV32Y",
+    "title": "Premium 4KG Natural Volcanic Lava Rocks - 100% Pure Fire Pits & Gas Grills Stones Hand-Sorted (4-8CM)- Ideal for BBQ, Aquariu"
+   },
+   {
+    "asin": "B0HVN6FHBH",
+    "title": "Squirrel Chase Projector Collar, Projector Squirrel Dog Collar, Dog P𝐫oje𝐜tor C𝐨lla𝐫, Sq𝐮ir𝐫el Chase Dog Toy Interactiv"
+   },
+   {
+    "asin": "B0HPFPFSY8",
+    "title": "Wisboey Fogger Mist Maker with 12 LED Lights - Ultrasonic Water Feature | Colorful display option with flashing LED colors to"
+   },
+   {
+    "asin": "B0H33LFZ92",
+    "title": "JADUFHU Stainless Steel Cat Bowls 3 Pcs Cat food Bowl,5.5 Inch Cat Dishes | Can be Washed in a Dishwasher Perfect for Cats, R"
+   },
+   {
+    "asin": "B0HPLGMVN5",
+    "title": "Christmas Dog Bandanas, Santa and Elf Neck Scarves, 2 pcs | For holiday photos, family gatherings and party displays; check c"
+   },
+   {
+    "asin": "B0HRNFGTFQ",
+    "title": "LED Dog Wing Projector Light, Glowing Night Pet Walk Decoration (#b) | LED Dog Collar Wings Projector, 5 Magical Projection D"
+   },
+   {
+    "asin": "B0HNNJQ6F3",
+    "title": "Activated Carbon Filter Cube for Aquarium Water Purification (2PCS) | Activated Carbon Aquarium Filter Cube, Activated Carbon"
+   },
+   {
+    "asin": "B0HV44KKQJ",
+    "title": "Solar Horse Water Trough Aerator, Livestock Trough Ice Prevention Bubbler | Solar & USB Dual Charging Oxygen Pump,Keeps Water"
+   },
+   {
+    "asin": "B0HRNYV2DB",
+    "title": "LED Dog Wing Projector Light, Dog Wing Lights (#D)"
+   },
+   {
+    "asin": "B0HN4K4MJT",
+    "title": "Dog Ear Defenders (Grey,L)"
+   },
+   {
+    "asin": "B01L2H8LQY",
+    "title": "Well Drive Point Kit with Hand Pump and 5 Steel Pipes 6meterset | Sand Point Well Kit with Red Hand Pump, 60-Mesh Screen and"
    }
   ]
  },
- "streak_top_nr": [
-  {
-   "asin": "B0H74X86K9",
-   "title": "Amazon Echo Show 11 (newest gen), Graphite + Ring Battery Video Doorbell (newest gen) | See visitors on your Echo Show | Alex",
-   "cat": "DIY",
-   "streak": 3
-  },
-  {
-   "asin": "B0GGVW3BX9",
-   "title": "Ring Peephole Camera 2K (newest gen), 32.5-60 mm door thickness | DIY Wireless Doorbell Camera, Renter-friendly installation,",
-   "cat": "DIY",
-   "streak": 3
-  },
-  {
-   "asin": "B0H74Z3QX2",
-   "title": "Amazon Echo Show 11 (newest gen), Glacier White + Ring Battery Video Doorbell (newest gen) | See visitors on your Echo Show |",
-   "cat": "DIY",
-   "streak": 3
-  },
-  {
-   "asin": "B0HH8XVFMB",
-   "title": "AEGTEST AWT-380 Rechargeable Pinless Moisture Meter for Wood, Drywall & Masonry, Wood Moisture Meter with Color Display, Adju",
-   "cat": "DIY",
-   "streak": 3
-  },
-  {
-   "asin": "B0HS7QPZFR",
-   "title": "Rodent Proof Mesh Roll 20 cm x 3 m, Galvanised Wire Hardware Cloth with 5.8-6.5 mm Holes, Double Zinc Coated, Cut-to-Size for",
-   "cat": "DIY",
-   "streak": 3
-  },
-  {
-   "asin": "B0HGK6DWMP",
-   "title": "Wood Moisture Meter for Walls, Digital Damp Meter with Backlit LCD and Pins | Wood Moisture Meter and Damp Meter for Walls, P",
-   "cat": "DIY",
-   "streak": 3
-  },
-  {
-   "asin": "B0FMFDH3ZJ",
-   "title": "Ceecysaa Adjustable Silver Towel Rack, 36.8-58 cm Self Adhesive Towel Bar | Stainless Steel Wall Mounted Towel Holder for Bat",
-   "cat": "DIY",
-   "streak": 3
-  },
-  {
-   "asin": "B0HBWWFHCD",
-   "title": "AUTOUTLET Brake Fluid Moisture Tester DOT3/DOT4/DOT5.1 Backlit LCD | DOT3/DOT4/DOT5.1 Compatible, LCD Display with Buzzer Ala",
-   "cat": "DIY",
-   "streak": 3
-  },
-  {
-   "asin": "B0HGNR9Q16",
-   "title": "Heavy Duty Adjustable Decking Pedestal Riser 28–225mm for Timber 50mm & 40mm Joists Supports 1300kg Pack of 10pcs (18mm to 25",
-   "cat": "DIY",
-   "streak": 3
-  },
-  {
-   "asin": "B0HCD89XNV",
-   "title": "RISEPRO Pin Type Moisture Meter for Wood Walls, Temp Humidity, with Backlit | Moisture Detection",
-   "cat": "DIY",
-   "streak": 3
-  },
-  {
-   "asin": "B0HFLY2LGH",
-   "title": "Pin & Pinless Damp Moisture Meter, Temp & Humidity, 6-60% Wood, POROMETISTO | 6 Modes, 20mm Scan Depth, Tri-Colour Alarm, Moi",
-   "cat": "DIY",
-   "streak": 3
-  },
-  {
-   "asin": "B0HQHC7YJ4",
-   "title": "Christmas Reindeer Car Window Sticker, 1 Piece, Flat Cartoon Design",
-   "cat": "DIY",
-   "streak": 3
-  },
-  {
-   "asin": "B0HQC8HDRN",
-   "title": "WANGYAOT Gutter Downspout Guards, 4 Pack Expandable Mesh Filters | home; Check the outlet shape; Review the outlet",
-   "cat": "DIY",
-   "streak": 3
-  },
-  {
-   "asin": "B0HMWMS7T4",
-   "title": "LED Glasses with Lights, 5 Modes USB Rechargeable Headlamp (Yellow) | Hands-Free Torch Flashlight Glasses for Night Running R",
-   "cat": "DIY",
-   "streak": 3
-  },
-  {
-   "asin": "B0B9N8Q52J",
-   "title": "High Voltage Battery Disconnect Pyrofuse Pyro Fuse Replacement for 1064689-00-J 1064689 Compatible with 2017-2022 Tesla Model",
-   "cat": "DIY",
-   "streak": 3
-  },
-  {
-   "asin": "B0HNQVYGRQ",
-   "title": "Christmas Lighted Centerpiece with Flameless Candle Glow, Christmas Lamp | Lighted Snowman & Reindeer Figurines, Flameless Ca",
-   "cat": "DIY",
-   "streak": 3
-  },
-  {
-   "asin": "B0HRK4H4FM",
-   "title": "For Tuya WiFi For Gateway Dual-Band 2.4G/5G BT5.0 For Zigbee For Smart Hub | ABS Material,For Zigbee Support,Extends Smart Ho",
-   "cat": "DIY",
-   "streak": 3
-  },
-  {
-   "asin": "B0H1RLBYPV",
-   "title": "Fengone PS4 Slim Wall Mount PS4 Wall Mount PS4 Slim Wall Mount Holder with Detachable Dual Controller & Headphone Hanger Wall",
-   "cat": "DIY",
-   "streak": 3
-  },
-  {
-   "asin": "B0HKV1T7TT",
-   "title": "40 PCS Cable Clips Christmas Hanging Decorations Fairy Light - Transparent | Outdoor Light Wire Clips Self Adhesive Cable Tid",
-   "cat": "DIY",
-   "streak": 3
-  },
-  {
-   "asin": "B0HR26YDJ4",
-   "title": "Heimatspäne Natural Jute Twine, 100m (328 ft), 1.5 mm, Multipurpose String | Strong string for crafts, gardening, tying plant",
-   "cat": "Kitchen",
-   "streak": 3
-  },
-  {
-   "asin": "B0HFNJ7LZP",
-   "title": "4 Rolls Jute Twine String, 192 M Total Natural Craft Garden Twine In 4 Convenient 48 M Each Rolls, Ideal For Crafts, Gift Wra",
-   "cat": "Kitchen",
-   "streak": 3
-  },
-  {
-   "asin": "B0HG8MT9FG",
-   "title": "10mm / 33ft Jute Rope, 4-Ply Twisted Sisal Rope, Brown Thick Jute Twine | Jute Fiber Material, Thick Macrame Cord, Suitable f",
-   "cat": "Kitchen",
-   "streak": 3
-  },
-  {
-   "asin": "B0HL986P9H",
-   "title": "DID 80m Heavy Duty Cotton String, 100% Natural Cotton Twine, 8 Ply Garden String for Tying, Bundling, Crafting, Gardening and",
-   "cat": "Kitchen",
-   "streak": 3
-  },
-  {
-   "asin": "B0HMK9N69T",
-   "title": "12 Pack Garland Ties for Stairs, 20 Inch Dark Green Christmas Ties | Flexible Banister Twist Ties for Wreaths, Festive Garlan",
-   "cat": "Kitchen",
-   "streak": 3
-  },
-  {
-   "asin": "B0HL8MG1FW",
-   "title": "AURALIN 2mm Cotton Cord 50m Dark Green Macrame String for Gift Wrapping | Flat-card winding keeps the unused cord together wh",
-   "cat": "Kitchen",
-   "streak": 3
-  },
-  {
-   "asin": "B0HDCJ16NR",
-   "title": "10PCS Christmas Velvet Garland Ties, 20inch Christmas Decorative Twist Ties | Reusable Flexible Xmas Stairs Banister Ties Gar",
-   "cat": "Kitchen",
-   "streak": 3
-  },
-  {
-   "asin": "B0HCYYR4DD",
-   "title": "750 Pcs Metal Twist Ties,Bag Ties,Wire Ties Cones for Candy Food Bags Cake | Wire Tie Cones, Bag Ties, Multi-Purpose Use, 750",
-   "cat": "Kitchen",
-   "streak": 3
-  },
-  {
-   "asin": "B0HFXHLTF3",
-   "title": "Koilife 1000Pcs Gold Twist Ties 10cm, Metallic Reusable Metal Cable Ties | For Candy Bags, Bread Bags, Sweet Cones, Cake Pops",
-   "cat": "Kitchen",
-   "streak": 3
-  },
-  {
-   "asin": "B0HMWXJBRZ",
-   "title": "12pcs Christmas Garland Ties, 20In Banister Twist Ties for Decor, Reusable | Multipurpose Flexible Christmas Hanging Loops wi",
-   "cat": "Kitchen",
-   "streak": 3
-  },
-  {
-   "asin": "B0HDNTRLZK",
-   "title": "100 PCS Christmas Garland Ties 11.8\" Green Flexible Banister Twist Ties | Christmas Wreath Ties Decorative Pipe Cleaners for",
-   "cat": "Kitchen",
-   "streak": 3
-  }
- ]
+ "streak_top_nr": []
 }
