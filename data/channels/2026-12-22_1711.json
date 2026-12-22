@@ -1,0 +1,966 @@
+{
+  "scan_date": "2026-12-22",
+  "scan_time": "17:11",
+  "scan_ts": "2026-12-22_1711",
+  "stats": {
+    "total_scanned": 145,
+    "passed_filter": 3,
+    "rejected": 142,
+    "channels": {
+      "keyword_search": 3,
+      "multi_source": 3,
+      "tiktok_verified": 1,
+      "temu_trending": 2,
+      "etsy_trending": 2
+    },
+    "detail_reject": {
+      "重量超标": 1
+    },
+    "theme_trimmed": [],
+    "trend_categories": {
+      "kitchen": 100,
+      "lighting": 100,
+      "phone": 100,
+      "seasonal": 100,
+      "pets": 88,
+      "crafts": 84
+    },
+    "supply_demand": {
+      "lighting": {
+        "ratio": 91.0,
+        "demand": 100,
+        "supply": 2,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "kitchen": {
+        "ratio": 8.4,
+        "demand": 100,
+        "supply": 154670,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "office": {
+        "ratio": 8.3,
+        "demand": 84,
+        "supply": 24796,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "pets": {
+        "ratio": 6.4,
+        "demand": 88,
+        "supply": 852230,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "garden": {
+        "ratio": 5.3,
+        "demand": 61,
+        "supply": 99700,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "kitchen_gadgets": {
+        "ratio": 2.8,
+        "demand": 34,
+        "supply": 154670,
+        "label": "⚖️ 平衡",
+        "level": "balanced"
+      },
+      "sports": {
+        "ratio": 2.8,
+        "demand": 34,
+        "supply": 210466,
+        "label": "⚖️ 平衡",
+        "level": "balanced"
+      },
+      "cleaning": {
+        "ratio": 0,
+        "demand": 42,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      }
+    },
+    "divergences": {
+      "kitchen": {
+        "current_heat": 100,
+        "previous_heat": 100,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-21_1711",
+          "2026-12-22_0815"
+        ]
+      },
+      "car": {
+        "current_heat": 58,
+        "previous_heat": 63,
+        "heat_change_pct": -7.9,
+        "direction": "stable",
+        "dates": [
+          "2026-12-21_1711",
+          "2026-12-22_0815"
+        ]
+      },
+      "lighting": {
+        "current_heat": 100,
+        "previous_heat": 85,
+        "heat_change_pct": 17.6,
+        "direction": "stable",
+        "dates": [
+          "2026-12-21_1711",
+          "2026-12-22_0815"
+        ]
+      },
+      "pets": {
+        "current_heat": 86,
+        "previous_heat": 74,
+        "heat_change_pct": 16.2,
+        "direction": "stable",
+        "dates": [
+          "2026-12-21_1711",
+          "2026-12-22_0815"
+        ]
+      },
+      "crafts": {
+        "current_heat": 94,
+        "previous_heat": 89,
+        "heat_change_pct": 5.6,
+        "direction": "stable",
+        "dates": [
+          "2026-12-21_1711",
+          "2026-12-22_0815"
+        ]
+      },
+      "phone": {
+        "current_heat": 100,
+        "previous_heat": 93,
+        "heat_change_pct": 7.5,
+        "direction": "stable",
+        "dates": [
+          "2026-12-21_1711",
+          "2026-12-22_0815"
+        ]
+      },
+      "beauty": {
+        "current_heat": 58,
+        "previous_heat": 48,
+        "heat_change_pct": 20.8,
+        "direction": "stable",
+        "dates": [
+          "2026-12-21_1711",
+          "2026-12-22_0815"
+        ]
+      },
+      "kitchen_gadgets": {
+        "current_heat": 33,
+        "previous_heat": 41,
+        "heat_change_pct": -19.5,
+        "direction": "stable",
+        "dates": [
+          "2026-12-21_1711",
+          "2026-12-22_0815"
+        ]
+      },
+      "eco": {
+        "current_heat": 76,
+        "previous_heat": 89,
+        "heat_change_pct": -14.6,
+        "direction": "stable",
+        "dates": [
+          "2026-12-21_1711",
+          "2026-12-22_0815"
+        ]
+      },
+      "seasonal": {
+        "current_heat": 86,
+        "previous_heat": 82,
+        "heat_change_pct": 4.9,
+        "direction": "stable",
+        "dates": [
+          "2026-12-21_1711",
+          "2026-12-22_0815"
+        ]
+      },
+      "storage": {
+        "current_heat": 58,
+        "previous_heat": 41,
+        "heat_change_pct": 41.5,
+        "direction": "rising",
+        "dates": [
+          "2026-12-21_1711",
+          "2026-12-22_0815"
+        ]
+      },
+      "bathroom": {
+        "current_heat": 44,
+        "previous_heat": 48,
+        "heat_change_pct": -8.3,
+        "direction": "stable",
+        "dates": [
+          "2026-12-21_1711",
+          "2026-12-22_0815"
+        ]
+      },
+      "cleaning": {
+        "current_heat": 47,
+        "previous_heat": 56,
+        "heat_change_pct": -16.1,
+        "direction": "stable",
+        "dates": [
+          "2026-12-21_1711",
+          "2026-12-22_0815"
+        ]
+      },
+      "travel": {
+        "current_heat": 36,
+        "previous_heat": 37,
+        "heat_change_pct": -2.7,
+        "direction": "stable",
+        "dates": [
+          "2026-12-21_1711",
+          "2026-12-22_0815"
+        ]
+      },
+      "office": {
+        "current_heat": 61,
+        "previous_heat": 59,
+        "heat_change_pct": 3.4,
+        "direction": "stable",
+        "dates": [
+          "2026-12-21_1711",
+          "2026-12-22_0815"
+        ]
+      },
+      "baby": {
+        "current_heat": 26,
+        "previous_heat": 4,
+        "heat_change_pct": 550.0,
+        "direction": "rising",
+        "dates": [
+          "2026-12-21_1711",
+          "2026-12-22_0815"
+        ]
+      },
+      "garden": {
+        "current_heat": 86,
+        "previous_heat": 85,
+        "heat_change_pct": 1.2,
+        "direction": "stable",
+        "dates": [
+          "2026-12-21_1711",
+          "2026-12-22_0815"
+        ]
+      },
+      "home decor": {
+        "current_heat": 54,
+        "previous_heat": 52,
+        "heat_change_pct": 3.8,
+        "direction": "stable",
+        "dates": [
+          "2026-12-21_1711",
+          "2026-12-22_0815"
+        ]
+      },
+      "bedding": {
+        "current_heat": 36,
+        "previous_heat": 41,
+        "heat_change_pct": -12.2,
+        "direction": "stable",
+        "dates": [
+          "2026-12-21_1711",
+          "2026-12-22_0815"
+        ]
+      },
+      "sports": {
+        "current_heat": 29,
+        "previous_heat": 37,
+        "heat_change_pct": -21.6,
+        "direction": "falling",
+        "dates": [
+          "2026-12-21_1711",
+          "2026-12-22_0815"
+        ]
+      }
+    },
+    "gap_opportunities": 11
+  },
+  "products": [
+    {
+      "asin": "B0FSK4Y2ZG",
+      "name": "Ristpal Neck Stretcher Cervical, Portable Neck Stretcher Hammock Over Door for Neck Pain ReliefCervical Neck Traction De",
+      "price": 12.72,
+      "reviews": 18,
+      "rating": 3.6,
+      "rank": 3,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "18 reviews, 3.6★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0FSK4Y2ZG",
+      "image_url": "https://m.media-amazon.com/images/I/71OmjGXSJeL._AC_UL320_.jpg",
+      "keyword_source": "discovery",
+      "matched_keyword": "over door neck stretcher cervical traction device",
+      "sources": [
+        "趋势发现",
+        "TikTok趋势"
+      ],
+      "profit_margin": 0.385,
+      "net_profit": 4.9,
+      "cost_breakdown": {
+        "vat": 2.12,
+        "commission": 1.91,
+        "fba": 1.46,
+        "ads": 1.27,
+        "returns": 0.25,
+        "sourcing": 0.8,
+        "total_cost": 7.82
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "weak",
+      "signal_label": "🟡 弱信号",
+      "external_sources": [
+        "TikTok"
+      ],
+      "internal_sources": [],
+      "score": 74,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🌊 蓝海": 15,
+        "💰 超高利润": 12,
+        "❓ 品类存疑": -5,
+        "⚠️ 未验证": -8,
+        "✨ 新发现": 10
+      },
+      "stars": 3,
+      "is_new": true,
+      "first_seen": "2026-12-22",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "keyword_search",
+        "multi_source",
+        "tiktok_verified"
+      ]
+    },
+    {
+      "asin": "B0DNY2LXSL",
+      "name": "Wohnson EU Neck Stretcher For Neck pain,Neck and Shoulder Relaxer, Neck Hump Pillow for Muscle Relax, Neck Cloud Pain Re",
+      "price": 8.58,
+      "reviews": 71,
+      "rating": 4.0,
+      "rank": 20,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "71 reviews, 4.0★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0DNY2LXSL",
+      "image_url": "https://m.media-amazon.com/images/I/61k86sVhZvL._AC_UL320_.jpg",
+      "keyword_source": "discovery",
+      "matched_keyword": "over door neck stretcher cervical traction device",
+      "sources": [
+        "趋势发现",
+        "Etsy趋势",
+        "Temu热销"
+      ],
+      "profit_margin": 0.3,
+      "net_profit": 2.57,
+      "cost_breakdown": {
+        "vat": 1.43,
+        "commission": 1.29,
+        "fba": 1.46,
+        "ads": 0.86,
+        "returns": 0.17,
+        "sourcing": 0.8,
+        "total_cost": 6.01
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "medium",
+      "signal_label": "🟠 中信号",
+      "external_sources": [
+        "Temu",
+        "Etsy"
+      ],
+      "internal_sources": [],
+      "score": 72,
+      "score_breakdown": {
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "🟠 中信号": 10,
+        "📈 趋势(bedding)": 8,
+        "🟡 中等竞争": 5,
+        "💰 高利润": 8,
+        "❓ 品类存疑": -5,
+        "⚠️ 未验证": -8,
+        "✨ 新发现": 10
+      },
+      "stars": 3,
+      "is_new": true,
+      "first_seen": "2026-12-22",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "keyword_search",
+        "multi_source",
+        "temu_trending",
+        "etsy_trending"
+      ]
+    },
+    {
+      "asin": "B0DFLZMHYB",
+      "name": "Neck Stretcher Posture Corrector Neck Cloud UK Neck Hump Corrector Relaxation Pillow Neck Stretching Device Alignment Ch",
+      "price": 7.94,
+      "reviews": 32,
+      "rating": 4.0,
+      "rank": 43,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "32 reviews, 4.0★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0DFLZMHYB",
+      "image_url": "https://m.media-amazon.com/images/I/61bXYMe7gRL._AC_UL320_.jpg",
+      "keyword_source": "discovery",
+      "matched_keyword": "over door neck stretcher cervical traction device",
+      "sources": [
+        "趋势发现",
+        "Etsy趋势",
+        "Temu热销"
+      ],
+      "profit_margin": 0.278,
+      "net_profit": 2.21,
+      "cost_breakdown": {
+        "vat": 1.33,
+        "commission": 1.19,
+        "fba": 1.46,
+        "ads": 0.79,
+        "returns": 0.16,
+        "sourcing": 0.8,
+        "total_cost": 5.73
+      },
+      "off_season": true,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "medium",
+      "signal_label": "🟠 中信号",
+      "external_sources": [
+        "Temu",
+        "Etsy"
+      ],
+      "internal_sources": [],
+      "score": 53,
+      "score_breakdown": {
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "🟠 中信号": 10,
+        "📈 趋势(bedding)": 8,
+        "🟢 低竞争": 10,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "❄️ 过季降权": -20,
+        "⚠️ 未验证": -8,
+        "✨ 新发现": 10
+      },
+      "stars": 2,
+      "is_new": true,
+      "first_seen": "2026-12-22",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "keyword_search",
+        "multi_source",
+        "temu_trending",
+        "etsy_trending"
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "keyword": "phone",
+      "category": "phone",
+      "heat": 100,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "phone",
+        "earbuds",
+        "holder",
+        "case",
+        "ring light"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 6,
+      "suggestions": [
+        "phone case",
+        "phone holder",
+        "phone stand",
+        "earbuds case",
+        "wireless earbuds",
+        "holder",
+        "case",
+        "ring light"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=phone+case",
+      "url_google": "https://trends.google.com/trends/explore?q=phone+case&geo=GB"
+    },
+    {
+      "keyword": "seasonal",
+      "category": "seasonal",
+      "heat": 100,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "easter",
+        "christmas",
+        "gift",
+        "halloween"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 6,
+      "suggestions": [
+        "easter egg",
+        "easter decoration",
+        "christmas decoration",
+        "christmas gift",
+        "christmas stocking",
+        "gift ideas",
+        "gift set",
+        "gift box"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=easter+egg",
+      "url_google": "https://trends.google.com/trends/explore?q=easter+egg&geo=GB"
+    },
+    {
+      "keyword": "crafts",
+      "category": "crafts",
+      "heat": 84,
+      "score": 73,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "tape",
+        "brush",
+        "craft",
+        "art"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "washi tape",
+        "decorative tape",
+        "masking tape",
+        "brush",
+        "craft knife",
+        "craft supplies",
+        "DIY craft kit",
+        "art supplies"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 84,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=washi+tape",
+      "url_google": "https://trends.google.com/trends/explore?q=washi+tape&geo=GB"
+    },
+    {
+      "keyword": "eco",
+      "category": "eco",
+      "heat": 77,
+      "score": 70,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "bamboo",
+        "sustainable",
+        "eco",
+        "reusable"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "bamboo cutlery",
+        "bamboo toothbrush",
+        "bamboo organizer",
+        "sustainable products",
+        "eco friendly",
+        "eco products",
+        "reusable bag",
+        "bamboo products"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 77,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=bamboo+cutlery",
+      "url_google": "https://trends.google.com/trends/explore?q=bamboo+cutlery&geo=GB"
+    },
+    {
+      "keyword": "car",
+      "category": "car",
+      "heat": 65,
+      "score": 66,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "car",
+        "organiser"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "car accessories",
+        "car organizer",
+        "car phone holder",
+        "organiser"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 65,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=car+accessories",
+      "url_google": "https://trends.google.com/trends/explore?q=car+accessories&geo=GB"
+    },
+    {
+      "keyword": "storage",
+      "category": "storage",
+      "heat": 61,
+      "score": 65,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "box",
+        "basket",
+        "organiser",
+        "container",
+        "storage"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 5,
+      "suggestions": [
+        "basket",
+        "organiser",
+        "container",
+        "food storage",
+        "kitchen storage",
+        "container set"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 61,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=basket",
+      "url_google": "https://trends.google.com/trends/explore?q=basket&geo=GB"
+    },
+    {
+      "keyword": "beauty",
+      "category": "beauty",
+      "heat": 57,
+      "score": 64,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "organiser",
+        "skincare",
+        "makeup",
+        "brush",
+        "hair"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 5,
+      "suggestions": [
+        "organiser",
+        "face roller",
+        "gua sha",
+        "face mask",
+        "makeup brush set",
+        "makeup bag",
+        "makeup organizer",
+        "brush"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 57,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=organiser",
+      "url_google": "https://trends.google.com/trends/explore?q=organiser&geo=GB"
+    },
+    {
+      "keyword": "bedding",
+      "category": "bedding",
+      "heat": 57,
+      "score": 64,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "bedding",
+        "pillow",
+        "duvet",
+        "blanket",
+        "cushion"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 5,
+      "suggestions": [
+        "bedding",
+        "pillow",
+        "duvet",
+        "blanket",
+        "cushion"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 57,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=bedding",
+      "url_google": "https://trends.google.com/trends/explore?q=bedding&geo=GB"
+    },
+    {
+      "keyword": "home decor",
+      "category": "home decor",
+      "heat": 50,
+      "score": 61,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "clock",
+        "frame",
+        "decor"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 4,
+      "suggestions": [
+        "wall clock",
+        "desk clock",
+        "digital clock",
+        "photo frame",
+        "picture frame",
+        "wall frame",
+        "home decor",
+        "room decor"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 50,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=wall+clock",
+      "url_google": "https://trends.google.com/trends/explore?q=wall+clock&geo=GB"
+    },
+    {
+      "keyword": "cleaning",
+      "category": "cleaning",
+      "heat": 42,
+      "score": 59,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "cleaning",
+        "brush",
+        "vacuum",
+        "mop"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 5,
+      "suggestions": [
+        "cleaning",
+        "brush",
+        "vacuum"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 42,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=cleaning",
+      "url_google": "https://trends.google.com/trends/explore?q=cleaning&geo=GB"
+    },
+    {
+      "keyword": "bathroom",
+      "category": "bathroom",
+      "heat": 42,
+      "score": 59,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "bathroom",
+        "bath",
+        "soap",
+        "toilet"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 3,
+      "suggestions": [
+        "bathroom",
+        "bath mat",
+        "bath caddy",
+        "bath pillow",
+        "soap dispenser",
+        "soap dish",
+        "soap holder",
+        "toilet"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 42,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=bathroom",
+      "url_google": "https://trends.google.com/trends/explore?q=bathroom&geo=GB"
+    }
+  ],
+  "trend_summary": {
+    "top_categories": [
+      [
+        "kitchen",
+        100
+      ],
+      [
+        "lighting",
+        100
+      ],
+      [
+        "phone",
+        100
+      ],
+      [
+        "seasonal",
+        100
+      ],
+      [
+        "pets",
+        88
+      ],
+      [
+        "crafts",
+        84
+      ]
+    ],
+    "cross_validated": [
+      "kitchen",
+      "cleaning",
+      "car",
+      "storage",
+      "lighting",
+      "crafts",
+      "phone",
+      "beauty",
+      "kitchen_gadgets",
+      "eco",
+      "seasonal",
+      "sports",
+      "garden",
+      "pets",
+      "office",
+      "travel",
+      "baby",
+      "bedding",
+      "home decor",
+      "bathroom"
+    ],
+    "demand_keywords": [
+      "amazon discount code",
+      "amazon has launched a",
+      "any under",
+      "browse electronics",
+      "electric milk frother",
+      "from colourful appliances to water",
+      "from reclaimed wood shelves",
+      "from skincare and tech gadgets",
+      "garden equipment and plants in",
+      "hammocks are the must"
+    ],
+    "season": "winter",
+    "sources_scanned": [
+      "tiktok",
+      "hotukdeals",
+      "temu",
+      "etsy",
+      "youtube",
+      "google_trends",
+      "reddit",
+      "market_intel"
+    ]
+  }
+}
