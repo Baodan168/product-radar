@@ -1,0 +1,2504 @@
+{
+  "scan_date": "2026-12-22",
+  "scan_time": "08:15",
+  "scan_ts": "2026-12-22_0815",
+  "stats": {
+    "total_scanned": 282,
+    "passed_filter": 21,
+    "rejected": 248,
+    "channels": {
+      "tiktok_verified": 10,
+      "multi_source": 17,
+      "etsy_trending": 15,
+      "hotukdeals": 10,
+      "temu_trending": 17,
+      "keyword_search": 19,
+      "youtube_review": 15,
+      "new_releases": 2,
+      "event_product": 2
+    },
+    "detail_reject": {
+      "重量超标": 13,
+      "尺寸超标": 2
+    },
+    "theme_trimmed": [
+      {
+        "asin": "B0DYDZT2M7",
+        "name": "Chliinl Adult Bibs,Waterproof Apron Set Soft Waterproof Bibs for Seniors Reusable Dining Accessories"
+      },
+      {
+        "asin": "B0GJRT7FR8",
+        "name": "Aolso 2/4 Pack Adult Bibs for Men and Women, Reusable and Washable Bib for Elderly, Terry Cloth Bibs for Eating, Clothin"
+      },
+      {
+        "asin": "B0BZ8354CZ",
+        "name": "Vokmon Adult Bibs for Men and Women with Crumb Catcher | Waterproof Polyester Adult Dribble Bib for Elderly, Funny Novel"
+      },
+      {
+        "asin": "B0GZPKDK6D",
+        "name": "ViEinkaufen 3 Pack Waterproof Adult Bibs with Snaps for Elderly Disabled | 100% Nylon Waterproof Fabric, Spring‑Rope Nec"
+      },
+      {
+        "asin": "B0HCBXCNJW",
+        "name": "Silicone Ice Cube Trays,24 Cubes Ice Cube Tray,3 Pack Ice Cube Moulds with Lid,Ice Molds Silicone,Easy Release 2cm Squar"
+      },
+      {
+        "asin": "B0F1CP8ZF7",
+        "name": "MEETOZ Non Stick Crepe Pan,Black Pizza with Wooden Handle,Maifanite Frying | Granite Frying Pan Stone Pans,Multi-Functio"
+      },
+      {
+        "asin": "B0DXFSCXQV",
+        "name": "Induction or Gas Hob Frying Pan 7 Holes Multi Function for American Style Pancakes"
+      },
+      {
+        "asin": "B0FMYHPPCK",
+        "name": "CHUNGG Nonstick Frying Pan, Pancake Crepe Pans, Compatible Induction | Equipped with Insulated Handle, Rock Coating, 10I"
+      },
+      {
+        "asin": "B0CYLVQ4SV",
+        "name": "Salter Marblestone Pancake Pan 25 Cm, Nonstick Crepe Pan | Forged Aluminium Body, PFOA-Free Coating, Induction Hob Safe,"
+      },
+      {
+        "asin": "B0FD3CSLNT",
+        "name": "YASHE 4 Hole Pancake Pan, Non-Stick Fried Egg Pan, Durable Aluminum Frying Pan with Heat-Resistant Handle, Multi-Functio"
+      },
+      {
+        "asin": "B081HYPMB4",
+        "name": "Judge Non-Stick Crepe Pan Skillet 22cm, Induction Ready, Oven Safe"
+      },
+      {
+        "asin": "B0GWHMTVWD",
+        "name": "Sponsored Ad – YASHE 4 Cup Nonstick Egg Pan, Induction Ready, Non-Toxic Egg Frying Pan | Granite Breakfast Skillet for E"
+      }
+    ],
+    "trend_categories": {
+      "kitchen": 100,
+      "lighting": 100,
+      "phone": 100,
+      "crafts": 94,
+      "pets": 86,
+      "seasonal": 86
+    },
+    "supply_demand": {
+      "lighting": {
+        "ratio": 10.4,
+        "demand": 100,
+        "supply": 15224,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "office": {
+        "ratio": 9.6,
+        "demand": 61,
+        "supply": 573,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "garden": {
+        "ratio": 8.9,
+        "demand": 86,
+        "supply": 15190,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "pets": {
+        "ratio": 6.3,
+        "demand": 86,
+        "supply": 852230,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "cleaning": {
+        "ratio": 3.9,
+        "demand": 47,
+        "supply": 166109,
+        "label": "💧 浅蓝海",
+        "level": "light_blue"
+      },
+      "sports": {
+        "ratio": 2.4,
+        "demand": 29,
+        "supply": 207724,
+        "label": "⚖️ 平衡",
+        "level": "balanced"
+      },
+      "kitchen": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "car": {
+        "ratio": 0,
+        "demand": 58,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      }
+    },
+    "divergences": {
+      "kitchen": {
+        "current_heat": 100,
+        "previous_heat": 100,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-21_0815",
+          "2026-12-21_1711"
+        ]
+      },
+      "car": {
+        "current_heat": 63,
+        "previous_heat": 52,
+        "heat_change_pct": 21.2,
+        "direction": "stable",
+        "dates": [
+          "2026-12-21_0815",
+          "2026-12-21_1711"
+        ]
+      },
+      "lighting": {
+        "current_heat": 85,
+        "previous_heat": 88,
+        "heat_change_pct": -3.4,
+        "direction": "stable",
+        "dates": [
+          "2026-12-21_0815",
+          "2026-12-21_1711"
+        ]
+      },
+      "crafts": {
+        "current_heat": 89,
+        "previous_heat": 75,
+        "heat_change_pct": 18.7,
+        "direction": "stable",
+        "dates": [
+          "2026-12-21_0815",
+          "2026-12-21_1711"
+        ]
+      },
+      "phone": {
+        "current_heat": 93,
+        "previous_heat": 78,
+        "heat_change_pct": 19.2,
+        "direction": "stable",
+        "dates": [
+          "2026-12-21_0815",
+          "2026-12-21_1711"
+        ]
+      },
+      "beauty": {
+        "current_heat": 48,
+        "previous_heat": 45,
+        "heat_change_pct": 6.7,
+        "direction": "stable",
+        "dates": [
+          "2026-12-21_0815",
+          "2026-12-21_1711"
+        ]
+      },
+      "kitchen_gadgets": {
+        "current_heat": 41,
+        "previous_heat": 38,
+        "heat_change_pct": 7.9,
+        "direction": "stable",
+        "dates": [
+          "2026-12-21_0815",
+          "2026-12-21_1711"
+        ]
+      },
+      "eco": {
+        "current_heat": 89,
+        "previous_heat": 65,
+        "heat_change_pct": 36.9,
+        "direction": "rising",
+        "dates": [
+          "2026-12-21_0815",
+          "2026-12-21_1711"
+        ]
+      },
+      "seasonal": {
+        "current_heat": 82,
+        "previous_heat": 82,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-21_0815",
+          "2026-12-21_1711"
+        ]
+      },
+      "storage": {
+        "current_heat": 41,
+        "previous_heat": 55,
+        "heat_change_pct": -25.5,
+        "direction": "falling",
+        "dates": [
+          "2026-12-21_0815",
+          "2026-12-21_1711"
+        ]
+      },
+      "bathroom": {
+        "current_heat": 48,
+        "previous_heat": 17,
+        "heat_change_pct": 182.4,
+        "direction": "rising",
+        "dates": [
+          "2026-12-21_0815",
+          "2026-12-21_1711"
+        ]
+      },
+      "cleaning": {
+        "current_heat": 56,
+        "previous_heat": 42,
+        "heat_change_pct": 33.3,
+        "direction": "rising",
+        "dates": [
+          "2026-12-21_0815",
+          "2026-12-21_1711"
+        ]
+      },
+      "pets": {
+        "current_heat": 74,
+        "previous_heat": 82,
+        "heat_change_pct": -9.8,
+        "direction": "stable",
+        "dates": [
+          "2026-12-21_0815",
+          "2026-12-21_1711"
+        ]
+      },
+      "travel": {
+        "current_heat": 37,
+        "previous_heat": 35,
+        "heat_change_pct": 5.7,
+        "direction": "stable",
+        "dates": [
+          "2026-12-21_0815",
+          "2026-12-21_1711"
+        ]
+      },
+      "baby": {
+        "current_heat": 4,
+        "previous_heat": 7,
+        "heat_change_pct": -42.9,
+        "direction": "falling",
+        "dates": [
+          "2026-12-21_0815",
+          "2026-12-21_1711"
+        ]
+      },
+      "office": {
+        "current_heat": 59,
+        "previous_heat": 58,
+        "heat_change_pct": 1.7,
+        "direction": "stable",
+        "dates": [
+          "2026-12-21_0815",
+          "2026-12-21_1711"
+        ]
+      },
+      "garden": {
+        "current_heat": 85,
+        "previous_heat": 68,
+        "heat_change_pct": 25.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-21_0815",
+          "2026-12-21_1711"
+        ]
+      },
+      "bedding": {
+        "current_heat": 41,
+        "previous_heat": 48,
+        "heat_change_pct": -14.6,
+        "direction": "stable",
+        "dates": [
+          "2026-12-21_0815",
+          "2026-12-21_1711"
+        ]
+      },
+      "home decor": {
+        "current_heat": 52,
+        "previous_heat": 48,
+        "heat_change_pct": 8.3,
+        "direction": "stable",
+        "dates": [
+          "2026-12-21_0815",
+          "2026-12-21_1711"
+        ]
+      },
+      "sports": {
+        "current_heat": 37,
+        "previous_heat": 7,
+        "heat_change_pct": 428.6,
+        "direction": "rising",
+        "dates": [
+          "2026-12-21_0815",
+          "2026-12-21_1711"
+        ]
+      }
+    },
+    "gap_opportunities": 12
+  },
+  "products": [
+    {
+      "asin": "B0GXVT6K35",
+      "name": "Fenralomi 3 Pcs Adult Bibs for Women and Seniors Reusable Waterproof Washable Dining Bibs with Crum Catcher Adjustable A",
+      "price": 11.66,
+      "reviews": 17,
+      "rating": 4.1,
+      "rank": 38,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "17 reviews, 4.1★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0GXVT6K35",
+      "image_url": "https://m.media-amazon.com/images/I/613sg1m7H+L._AC_UL320_.jpg",
+      "keyword_source": "discovery",
+      "matched_keyword": "adult waterproof bib for eating",
+      "sources": [
+        "趋势发现",
+        "TikTok趋势",
+        "Temu热销",
+        "HotUKDeals热帖",
+        "YouTube种草",
+        "Etsy趋势"
+      ],
+      "profit_margin": 0.369,
+      "net_profit": 4.3,
+      "cost_breakdown": {
+        "vat": 1.95,
+        "commission": 1.75,
+        "fba": 1.46,
+        "ads": 1.17,
+        "returns": 0.23,
+        "sourcing": 0.8,
+        "total_cost": 7.36
+      },
+      "off_season": false,
+      "verify_status": "verified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 151,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(pets)": 23,
+        "🌊 蓝海": 15,
+        "💰 超高利润": 12,
+        "❓ 品类存疑": -5,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-22",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "tiktok_verified",
+        "multi_source",
+        "etsy_trending",
+        "hotukdeals",
+        "temu_trending",
+        "keyword_search",
+        "youtube_review"
+      ]
+    },
+    {
+      "asin": "B0H3Z2Z2Y3",
+      "name": "3 Pack Adult Bibs,Adult Bibs Waterproof Reusable 78 x 49 cm | Waterproof Adult Eating Bibs with Food Catcher,Unisex Larg",
+      "price": 11.66,
+      "reviews": 29,
+      "rating": 4.9,
+      "rank": 11,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "29 reviews, 4.9★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0H3Z2Z2Y3",
+      "image_url": "https://m.media-amazon.com/images/I/81TZlW-rE0L._AC_UL320_.jpg",
+      "keyword_source": "discovery",
+      "matched_keyword": "adult waterproof bib for eating",
+      "sources": [
+        "趋势发现",
+        "TikTok趋势",
+        "Temu热销",
+        "HotUKDeals热帖",
+        "YouTube种草",
+        "Etsy趋势"
+      ],
+      "profit_margin": 0.369,
+      "net_profit": 4.3,
+      "cost_breakdown": {
+        "vat": 1.95,
+        "commission": 1.75,
+        "fba": 1.46,
+        "ads": 1.17,
+        "returns": 0.23,
+        "sourcing": 0.8,
+        "total_cost": 7.36
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 143,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(pets)": 23,
+        "🟢 低竞争": 10,
+        "⭐ 高评分": 5,
+        "💰 超高利润": 12,
+        "❓ 品类存疑": -5,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-22",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "tiktok_verified",
+        "multi_source",
+        "etsy_trending",
+        "hotukdeals",
+        "temu_trending",
+        "keyword_search",
+        "youtube_review"
+      ]
+    },
+    {
+      "asin": "B0FGVPVYN3",
+      "name": "Girihe 2 PCS Adult Bib, Reusable Waterproof Adult Eating Bibs with Pocket, Soft Durable Silicone Bibs for Elderly Senior",
+      "price": 7.99,
+      "reviews": 14,
+      "rating": 4.5,
+      "rank": 9,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "14 reviews, 4.5★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0FGVPVYN3",
+      "image_url": "https://m.media-amazon.com/images/I/618znNT8YyL._AC_UL320_.jpg",
+      "keyword_source": "discovery",
+      "matched_keyword": "adult waterproof bib for eating",
+      "sources": [
+        "趋势发现",
+        "TikTok趋势",
+        "Temu热销",
+        "HotUKDeals热帖",
+        "YouTube种草",
+        "Etsy趋势"
+      ],
+      "profit_margin": 0.28,
+      "net_profit": 2.24,
+      "cost_breakdown": {
+        "vat": 1.33,
+        "commission": 1.2,
+        "fba": 1.46,
+        "ads": 0.8,
+        "returns": 0.16,
+        "sourcing": 0.8,
+        "total_cost": 5.75
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 140,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(eco)": 23,
+        "🌊 蓝海": 15,
+        "⭐ 高评分": 5,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-22",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "tiktok_verified",
+        "multi_source",
+        "etsy_trending",
+        "hotukdeals",
+        "temu_trending",
+        "keyword_search",
+        "youtube_review"
+      ]
+    },
+    {
+      "asin": "B0HNSWYTN5",
+      "name": "Sponsored Ad – Pavemlo Heart Stained Glass Window Hanging Decor, Suncatcher Gifts Z2 | Stone Sun Catcher Window Hanging ",
+      "price": 12.49,
+      "reviews": 31,
+      "rating": 4.8,
+      "rank": 4,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "31 reviews, 4.8★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0HNSWYTN5",
+      "image_url": "https://m.media-amazon.com/images/I/81bOio3ZN0L._AC_UL320_.jpg",
+      "keyword_source": "discovery",
+      "matched_keyword": "crystal suncatcher window rainbow gift",
+      "sources": [
+        "趋势发现",
+        "TikTok趋势",
+        "Temu热销",
+        "HotUKDeals热帖",
+        "YouTube种草",
+        "Etsy趋势"
+      ],
+      "profit_margin": 0.382,
+      "net_profit": 4.77,
+      "cost_breakdown": {
+        "vat": 2.09,
+        "commission": 1.87,
+        "fba": 1.46,
+        "ads": 1.25,
+        "returns": 0.25,
+        "sourcing": 0.8,
+        "total_cost": 7.72
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 143,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(pets)": 23,
+        "🟢 低竞争": 10,
+        "⭐ 高评分": 5,
+        "💰 超高利润": 12,
+        "❓ 品类存疑": -5,
+        "🌴 当季(winter)": 10,
+        "📢 广告位": -10,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-22",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "tiktok_verified",
+        "multi_source",
+        "etsy_trending",
+        "hotukdeals",
+        "temu_trending",
+        "keyword_search",
+        "youtube_review"
+      ]
+    },
+    {
+      "asin": "B0HJ229NK6",
+      "name": "Oakdale Fat Ball Feeder for Birds - With large catch-tray to collect crumbs and stops them falling to the ground, | Easy",
+      "price": 6.24,
+      "reviews": 36,
+      "rating": 4.4,
+      "rank": 13,
+      "category": "Garden",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "36 reviews, 4.4★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0HJ229NK6",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61HmDW1KrLL._AC_UL300_SR300,200_.jpg",
+      "sources": [
+        "Temu热销",
+        "Etsy趋势",
+        "YouTube种草"
+      ],
+      "profit_margin": 0.201,
+      "net_profit": 1.25,
+      "cost_breakdown": {
+        "vat": 1.04,
+        "commission": 0.94,
+        "fba": 1.46,
+        "ads": 0.62,
+        "returns": 0.12,
+        "sourcing": 0.8,
+        "total_cost": 4.99
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 20,
+      "sd_label": "🌊 深蓝海",
+      "sd_info": {
+        "ratio": 8.9,
+        "demand": 86,
+        "supply": 15190,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [
+        "新品榜"
+      ],
+      "score": 139,
+      "score_breakdown": {
+        "🆕 新品榜": 20,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(pets)": 23,
+        "🟢 低竞争": 10,
+        "🌊 深蓝海": 20,
+        "⚠️ 未验证": -8
+      },
+      "stars": 5,
+      "is_new": false,
+      "first_seen": "2026-12-21",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "multi_source",
+        "etsy_trending",
+        "temu_trending",
+        "new_releases",
+        "youtube_review"
+      ]
+    },
+    {
+      "asin": "B0D9RH2ZHC",
+      "name": "ASelected 3-Piece Plastic Measuring Jug Set, 250 ml, 500 ml and 1 L Clear Jugs with Handles, Red Scales and Easy-Pour Sp",
+      "price": 7.46,
+      "reviews": 137,
+      "rating": 4.1,
+      "rank": 41,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "137 reviews, 4.1★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0D9RH2ZHC",
+      "image_url": "https://m.media-amazon.com/images/I/616ecay2TjL._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "measuring cups",
+      "festival_event": "煎饼日/忏悔星期二",
+      "festival_icon": "🥞",
+      "festival_deadline": "2026-12-24",
+      "is_event": false,
+      "sources": [
+        "📅 煎饼日/忏悔星期二"
+      ],
+      "profit_margin": 0.26,
+      "net_profit": 1.94,
+      "cost_breakdown": {
+        "vat": 1.25,
+        "commission": 1.12,
+        "fba": 1.46,
+        "ads": 0.75,
+        "returns": 0.15,
+        "sourcing": 0.8,
+        "total_cost": 5.52
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": -4,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🟡 中等竞争": 5,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-22",
+      "channel_tags": [
+        "keyword_search"
+      ]
+    },
+    {
+      "asin": "B0CP457ZJJ",
+      "name": "Robert Frederick Outdoor Gardening Gloves - Women's One Size - Wiliam Morris Design - Padded with Elastic Cuffs",
+      "price": 9.17,
+      "reviews": 41,
+      "rating": 4.6,
+      "rank": 32,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "41 reviews, 4.6★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0CP457ZJJ",
+      "image_url": "https://m.media-amazon.com/images/I/81M8eZCblSL._AC_UL320_.jpg",
+      "keyword_source": "discovery",
+      "matched_keyword": "gardening gloves waterproof thorn proof",
+      "sources": [
+        "趋势发现",
+        "Temu热销",
+        "YouTube种草",
+        "Etsy趋势"
+      ],
+      "profit_margin": 0.317,
+      "net_profit": 2.9,
+      "cost_breakdown": {
+        "vat": 1.53,
+        "commission": 1.38,
+        "fba": 1.46,
+        "ads": 0.92,
+        "returns": 0.18,
+        "sourcing": 0.8,
+        "total_cost": 6.27
+      },
+      "off_season": false,
+      "verify_status": "verified",
+      "sd_score": 20,
+      "sd_label": "🌊 深蓝海",
+      "sd_info": {
+        "ratio": 8.9,
+        "demand": 86,
+        "supply": 15190,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 135,
+      "score_breakdown": {
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(garden)": 23,
+        "🟢 低竞争": 10,
+        "⭐ 高评分": 5,
+        "💰 高利润": 8,
+        "❓ 品类存疑": -5,
+        "🌊 深蓝海": 20,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-22",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "multi_source",
+        "etsy_trending",
+        "temu_trending",
+        "keyword_search",
+        "youtube_review"
+      ]
+    },
+    {
+      "asin": "B0DXFQCRNH",
+      "name": "KEPLIN Gardening Gloves for Men & Women – Premium Cowhide Leather, Thorn & Puncture Resistant, Breathable & Durable Work",
+      "price": 6.66,
+      "reviews": 142,
+      "rating": 4.5,
+      "rank": 9,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "142 reviews, 4.5★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0DXFQCRNH",
+      "image_url": "https://m.media-amazon.com/images/I/51jAI6-kudL._AC_UL320_.jpg",
+      "keyword_source": "discovery",
+      "matched_keyword": "gardening gloves waterproof thorn proof",
+      "sources": [
+        "趋势发现",
+        "Temu热销",
+        "YouTube种草",
+        "Etsy趋势"
+      ],
+      "profit_margin": 0.224,
+      "net_profit": 1.49,
+      "cost_breakdown": {
+        "vat": 1.11,
+        "commission": 1.0,
+        "fba": 1.46,
+        "ads": 0.67,
+        "returns": 0.13,
+        "sourcing": 0.8,
+        "total_cost": 5.17
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 20,
+      "sd_label": "🌊 深蓝海",
+      "sd_info": {
+        "ratio": 8.9,
+        "demand": 86,
+        "supply": 15190,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 114,
+      "score_breakdown": {
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(garden)": 23,
+        "🟡 中等竞争": 5,
+        "⭐ 高评分": 5,
+        "❓ 品类存疑": -5,
+        "🌊 深蓝海": 20,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-22",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "multi_source",
+        "etsy_trending",
+        "temu_trending",
+        "keyword_search",
+        "youtube_review"
+      ]
+    },
+    {
+      "asin": "B0DXFRQXWX",
+      "name": "Sponsored Ad – KEPLIN Gardening Gloves for Men & Women – Premium Cowhide Leather, Thorn & Puncture Resistant, Breathable",
+      "price": 6.66,
+      "reviews": 142,
+      "rating": 4.5,
+      "rank": 7,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "142 reviews, 4.5★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0DXFRQXWX",
+      "image_url": "https://m.media-amazon.com/images/I/712niVxAwgL._AC_UL320_.jpg",
+      "keyword_source": "discovery",
+      "matched_keyword": "gardening gloves waterproof thorn proof",
+      "sources": [
+        "趋势发现",
+        "Temu热销",
+        "YouTube种草",
+        "Etsy趋势"
+      ],
+      "profit_margin": 0.224,
+      "net_profit": 1.49,
+      "cost_breakdown": {
+        "vat": 1.11,
+        "commission": 1.0,
+        "fba": 1.46,
+        "ads": 0.67,
+        "returns": 0.13,
+        "sourcing": 0.8,
+        "total_cost": 5.17
+      },
+      "off_season": false,
+      "verify_status": "verified",
+      "sd_score": 20,
+      "sd_label": "🌊 深蓝海",
+      "sd_info": {
+        "ratio": 8.9,
+        "demand": 86,
+        "supply": 15190,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 112,
+      "score_breakdown": {
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(garden)": 23,
+        "🟡 中等竞争": 5,
+        "⭐ 高评分": 5,
+        "❓ 品类存疑": -5,
+        "🌊 深蓝海": 20,
+        "📢 广告位": -10,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-22",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "multi_source",
+        "etsy_trending",
+        "temu_trending",
+        "keyword_search",
+        "youtube_review"
+      ]
+    },
+    {
+      "asin": "B00P11D5TQ",
+      "name": "Premier Housewares Silicone Mould Cake Cases for Baking Gingerbread Man Cutter Tool Cake Cases Silicone Moulds H x W x D",
+      "price": 10.82,
+      "reviews": 42,
+      "rating": 4.3,
+      "rank": 28,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "42 reviews, 4.3★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B00P11D5TQ",
+      "image_url": "https://m.media-amazon.com/images/I/71IR67ZPcGL._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "silicone mold",
+      "festival_event": "煎饼日/忏悔星期二",
+      "festival_icon": "🥞",
+      "festival_deadline": "2026-12-24",
+      "is_event": false,
+      "sources": [
+        "📅 煎饼日/忏悔星期二",
+        "Temu热销",
+        "YouTube种草",
+        "HotUKDeals热帖",
+        "TikTok趋势"
+      ],
+      "profit_margin": 0.354,
+      "net_profit": 3.83,
+      "cost_breakdown": {
+        "vat": 1.81,
+        "commission": 1.62,
+        "fba": 1.46,
+        "ads": 1.08,
+        "returns": 0.22,
+        "sourcing": 0.8,
+        "total_cost": 6.99
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 132,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(phone)": 23,
+        "🟢 低竞争": 10,
+        "💰 超高利润": 12,
+        "❓ 品类存疑": -5,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-22",
+      "is_multi": true,
+      "channel_tags": [
+        "tiktok_verified",
+        "multi_source",
+        "hotukdeals",
+        "temu_trending",
+        "keyword_search",
+        "youtube_review"
+      ]
+    },
+    {
+      "asin": "B0CF99WSKF",
+      "name": "Sponsored Ad – 2 Pcs Silicone Soap Moulds Set for Soap Making with Lace Pattern, 6 Cavity | Silicone Soap Mold Oval and ",
+      "price": 6.66,
+      "reviews": 67,
+      "rating": 4.4,
+      "rank": 56,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "67 reviews, 4.4★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0CF99WSKF",
+      "image_url": "https://m.media-amazon.com/images/I/71xAZjpYnwL._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "silicone mold",
+      "festival_event": "煎饼日/忏悔星期二",
+      "festival_icon": "🥞",
+      "festival_deadline": "2026-12-24",
+      "is_event": false,
+      "sources": [
+        "📅 煎饼日/忏悔星期二",
+        "Temu热销",
+        "TikTok趋势"
+      ],
+      "profit_margin": 0.224,
+      "net_profit": 1.49,
+      "cost_breakdown": {
+        "vat": 1.11,
+        "commission": 1.0,
+        "fba": 1.46,
+        "ads": 0.67,
+        "returns": 0.13,
+        "sourcing": 0.8,
+        "total_cost": 5.17
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "medium",
+      "signal_label": "🟠 中信号",
+      "external_sources": [
+        "TikTok",
+        "Temu"
+      ],
+      "internal_sources": [],
+      "score": 58,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🛒 Temu": 8,
+        "🟠 中信号": 10,
+        "📈 趋势(bathroom)": 8,
+        "🟡 中等竞争": 5,
+        "❓ 品类存疑": -5,
+        "📢 广告位": -10,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 2,
+      "is_new": true,
+      "first_seen": "2026-12-22",
+      "is_multi": true,
+      "channel_tags": [
+        "tiktok_verified",
+        "multi_source",
+        "keyword_search",
+        "temu_trending"
+      ]
+    },
+    {
+      "asin": "B0D47FZ2YC",
+      "name": "Tala Silicone Gingerbread Man Cake Mould, Makes 6 Single Cakes at Once, Gingerbread Themed Character, Perfect for Homema",
+      "price": 6.45,
+      "reviews": 18,
+      "rating": 4.3,
+      "rank": 21,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "18 reviews, 4.3★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0D47FZ2YC",
+      "image_url": "https://m.media-amazon.com/images/I/71+CBxkWqgL._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "silicone mold",
+      "festival_event": "煎饼日/忏悔星期二",
+      "festival_icon": "🥞",
+      "festival_deadline": "2026-12-24",
+      "is_event": false,
+      "sources": [
+        "📅 煎饼日/忏悔星期二"
+      ],
+      "profit_margin": 0.213,
+      "net_profit": 1.37,
+      "cost_breakdown": {
+        "vat": 1.08,
+        "commission": 0.97,
+        "fba": 1.46,
+        "ads": 0.65,
+        "returns": 0.13,
+        "sourcing": 0.8,
+        "total_cost": 5.08
+      },
+      "off_season": false,
+      "verify_status": "verified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 10,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🌊 蓝海": 15,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-22",
+      "channel_tags": [
+        "keyword_search"
+      ]
+    },
+    {
+      "asin": "B08WWY1491",
+      "name": "Kent & Stowe Comfort Gardening Gloves Flutter Bugs Green - Medium",
+      "price": 10.82,
+      "reviews": 66,
+      "rating": 4.3,
+      "rank": 23,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "66 reviews, 4.3★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B08WWY1491",
+      "image_url": "https://m.media-amazon.com/images/I/61qGxPGFEML._AC_UL320_.jpg",
+      "keyword_source": "discovery",
+      "matched_keyword": "gardening gloves waterproof thorn proof",
+      "sources": [
+        "趋势发现",
+        "Temu热销",
+        "YouTube种草",
+        "Etsy趋势"
+      ],
+      "profit_margin": 0.354,
+      "net_profit": 3.83,
+      "cost_breakdown": {
+        "vat": 1.81,
+        "commission": 1.62,
+        "fba": 1.46,
+        "ads": 1.08,
+        "returns": 0.22,
+        "sourcing": 0.8,
+        "total_cost": 6.99
+      },
+      "off_season": false,
+      "verify_status": "verified",
+      "sd_score": 20,
+      "sd_label": "🌊 深蓝海",
+      "sd_info": {
+        "ratio": 8.9,
+        "demand": 86,
+        "supply": 15190,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 129,
+      "score_breakdown": {
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(garden)": 23,
+        "🟡 中等竞争": 5,
+        "💰 超高利润": 12,
+        "❓ 品类存疑": -5,
+        "🌊 深蓝海": 20,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-22",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "multi_source",
+        "etsy_trending",
+        "temu_trending",
+        "keyword_search",
+        "youtube_review"
+      ]
+    },
+    {
+      "asin": "B01BDH53H8",
+      "name": "Draper Expert 82627 Heavy Duty Gardening Gloves, XL",
+      "price": 9.99,
+      "reviews": 27,
+      "rating": 4.2,
+      "rank": 14,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "27 reviews, 4.2★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B01BDH53H8",
+      "image_url": "https://m.media-amazon.com/images/I/71ZOBqNMOlL._AC_UL320_.jpg",
+      "keyword_source": "discovery",
+      "matched_keyword": "gardening gloves waterproof thorn proof",
+      "sources": [
+        "趋势发现",
+        "Temu热销",
+        "YouTube种草",
+        "Etsy趋势"
+      ],
+      "profit_margin": 0.337,
+      "net_profit": 3.36,
+      "cost_breakdown": {
+        "vat": 1.67,
+        "commission": 1.5,
+        "fba": 1.46,
+        "ads": 1.0,
+        "returns": 0.2,
+        "sourcing": 0.8,
+        "total_cost": 6.63
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 20,
+      "sd_label": "🌊 深蓝海",
+      "sd_info": {
+        "ratio": 8.9,
+        "demand": 86,
+        "supply": 15190,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 122,
+      "score_breakdown": {
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(garden)": 23,
+        "🟢 低竞争": 10,
+        "💰 高利润": 8,
+        "❓ 品类存疑": -5,
+        "🌊 深蓝海": 20,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-22",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "multi_source",
+        "etsy_trending",
+        "temu_trending",
+        "keyword_search",
+        "youtube_review"
+      ]
+    },
+    {
+      "asin": "B0DJT6DDNB",
+      "name": "Awleynz Christmas Tree Cake Pan, 3D Christmas Tree Silicone Mold, Non- Stick Baking Mold for Holiday Parties Soap Mousse",
+      "price": 10.82,
+      "reviews": 18,
+      "rating": 4.6,
+      "rank": 53,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "18 reviews, 4.6★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0DJT6DDNB",
+      "image_url": "https://m.media-amazon.com/images/I/51gGK0E0HXL._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "silicone mold",
+      "festival_event": "煎饼日/忏悔星期二",
+      "festival_icon": "🥞",
+      "festival_deadline": "2026-12-24",
+      "is_event": true,
+      "sources": [
+        "📅 煎饼日/忏悔星期二",
+        "TikTok趋势",
+        "Temu热销",
+        "HotUKDeals热帖",
+        "YouTube种草",
+        "Etsy趋势"
+      ],
+      "profit_margin": 0.354,
+      "net_profit": 3.83,
+      "cost_breakdown": {
+        "vat": 1.81,
+        "commission": 1.62,
+        "fba": 1.46,
+        "ads": 1.08,
+        "returns": 0.22,
+        "sourcing": 0.8,
+        "total_cost": 6.99
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 158,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(crafts)": 23,
+        "🌊 蓝海": 15,
+        "⭐ 高评分": 5,
+        "💰 超高利润": 12,
+        "❓ 品类存疑": -5,
+        "🌴 当季(winter)": 10,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-22",
+      "is_multi": true,
+      "channel_tags": [
+        "tiktok_verified",
+        "multi_source",
+        "event_product",
+        "etsy_trending",
+        "hotukdeals",
+        "temu_trending",
+        "keyword_search",
+        "youtube_review"
+      ]
+    },
+    {
+      "asin": "B0CLTXVB9W",
+      "name": "2Pcs Christmas Silicone Chocolate Moulds,Silicone Christmas Tree Snowman Shapes Cake Mould Chocolate Candy Pan Soap Moul",
+      "price": 6.99,
+      "reviews": 24,
+      "rating": 4.6,
+      "rank": 39,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "24 reviews, 4.6★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0CLTXVB9W",
+      "image_url": "https://m.media-amazon.com/images/I/71gqEwWkaAL._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "silicone mold",
+      "festival_event": "煎饼日/忏悔星期二",
+      "festival_icon": "🥞",
+      "festival_deadline": "2026-12-24",
+      "is_event": true,
+      "sources": [
+        "📅 煎饼日/忏悔星期二",
+        "TikTok趋势",
+        "Temu热销",
+        "HotUKDeals热帖",
+        "YouTube种草",
+        "Etsy趋势"
+      ],
+      "profit_margin": 0.24,
+      "net_profit": 1.68,
+      "cost_breakdown": {
+        "vat": 1.17,
+        "commission": 1.05,
+        "fba": 1.46,
+        "ads": 0.7,
+        "returns": 0.14,
+        "sourcing": 0.8,
+        "total_cost": 5.31
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 141,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(seasonal)": 23,
+        "🟢 低竞争": 10,
+        "⭐ 高评分": 5,
+        "❓ 品类存疑": -5,
+        "🌴 当季(winter)": 10,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-22",
+      "is_multi": true,
+      "channel_tags": [
+        "tiktok_verified",
+        "multi_source",
+        "event_product",
+        "etsy_trending",
+        "hotukdeals",
+        "temu_trending",
+        "keyword_search",
+        "youtube_review"
+      ]
+    },
+    {
+      "asin": "B0C6GWG1QR",
+      "name": "Sponsored Ad – 4-Hole Non-Stick Egg Frying Pan Mini Pancake Pan for Gas Hobs | Egg Pan Wooden Spatula and Oil Brush Incl",
+      "price": 12.91,
+      "reviews": 120,
+      "rating": 4.2,
+      "rank": 8,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "120 reviews, 4.2★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0C6GWG1QR",
+      "image_url": "https://m.media-amazon.com/images/I/61aqgeBwfQL._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "pancake pan",
+      "festival_event": "煎饼日/忏悔星期二",
+      "festival_icon": "🥞",
+      "festival_deadline": "2026-12-24",
+      "is_event": false,
+      "sources": [
+        "📅 煎饼日/忏悔星期二",
+        "TikTok趋势",
+        "Temu热销",
+        "HotUKDeals热帖",
+        "YouTube种草",
+        "Etsy趋势"
+      ],
+      "profit_margin": 0.388,
+      "net_profit": 5.01,
+      "cost_breakdown": {
+        "vat": 2.16,
+        "commission": 1.94,
+        "fba": 1.46,
+        "ads": 1.29,
+        "returns": 0.26,
+        "sourcing": 0.8,
+        "total_cost": 7.9
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 123,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(crafts)": 23,
+        "🟡 中等竞争": 5,
+        "💰 超高利润": 12,
+        "❓ 品类存疑": -5,
+        "📢 广告位": -10,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-22",
+      "is_multi": true,
+      "channel_tags": [
+        "tiktok_verified",
+        "multi_source",
+        "etsy_trending",
+        "hotukdeals",
+        "temu_trending",
+        "keyword_search",
+        "youtube_review"
+      ]
+    },
+    {
+      "asin": "B0HS7TGD5R",
+      "name": "Legami Set of 2 Lovely Friends Gel Pens Harry Potter, Voldemort and Nagini | 2 Non-Erasable Lovely Friends Gel Pens Harr",
+      "price": 6.66,
+      "reviews": 0,
+      "rating": 0,
+      "rank": 2,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 reviews",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0HS7TGD5R",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61f1-4AjmlL._AC_UL300_SR300,200_.jpg",
+      "sources": [
+        "HotUKDeals热帖",
+        "Temu热销",
+        "Etsy趋势"
+      ],
+      "profit_margin": 0.224,
+      "net_profit": 1.49,
+      "cost_breakdown": {
+        "vat": 1.11,
+        "commission": 1.0,
+        "fba": 1.46,
+        "ads": 0.67,
+        "returns": 0.13,
+        "sourcing": 0.8,
+        "total_cost": 5.17
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 20,
+      "sd_label": "🌊 深蓝海",
+      "sd_info": {
+        "ratio": 9.6,
+        "demand": 61,
+        "supply": 573,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "HotUKDeals",
+        "Temu",
+        "Etsy"
+      ],
+      "internal_sources": [
+        "新品榜"
+      ],
+      "score": 108,
+      "score_breakdown": {
+        "🆕 新品榜": 20,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "🔴 强信号": 20,
+        "📈 趋势(office)": 8,
+        "⏳ 待验证": -8,
+        "🌊 深蓝海": 20,
+        "⚠️ 未验证": -8
+      },
+      "stars": 5,
+      "is_new": false,
+      "first_seen": "2026-12-21",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "multi_source",
+        "etsy_trending",
+        "hotukdeals",
+        "temu_trending",
+        "new_releases"
+      ]
+    },
+    {
+      "asin": "B0H7MBQLSC",
+      "name": "iMaMa Weighted Blackout Sleep Mask, Cooling Eye Mask for Sleep & Travel | Cool-touch and soft plush reversible sides, sl",
+      "price": 8.32,
+      "reviews": 38,
+      "rating": 3.8,
+      "rank": 31,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "38 reviews, 3.8★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0H7MBQLSC",
+      "image_url": "https://m.media-amazon.com/images/I/71n0ELvqfLL._AC_UL320_.jpg",
+      "keyword_source": "discovery",
+      "matched_keyword": "blackout sleep eye mask travel",
+      "sources": [
+        "趋势发现",
+        "TikTok趋势",
+        "Temu热销",
+        "HotUKDeals热帖",
+        "YouTube种草",
+        "Etsy趋势"
+      ],
+      "profit_margin": 0.291,
+      "net_profit": 2.42,
+      "cost_breakdown": {
+        "vat": 1.39,
+        "commission": 1.25,
+        "fba": 1.46,
+        "ads": 0.83,
+        "returns": 0.17,
+        "sourcing": 0.8,
+        "total_cost": 5.9
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 107,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🟢 低竞争": 10,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-22",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "tiktok_verified",
+        "multi_source",
+        "etsy_trending",
+        "hotukdeals",
+        "temu_trending",
+        "keyword_search",
+        "youtube_review"
+      ]
+    },
+    {
+      "asin": "B0H6J2JVV2",
+      "name": "3D Blackout Sleep Mask, Soft Memory Foam Eye Mask, Adjustable Strap, Black | no-Pressure Contoured Cups, Blindfold, Home",
+      "price": 6.24,
+      "reviews": 11,
+      "rating": 4.9,
+      "rank": 37,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "11 reviews, 4.9★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0H6J2JVV2",
+      "image_url": "https://m.media-amazon.com/images/I/71p0PxiRFxL._AC_UL320_.jpg",
+      "keyword_source": "discovery",
+      "matched_keyword": "blackout sleep eye mask travel",
+      "sources": [
+        "趋势发现"
+      ],
+      "profit_margin": 0.201,
+      "net_profit": 1.25,
+      "cost_breakdown": {
+        "vat": 1.04,
+        "commission": 0.94,
+        "fba": 1.46,
+        "ads": 0.62,
+        "returns": 0.12,
+        "sourcing": 0.8,
+        "total_cost": 4.99
+      },
+      "off_season": false,
+      "verify_status": "verified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 15,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🌊 蓝海": 15,
+        "⭐ 高评分": 5,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-22",
+      "is_event": false,
+      "channel_tags": [
+        "keyword_search"
+      ]
+    },
+    {
+      "asin": "B0DJ12WNBS",
+      "name": "Sass & Belle Pastel Ombre Measuring Cups in Pink & Green – Perfect Measuring Spoons for Baking, Colourful Nesting Kitche",
+      "price": 12.99,
+      "reviews": 11,
+      "rating": 4.6,
+      "rank": 31,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "11 reviews, 4.6★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0DJ12WNBS",
+      "image_url": "https://m.media-amazon.com/images/I/31eLMBwRPIL._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "measuring cups",
+      "festival_event": "煎饼日/忏悔星期二",
+      "festival_icon": "🥞",
+      "festival_deadline": "2026-12-24",
+      "is_event": false,
+      "sources": [
+        "📅 煎饼日/忏悔星期二"
+      ],
+      "profit_margin": 0.389,
+      "net_profit": 5.05,
+      "cost_breakdown": {
+        "vat": 2.17,
+        "commission": 1.95,
+        "fba": 1.46,
+        "ads": 1.3,
+        "returns": 0.26,
+        "sourcing": 0.8,
+        "total_cost": 7.94
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 19,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🌊 蓝海": 15,
+        "⭐ 高评分": 5,
+        "💰 超高利润": 12,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-22",
+      "channel_tags": [
+        "keyword_search"
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "keyword": "kitchen",
+      "category": "kitchen",
+      "heat": 100,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "gadget",
+        "spice",
+        "kitchen",
+        "cooking",
+        "utensil"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "gadget",
+        "spice rack",
+        "spice jar set",
+        "spice organizer",
+        "kitchen",
+        "cooking",
+        "utensil",
+        "organiser"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=gadget",
+      "url_google": "https://trends.google.com/trends/explore?q=gadget&geo=GB"
+    },
+    {
+      "keyword": "crafts",
+      "category": "crafts",
+      "heat": 94,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "art",
+        "craft",
+        "brush"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "art supplies",
+        "paint set",
+        "drawing kit",
+        "craft knife",
+        "craft supplies",
+        "DIY craft kit",
+        "brush"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 94,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=art+supplies",
+      "url_google": "https://trends.google.com/trends/explore?q=art+supplies&geo=GB"
+    },
+    {
+      "keyword": "phone",
+      "category": "phone",
+      "heat": 100,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "holder",
+        "case",
+        "phone",
+        "cable",
+        "stand"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "holder",
+        "case",
+        "phone case",
+        "phone holder",
+        "phone stand",
+        "charging cable",
+        "USB cable",
+        "phone cable"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=holder",
+      "url_google": "https://trends.google.com/trends/explore?q=holder&geo=GB"
+    },
+    {
+      "keyword": "seasonal",
+      "category": "seasonal",
+      "heat": 86,
+      "score": 73,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "christmas",
+        "easter",
+        "gift",
+        "halloween"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "christmas decoration",
+        "christmas gift",
+        "christmas stocking",
+        "easter egg",
+        "easter decoration",
+        "gift ideas",
+        "gift set",
+        "gift box"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 86,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=christmas+decoration",
+      "url_google": "https://trends.google.com/trends/explore?q=christmas+decoration&geo=GB"
+    },
+    {
+      "keyword": "eco",
+      "category": "eco",
+      "heat": 76,
+      "score": 70,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "reusable",
+        "sustainable",
+        "eco",
+        "bamboo"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "reusable food wrap",
+        "reusable straws",
+        "reusable bags",
+        "sustainable products",
+        "eco friendly",
+        "eco products",
+        "reusable bag",
+        "bamboo products"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 76,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=reusable+food+wrap",
+      "url_google": "https://trends.google.com/trends/explore?q=reusable+food+wrap&geo=GB"
+    },
+    {
+      "keyword": "car",
+      "category": "car",
+      "heat": 58,
+      "score": 64,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "car",
+        "organiser"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "car accessories",
+        "car organizer",
+        "car phone holder",
+        "organiser"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 58,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=car+accessories",
+      "url_google": "https://trends.google.com/trends/explore?q=car+accessories&geo=GB"
+    },
+    {
+      "keyword": "beauty",
+      "category": "beauty",
+      "heat": 58,
+      "score": 64,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "skincare",
+        "hair",
+        "brush",
+        "makeup",
+        "organiser"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 6,
+      "suggestions": [
+        "face roller",
+        "gua sha",
+        "face mask",
+        "hair clip",
+        "hair accessories",
+        "hair band",
+        "hair tie",
+        "brush"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 58,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=face+roller",
+      "url_google": "https://trends.google.com/trends/explore?q=face+roller&geo=GB"
+    },
+    {
+      "keyword": "storage",
+      "category": "storage",
+      "heat": 58,
+      "score": 64,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "box",
+        "basket",
+        "storage",
+        "container",
+        "organiser"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 6,
+      "suggestions": [
+        "basket",
+        "food storage",
+        "kitchen storage",
+        "container set",
+        "container",
+        "organiser"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 58,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=basket",
+      "url_google": "https://trends.google.com/trends/explore?q=basket&geo=GB"
+    },
+    {
+      "keyword": "home decor",
+      "category": "home decor",
+      "heat": 54,
+      "score": 63,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "frame",
+        "clock",
+        "decor",
+        "wall art",
+        "candle"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 5,
+      "suggestions": [
+        "photo frame",
+        "picture frame",
+        "wall frame",
+        "wall clock",
+        "desk clock",
+        "digital clock",
+        "home decor",
+        "room decor"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 54,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=photo+frame",
+      "url_google": "https://trends.google.com/trends/explore?q=photo+frame&geo=GB"
+    },
+    {
+      "keyword": "bathroom",
+      "category": "bathroom",
+      "heat": 44,
+      "score": 59,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "bathroom",
+        "soap",
+        "bath",
+        "toilet"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 4,
+      "suggestions": [
+        "bathroom",
+        "soap dispenser",
+        "soap dish",
+        "soap holder",
+        "bath mat",
+        "bath caddy",
+        "bath pillow",
+        "toilet"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 44,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=bathroom",
+      "url_google": "https://trends.google.com/trends/explore?q=bathroom&geo=GB"
+    },
+    {
+      "keyword": "lighting",
+      "category": "lighting",
+      "heat": 100,
+      "score": 55,
+      "gap_level": "weak",
+      "amazon_count": 5,
+      "amazon_reviews": 15224,
+      "evidence": [
+        "fairy",
+        "strip",
+        "light",
+        "led"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 6,
+      "suggestions": [
+        "fairy lights",
+        "fairy light curtain",
+        "LED strip",
+        "LED strip light",
+        "RGB strip",
+        "LED light",
+        "string lights",
+        "LED bulb"
+      ],
+      "sd_info": {
+        "ratio": 10.4,
+        "demand": 100,
+        "supply": 15224,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=fairy+lights",
+      "url_google": "https://trends.google.com/trends/explore?q=fairy+lights&geo=GB"
+    },
+    {
+      "keyword": "cleaning",
+      "category": "cleaning",
+      "heat": 47,
+      "score": 30,
+      "gap_level": "weak",
+      "amazon_count": 7,
+      "amazon_reviews": 166109,
+      "evidence": [
+        "cleaning",
+        "cleaner",
+        "brush"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 5,
+      "suggestions": [
+        "cleaning",
+        "cleaner",
+        "brush"
+      ],
+      "sd_info": {
+        "ratio": 3.9,
+        "demand": 47,
+        "supply": 166109,
+        "label": "💧 浅蓝海",
+        "level": "light_blue"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=cleaning",
+      "url_google": "https://trends.google.com/trends/explore?q=cleaning&geo=GB"
+    }
+  ],
+  "trend_summary": {
+    "top_categories": [
+      [
+        "kitchen",
+        100
+      ],
+      [
+        "lighting",
+        100
+      ],
+      [
+        "phone",
+        100
+      ],
+      [
+        "crafts",
+        94
+      ],
+      [
+        "pets",
+        86
+      ],
+      [
+        "seasonal",
+        86
+      ]
+    ],
+    "cross_validated": [
+      "kitchen",
+      "car",
+      "lighting",
+      "pets",
+      "crafts",
+      "phone",
+      "beauty",
+      "kitchen_gadgets",
+      "eco",
+      "seasonal",
+      "storage",
+      "bathroom",
+      "cleaning",
+      "travel",
+      "office",
+      "baby",
+      "garden",
+      "home decor",
+      "bedding",
+      "sports"
+    ],
+    "demand_keywords": [
+      "amazon discount code",
+      "any under",
+      "best purchases that made your",
+      "browse electronics",
+      "cloud socks",
+      "electric milk frother",
+      "enchanting bows",
+      "from reclaimed wood shelves",
+      "gnomes find a home",
+      "grasses go wild"
+    ],
+    "season": "winter",
+    "sources_scanned": [
+      "tiktok",
+      "hotukdeals",
+      "temu",
+      "etsy",
+      "youtube",
+      "google_trends",
+      "reddit",
+      "market_intel"
+    ]
+  }
+}
