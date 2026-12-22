@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-22",
+  "updated_at": "2026-12-22T08:40:00+08:00",
+  "scan_date": "2026-12-22",
+  "scan_time": "08:36",
+  "summary": "本期5个机会，全部通过关键词量化验证（PASS 5/5，ABA口径）。数据源：类目需求库（优先）、Amazon UK BSR/Hot New Releases、eBay UK交叉验证、TikTok Shop动销、1688货源验证。14天去重已核对（12-08至12-22已推：水晶阳光捕手/成人围兜/眼罩/粘虫板/园艺手套/情人节挂件/车载除湿袋/卡牌游戏/狗项圈/冰刮器/急救包/地漏挡条/干花/微波热敷袋/烛芯剪/猫漏食器/气球拱门/拳击反应球/缎带/助力带/宠物旅行碗/手账本/渔竿套，本期5项均无重复，耳塞上次推荐为11-09已出14天窗口）。",
+  "trend_forecast": "① 第4-5周（1月13日-26日）新年健康决心窗口：圣诞假期结束、回归工位与新年计划重启，'改善睡眠/缓解颈肩'类需求每年1月集中冲高，驱动品类为睡眠硅胶耳塞与颈拉吊带——两方向本周均连续2天在榜（耳塞多条进BSR前16、颈拉吊带牵引设备BSR#8），耳塞'ear plugs for sleep'月搜22,033/购买率8.51%、'neck stretcher'月搜3,451。现在下单空运10-15天约1月上旬入仓正好接住流量。最晚空运下单死线：第4周=12/23（最紧迫，今日/明日下单）；第5周=12/30。② 第6周（1月27日-2月2日）新年办公与家庭整理窗口：1月底英国家庭'年度整理/文件归档'高峰，A4冷裱膜等免机器塑封耗材需求上行——'laminating pouches a4'月搜39,247、购买率32.26%（极高复购型耗材），类目库'sticky back plastic'环比+0.73为办公类最强上升词。空运10-15天，最晚下单死线1/6。③ 第7-8周（2月3日-16日）情人节+派对窗口：情人节（2月14日）驱动礼品向轻小件与派对装饰——夜光棒派对装（儿童生日/情人节派对场景，购买率9.70%）、水杯配件（Owala替换盖，成对换新/送礼场景，月搜19.7万）。情人节需求高峰集中在2/3-13：第7周死线1/13，第8周死线1/20。④ 备注：英国2月中下旬早春园艺开始预热（详见类目库Garden趋势），若本期品类动销良好，2/10-16窗口可补春季园艺轻小件，死线1/20；1月中旬以前的窗口已过采购线不再写入，避免误导。空运时效口径统一10-15天。",
+  "insights": [
+    {
+      "keyword": "silicone ear plugs for sleep",
+      "keyword_cn": "硅胶睡眠耳塞（多对装+收纳盒）",
+      "amazon_keyword": "soft silicone ear plugs for sleep",
+      "search_1688": "硅胶泥耳塞 睡眠隔音 跨境 12粒",
+      "demand_signals": [
+        "ABA验证：'ear plugs for sleep' 月搜索22,033、均价£9.99、Top3点击集中度仅25%（竞争分散）、购买率8.51%（keyword_validate PASS，12-22）",
+        "Amazon UK耳塞BSR榜：#1 Loop Quiet 2（36,343评）£19.95锚定高端，#5-7平价硅胶多对装£4.88-6.97均有2,700-18,562评，中价位段动销活跃（Amazon UK Best Sellers，12-22）",
+        "BBC Good Food 2026-12-07发布《Best earplugs for sleeping UK 2026》专家评测专题，冬季睡眠耳塞进入媒体关注期（BBC Good Food）",
+        "eBay UK交叉验证：QuietNight硅胶耳塞£5.90（4.7★/107评）、EarHub 553件已售、lupo-store同款1,830件已售——双平台真实需求（eBay UK，12-22）",
+        "榜单连续上榜：45dB硅胶可洗睡眠耳塞连续2天进Hot New Releases（trend_digest streak=2，12-21/22）"
+      ],
+      "trend_score": 82,
+      "trend_direction": "上升（冬季打鼾季+新年'睡个好觉'决心驱动）",
+      "reason": "Loop把品类价格锚到£19.95，£4.99-7.99平价多对装是明确平替空档；购买率8.51%说明搜索即购买；1月新年决心是全年睡眠品类最强流量窗口，空运10-15天正好赶上。",
+      "action": "027测品启动店；定价£6.99（6-8对装+收纳盒+多尺寸可塑形）；1688搜'硅胶泥耳塞 睡眠隔音 跨境'（¥0.57-3.71/粒区间已验证）；首批15-20件，12/30前空运下单，1月上旬入仓接新年决心流量（窗口死线12/23-12/30）。",
+      "competition": "Top3集中度25%低，但中价位段拥挤：无名4对装£4.88（18,562评）、Deep Sleeps £11.99（6,804评）、HOYIO £5.99（2,700评）；Loop（36,343评）占高端心智。差异化路径=8对装+硬收纳盒+4尺寸，避免与£4.88白牌正面价格战。",
+      "signal_scores": {
+        "trend": 82,
+        "gap": 72,
+        "profit": 85,
+        "final": 80,
+        "recommendation": "strong_buy",
+        "profit_window": "2027-01至03（新年决心+冬末打鼾季）"
+      }
+    },
+    {
+      "keyword": "owala water bottle replacement lid",
+      "keyword_cn": "Owala水杯替换盖（Freesip兼容款）",
+      "amazon_keyword": "replacement lid for owala freesip water bottle",
+      "search_1688": "Owala FreeSip 替换盖 硅胶塞 义乌购",
+      "demand_signals": [
+        "ABA验证：'owala water bottle' 月搜索196,888、环比+0.2%，仍处高位平台期（keyword_validate PASS，12-22；类目库Sports Top词收录）",
+        "Amazon UK细分竞争低：NTIERA替换盖1,280评、BSR Preserving Lids #11、类目库口径月销约304件；其余玩家仅20-129评——头部缺口明显（Amazon UK+类目库，12-22）",
+        "差评痛点：NTIERA 4.2★集中抱怨'按钮一个月内断裂、吸管不兼容'——加固按钮+吸管兼容=明确差异化（Amazon UK客户评论）",
+        "价格锚点：Owala官网原装替换盖£7.49且从美国发货，第三方£6.90-15.04存在价格与时效双空档（Owala官网/Amazon UK）",
+        "1688货源已验证：义乌购Owala FreeSip替换硅胶塞¥1.20-1.30、库存4万+件、跨境专供（1688/义乌购，更新2026-07）"
+      ],
+      "trend_score": 80,
+      "trend_direction": "高位持平微升（爆款水杯存量设备的配件复购需求）",
+      "reason": "Owala本体销量持续堆积（Home&Kitchen BS榜45,176评），杯盖是消耗/丢失件，配件复购逻辑强；类目月搜19.7万但替换盖细分仅一家头部玩家，是典型的'大流量×低竞争配件'结构。",
+      "action": "007测品增长店；定价£7.99；1688搜'Owala FreeSip 替换盖'（义乌购¥1.20-1.30已验证，500件起购）；首批20件，12/30前空运下单；listing必须用'Compatible with'合规写法，主打加固按钮+原装吸管兼容（窗口死线12/30）。",
+      "competition": "玩家少：NTIERA 1,280评一家独大（4.2★，质量差评集中），Azpava 129评、TYHBRV/RUIQI均<130评；兼容精度与耐用度是门槛。风险提示：非原厂配件需规避商标侵权词滥用。",
+      "signal_scores": {
+        "trend": 80,
+        "gap": 85,
+        "profit": 92,
+        "final": 86,
+        "recommendation": "strong_buy",
+        "profit_window": "2027-01至03（配件复购无强季节性）"
+      }
+    },
+    {
+      "keyword": "glow sticks party pack",
+      "keyword_cn": "夜光棒派对套装（205件带连接件）",
+      "amazon_keyword": "glow sticks party pack with connectors",
+      "search_1688": "夜光棒 205件套装 连接件 跨境",
+      "demand_signals": [
+        "ABA验证：'glow sticks' 月搜索50,399、购买率9.70%（全类目罕见的极高购买意图）、Top3集中度37%（keyword_validate PASS，12-22）",
+        "类目库Party：glow sticks近3月环比+0.44持续上升，Top3卖家集中度0.2155为新卖家友好的低集中类目（类目库）",
+        "Amazon UK：Ammy 205件套£7.99（11,380评4.5★）居Kids' Party Favours #4；应急/露营定位的Glow Fever 10件装£7.99同在榜——派对+应急双场景（Amazon UK，12-22）",
+        "eBay UK与派对类目全年动销：情人节派对/儿童生日派对/露营应急多场景，1-2月生日季接棒跨年需求（eBay UK+类目库）"
+      ],
+      "trend_score": 74,
+      "trend_direction": "上升（类目环比+0.44；跨年峰值已过，生日季/情人节派对接棒）",
+      "reason": "购买率9.7%说明进店即买，属典型转化型标品；跨年峰值赶不上（空运10-15天），但1-2月儿童生日季+2月情人节派对窗口仍在，且应急场景全年动销。",
+      "action": "007测品增长店；定价£7.99（205件套带124+连接件）；1688搜'夜光棒 205件套装'（成本¥4-7/套为估算，下单前实价确认）；首批15件，1/6前空运下单赶情人节派对窗口（第7周死线1/13）；差异化点=EN71认证+12小时亮度话术。",
+      "competition": "头部Ammy 11.4K评壁垒高但Top3集中度仅37%，中腰部白牌（DELEE 1.9K评、Loiina 1.1K评） £5.99-7.59均在动销；纯拼价格难赢，需认证+规格（件数/连接件）差异化。",
+      "signal_scores": {
+        "trend": 74,
+        "gap": 58,
+        "profit": 78,
+        "final": 70,
+        "recommendation": "buy",
+        "profit_window": "2027-02生日季+情人节派对"
+      }
+    },
+    {
+      "keyword": "over door neck stretcher sling",
+      "keyword_cn": "过门颈椎拉伸吊带",
+      "amazon_keyword": "over door neck stretcher cervical traction device",
+      "search_1688": "过门颈椎牵引 吊带 门挂 批发",
+      "demand_signals": [
+        "ABA验证：'neck stretcher' 月搜索3,451、'neck traction device' 1,172、'cervical traction' 1,122，三词均PASS且Top3集中度仅24-30%（keyword_validate，12-22）",
+        "榜单连续上榜：Over-Door Neck Stretching Sling（£15.99）连续2天进Amazon UK牵引设备BSR #8（trend_digest streak=2，12-21/22）",
+        "TikTok Shop美国站同类品30天售629件、日销约6件、单条视频播放7.2k——社交电商已验证动销（HashIQ，11-30更新）",
+        "差评痛点：comness（2,311评3.6★）/Fanwer（918评3.7★）集中抱怨'使用中滑脱、支架不稳、安装难'——加厚衬垫+防滑门钩+图文说明书为差异化（Amazon UK评论+2026-12评测站）"
+      ],
+      "trend_score": 76,
+      "trend_direction": "上升（新年健康决心+久坐办公颈肩痛人群扩大）",
+      "reason": "品类评分普遍3.6-3.7★说明'需求真实但现有产品差'，质量即机会；1月新年决心+回归工位是该类目年度最强窗口，空运10-15天可赶上。",
+      "action": "027测品启动店；定价£12.99（低于BSR#8的£15.99）；1688搜'过门颈椎牵引 吊带'（成本¥8-12为估算，下单前实价确认）；首批15件，12/30前空运下单；差异化=加厚下颌衬垫+防刮门钩+图解说明书（窗口死线12/23-12/30）。",
+      "competition": "头部DMI 6,344评（US）、comness 2,311评、Fanwer 918评，但ABA Top3集中度仅30%且普遍低分；UK站£9.99新品位仅1评——质量口碑空档真实存在。注意：属Health器械类，listing避免疗效宣称。",
+      "signal_scores": {
+        "trend": 76,
+        "gap": 66,
+        "profit": 88,
+        "final": 77,
+        "recommendation": "buy",
+        "profit_window": "2027-01（新年决心）至02"
+      }
+    },
+    {
+      "keyword": "self adhesive laminating sheets a4",
+      "keyword_cn": "A4自粘冷裱膜（免塑封机20张装）",
+      "amazon_keyword": "a4 self adhesive laminating pouches no machine",
+      "search_1688": "A4自粘冷裱膜 20张 跨境",
+      "demand_signals": [
+        "ABA验证：'laminating pouches a4' 月搜索39,247、购买率32.26%（极高复购型耗材）、均价£9.99（keyword_validate PASS，12-22）",
+        "类目库Office：'sticky back plastic' 月搜索13,889、环比+0.73，为办公类目唯一大幅上升词（类目库）",
+        "Amazon UK头部'自粘冷裱膜A4 20张'月销1,157件，'免机器塑封'卖点已被市场验证（类目库Top ASIN B0GGP5GCQD）",
+        "季节驱动：1月英国家庭'年度整理/文件归档'高峰，办公耗材需求上行（Amazon UK Office类目趋势）"
+      ],
+      "trend_score": 78,
+      "trend_direction": "上升（+0.73环比；1月整理季+2月开学季）",
+      "reason": "月搜3.9万+购买率32%是罕见的'高搜索×高转化'耗材品类；免塑封机是租房人群与家庭办公的明确差异化，1688货源极便宜（¥0.33/张已验证）。扣分项：类目头部集中。",
+      "action": "watch（不急于下单）；若确认入手：027测品启动店，定价£9.99（20张+对齐卡），1688搜'A4自粘冷裱膜'（¥0.33/张已验证，已售1万+）；首批20套，1/6前空运下单赶整理季窗口（死线1/6）。",
+      "competition": "诚实标注：Office类Top3卖家集中度0.87极高，Amazon Basics在售、头部月销1,157件；新链接排名难度大，需靠张数（20-40张）+附赠对齐工具差异化，故降级为watch。",
+      "signal_scores": {
+        "trend": 78,
+        "gap": 52,
+        "profit": 80,
+        "final": 70,
+        "recommendation": "watch",
+        "profit_window": "2027-01整理季至02开学季"
+      }
+    }
+  ]
+}
