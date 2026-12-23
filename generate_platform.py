@@ -288,7 +288,7 @@ def generate_platform_html(radar_all=None, discovery_all=None, output_path=None)
         for ins in insights:
             kw = ins.get('search_1688') or ins.get('keyword_cn') or ins.get('keyword') or ''
             if kw:
-                gbk_kw = urllib.parse.quote(kw, encoding='gbk', safe='')
+                gbk_kw = urllib.parse.quote(kw, encoding='gbk', safe='', errors='replace')
                 ins['search_1688_url'] = f'https://s.1688.com/selloffer/offer_search.htm?keywords={gbk_kw}'
             else:
                 ins['search_1688_url'] = ''
@@ -357,7 +357,7 @@ def generate_platform_html(radar_all=None, discovery_all=None, output_path=None)
                            "sourcing": p.get("sourcing",""), "matchScore": p.get("matchScore",0),
                            "aliUrl": "https://s.1688.com/selloffer/offer_search.htm?keywords=" + urllib.parse.quote(
                                (p.get("sourcing","").split("1688:")[1].strip() if "1688:" in p.get("sourcing","") else p.get("sku","")),
-                               encoding='gbk', safe='')}
+                               encoding='gbk', safe='', errors='replace')}
                           for p in f.get("products",[])]}
             for f in festivals
         ]
