@@ -1,0 +1,766 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T08:50:02",
+ "keywords": [
+  "neck traction device",
+  "neck stretcher",
+  "cervical traction"
+ ],
+ "results": [
+  {
+   "keyword": "neck traction device",
+   "source": "aba",
+   "searches": 1172,
+   "impressions": 27470,
+   "clicks": 481,
+   "purchases": 42,
+   "purchaseRate": 0.03620000183582306,
+   "avgPrice": 15.99,
+   "searchRank": 167283,
+   "searchRankGrowthRate": -0.0678,
+   "top3Asins": [
+    "B07BDJTKF4",
+    "B0GFYM9YNL",
+    "B0G6BBJB2Q"
+   ],
+   "top3ClickShare": [
+    0.1351,
+    0.1006,
+    0.0603
+   ],
+   "verdict": "PASS",
+   "note": "月搜索1172，均价£15.99，Top3点击集中度30%，购买率3.62%，排名环比-0.1%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "neck traction device",
+    "marketplace": "UK",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [
+      {
+       "date": "2025-11-01",
+       "value": 193606
+      },
+      {
+       "date": "2025-12-01",
+       "value": 188643
+      },
+      {
+       "date": "2026-01-01",
+       "value": 140383
+      },
+      {
+       "date": "2026-02-01",
+       "value": 143587
+      },
+      {
+       "date": "2026-03-01",
+       "value": 147600
+      },
+      {
+       "date": "2026-04-01",
+       "value": 156397
+      },
+      {
+       "date": "2026-05-01",
+       "value": 174829
+      },
+      {
+       "date": "2026-06-01",
+       "value": 165463
+      },
+      {
+       "date": "2026-07-01",
+       "value": 177515
+      },
+      {
+       "date": "2026-08-01",
+       "value": 167072
+      },
+      {
+       "date": "2026-09-01",
+       "value": 118170
+      },
+      {
+       "date": "2026-10-01",
+       "value": 156667
+      },
+      {
+       "date": "2026-11-01",
+       "value": 167283
+      }
+     ],
+     "abaSearchVolume": [
+      {
+       "date": "2025-11-01",
+       "value": 882
+      },
+      {
+       "date": "2025-12-01",
+       "value": 912
+      },
+      {
+       "date": "2026-01-01",
+       "value": 1295
+      },
+      {
+       "date": "2026-02-01",
+       "value": 1362
+      },
+      {
+       "date": "2026-03-01",
+       "value": 1307
+      },
+      {
+       "date": "2026-04-01",
+       "value": 1250
+      },
+      {
+       "date": "2026-05-01",
+       "value": 995
+      },
+      {
+       "date": "2026-06-01",
+       "value": 1121
+      },
+      {
+       "date": "2026-07-01",
+       "value": 978
+      },
+      {
+       "date": "2026-08-01",
+       "value": 1068
+      },
+      {
+       "date": "2026-09-01",
+       "value": 1613
+      },
+      {
+       "date": "2026-10-01",
+       "value": 1165
+      },
+      {
+       "date": "2026-11-01",
+       "value": 1172
+      }
+     ],
+     "top3ClickShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.3288
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.28950000000000004
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.2954
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.32
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.31370000000000003
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.27080000000000004
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.3283
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.2535
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.26339999999999997
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.22560000000000002
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.23959999999999998
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.2836
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.296
+      }
+     ],
+     "top3ConversionShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.2923
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.33840000000000003
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.1385
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.26239999999999997
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.1492
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.2353
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.26789999999999997
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.2581
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.3019
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.0926
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.1875
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.1785
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.1864
+      }
+     ]
+    }
+   }
+  },
+  {
+   "keyword": "neck stretcher",
+   "source": "aba",
+   "searches": 3451,
+   "impressions": 82617,
+   "clicks": 1530,
+   "purchases": 143,
+   "purchaseRate": 0.041600000113248825,
+   "avgPrice": 16.49,
+   "searchRank": 46409,
+   "searchRankGrowthRate": -0.1148,
+   "top3Asins": [
+    "B0C141Q82D",
+    "B0C5HY6SBK",
+    "B07BDG8YCD"
+   ],
+   "top3ClickShare": [
+    0.1178,
+    0.1119,
+    0.0746
+   ],
+   "verdict": "PASS",
+   "note": "月搜索3451，均价£16.49，Top3点击集中度30%，购买率4.16%，排名环比-0.1%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "neck stretcher",
+    "marketplace": "UK",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [
+      {
+       "date": "2025-11-01",
+       "value": 46448
+      },
+      {
+       "date": "2025-12-01",
+       "value": 33148
+      },
+      {
+       "date": "2026-01-01",
+       "value": 26984
+      },
+      {
+       "date": "2026-02-01",
+       "value": 34537
+      },
+      {
+       "date": "2026-03-01",
+       "value": 34860
+      },
+      {
+       "date": "2026-04-01",
+       "value": 33527
+      },
+      {
+       "date": "2026-05-01",
+       "value": 41380
+      },
+      {
+       "date": "2026-06-01",
+       "value": 37742
+      },
+      {
+       "date": "2026-07-01",
+       "value": 29321
+      },
+      {
+       "date": "2026-08-01",
+       "value": 26422
+      },
+      {
+       "date": "2026-09-01",
+       "value": 26226
+      },
+      {
+       "date": "2026-10-01",
+       "value": 41630
+      },
+      {
+       "date": "2026-11-01",
+       "value": 46409
+      }
+     ],
+     "abaSearchVolume": [
+      {
+       "date": "2025-11-01",
+       "value": 3336
+      },
+      {
+       "date": "2025-12-01",
+       "value": 4819
+      },
+      {
+       "date": "2026-01-01",
+       "value": 5800
+      },
+      {
+       "date": "2026-02-01",
+       "value": 4630
+      },
+      {
+       "date": "2026-03-01",
+       "value": 4495
+      },
+      {
+       "date": "2026-04-01",
+       "value": 4632
+      },
+      {
+       "date": "2026-05-01",
+       "value": 3767
+      },
+      {
+       "date": "2026-06-01",
+       "value": 4192
+      },
+      {
+       "date": "2026-07-01",
+       "value": 5296
+      },
+      {
+       "date": "2026-08-01",
+       "value": 5808
+      },
+      {
+       "date": "2026-09-01",
+       "value": 5853
+      },
+      {
+       "date": "2026-10-01",
+       "value": 3892
+      },
+      {
+       "date": "2026-11-01",
+       "value": 3451
+      }
+     ],
+     "top3ClickShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.3382
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.3749
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.359
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.4769
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.4144
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.40909999999999996
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.4262
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.4024
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.45420000000000005
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.4515
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.4181
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.3574
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.3043
+      }
+     ],
+     "top3ConversionShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.26990000000000003
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.29159999999999997
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.34099999999999997
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.4616
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.3046
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.36939999999999995
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.4138
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.35760000000000003
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.43179999999999996
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.5142
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.4396
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.329
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.259
+      }
+     ]
+    }
+   }
+  },
+  {
+   "keyword": "cervical traction",
+   "source": "aba",
+   "searches": 1122,
+   "impressions": 33510,
+   "clicks": 453,
+   "purchases": 46,
+   "purchaseRate": 0.04100000113248825,
+   "avgPrice": null,
+   "searchRank": 173207,
+   "searchRankGrowthRate": -0.1705,
+   "top3Asins": [
+    "B07BDG8YCD",
+    "B0C5HY6SBK",
+    "B07BDJTKF4"
+   ],
+   "top3ClickShare": [
+    0.0982,
+    0.0804,
+    0.0655
+   ],
+   "verdict": "PASS",
+   "note": "月搜索1122，Top3点击集中度24%，购买率4.10%，排名环比-0.2%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "cervical traction",
+    "marketplace": "UK",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [
+      {
+       "date": "2025-11-01",
+       "value": 0
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0
+      }
+     ],
+     "abaSearchVolume": [
+      {
+       "date": "2025-11-01",
+       "value": 0
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0
+      }
+     ],
+     "top3ClickShare": [
+      {
+       "date": "2025-11-01",
+       "value": null
+      },
+      {
+       "date": "2025-12-01",
+       "value": null
+      },
+      {
+       "date": "2026-01-01",
+       "value": null
+      },
+      {
+       "date": "2026-02-01",
+       "value": null
+      },
+      {
+       "date": "2026-03-01",
+       "value": null
+      },
+      {
+       "date": "2026-04-01",
+       "value": null
+      },
+      {
+       "date": "2026-05-01",
+       "value": null
+      },
+      {
+       "date": "2026-06-01",
+       "value": null
+      },
+      {
+       "date": "2026-07-01",
+       "value": null
+      },
+      {
+       "date": "2026-08-01",
+       "value": null
+      },
+      {
+       "date": "2026-09-01",
+       "value": null
+      },
+      {
+       "date": "2026-10-01",
+       "value": null
+      }
+     ],
+     "top3ConversionShare": [
+      {
+       "date": "2025-11-01",
+       "value": null
+      },
+      {
+       "date": "2025-12-01",
+       "value": null
+      },
+      {
+       "date": "2026-01-01",
+       "value": null
+      },
+      {
+       "date": "2026-02-01",
+       "value": null
+      },
+      {
+       "date": "2026-03-01",
+       "value": null
+      },
+      {
+       "date": "2026-04-01",
+       "value": null
+      },
+      {
+       "date": "2026-05-01",
+       "value": null
+      },
+      {
+       "date": "2026-06-01",
+       "value": null
+      },
+      {
+       "date": "2026-07-01",
+       "value": null
+      },
+      {
+       "date": "2026-08-01",
+       "value": null
+      },
+      {
+       "date": "2026-09-01",
+       "value": null
+      },
+      {
+       "date": "2026-10-01",
+       "value": null
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

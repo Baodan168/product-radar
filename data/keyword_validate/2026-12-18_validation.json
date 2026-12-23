@@ -1,0 +1,882 @@
+{
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T08:44:19",
+ "keywords": [
+  "candle wick trimmer",
+  "candle snuffer",
+  "keychain multitool",
+  "snowflake multi tool",
+  "alarm clock",
+  "cat puzzle feeder",
+  "cat treat puzzle"
+ ],
+ "results": [
+  {
+   "keyword": "candle wick trimmer",
+   "source": "aba",
+   "searches": 3969,
+   "impressions": 108665,
+   "clicks": 1956,
+   "purchases": 551,
+   "purchaseRate": 0.1386999934911728,
+   "avgPrice": 8.49,
+   "searchRank": 39756,
+   "searchRankGrowthRate": 0.2722,
+   "top3Asins": [
+    "B08QTLR2LT",
+    "B07K1YZ27X",
+    "B0CS6GVSKP"
+   ],
+   "top3ClickShare": [
+    0.3658,
+    0.1488,
+    0.063
+   ],
+   "verdict": "PASS",
+   "note": "月搜索3969，均价£8.49，Top3点击集中度58%，购买率13.87%，排名环比+0.3%"
+  },
+  {
+   "keyword": "candle snuffer",
+   "source": "aba",
+   "searches": 8814,
+   "impressions": 237665,
+   "clicks": 3559,
+   "purchases": 581,
+   "purchaseRate": 0.0658000037074089,
+   "avgPrice": 7.61,
+   "searchRank": 16114,
+   "searchRankGrowthRate": 0.3271,
+   "top3Asins": [
+    "B0DQLD72CW",
+    "B0FYG5T22Q",
+    "B0HKJ66VFR"
+   ],
+   "top3ClickShare": [
+    0.1206,
+    0.0663,
+    0.0556
+   ],
+   "verdict": "PASS",
+   "note": "月搜索8814，均价£7.61，Top3点击集中度24%，购买率6.58%，排名环比+0.3%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "candle snuffer",
+    "marketplace": "UK",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [
+      {
+       "date": "2025-11-01",
+       "value": 17284
+      },
+      {
+       "date": "2025-12-01",
+       "value": 11300
+      },
+      {
+       "date": "2026-01-01",
+       "value": 17421
+      },
+      {
+       "date": "2026-02-01",
+       "value": 28609
+      },
+      {
+       "date": "2026-03-01",
+       "value": 36904
+      },
+      {
+       "date": "2026-04-01",
+       "value": 51451
+      },
+      {
+       "date": "2026-05-01",
+       "value": 74563
+      },
+      {
+       "date": "2026-06-01",
+       "value": 96187
+      },
+      {
+       "date": "2026-07-01",
+       "value": 98566
+      },
+      {
+       "date": "2026-08-01",
+       "value": 56265
+      },
+      {
+       "date": "2026-09-01",
+       "value": 31227
+      },
+      {
+       "date": "2026-10-01",
+       "value": 23946
+      },
+      {
+       "date": "2026-11-01",
+       "value": 16114
+      }
+     ],
+     "abaSearchVolume": [
+      {
+       "date": "2025-11-01",
+       "value": 8300
+      },
+      {
+       "date": "2025-12-01",
+       "value": 11850
+      },
+      {
+       "date": "2026-01-01",
+       "value": 8260
+      },
+      {
+       "date": "2026-02-01",
+       "value": 5367
+      },
+      {
+       "date": "2026-03-01",
+       "value": 4336
+      },
+      {
+       "date": "2026-04-01",
+       "value": 3122
+      },
+      {
+       "date": "2026-05-01",
+       "value": 2332
+      },
+      {
+       "date": "2026-06-01",
+       "value": 1784
+      },
+      {
+       "date": "2026-07-01",
+       "value": 1750
+      },
+      {
+       "date": "2026-08-01",
+       "value": 2902
+      },
+      {
+       "date": "2026-09-01",
+       "value": 5094
+      },
+      {
+       "date": "2026-10-01",
+       "value": 6397
+      },
+      {
+       "date": "2026-11-01",
+       "value": 8814
+      }
+     ],
+     "top3ClickShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.2999
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.32289999999999996
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.36460000000000004
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.3423
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.2979
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.3443
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.3243
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.34659999999999996
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.36460000000000004
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.23470000000000002
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.27790000000000004
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.194
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.2425
+      }
+     ],
+     "top3ConversionShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.32530000000000003
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.3097
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.3519
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.3117
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.34450000000000003
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.3603
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.2487
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.38560000000000005
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.33340000000000003
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.2545
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.3118
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.1768
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.2228
+      }
+     ]
+    }
+   }
+  },
+  {
+   "keyword": "keychain multitool",
+   "source": "aba",
+   "searches": 497,
+   "impressions": 12534,
+   "clicks": 195,
+   "purchases": 12,
+   "purchaseRate": 0.025499999523162842,
+   "avgPrice": null,
+   "searchRank": 283742,
+   "searchRankGrowthRate": 0.0559,
+   "top3Asins": [
+    "B0G4QQM6PC",
+    "B077926SLG",
+    "B075T5Q1SW"
+   ],
+   "top3ClickShare": [
+    0.1,
+    0.06,
+    0.06
+   ],
+   "verdict": "WEAK",
+   "note": "月搜索497，需求偏窄"
+  },
+  {
+   "keyword": "snowflake multi tool",
+   "source": "aba",
+   "searches": 2379,
+   "impressions": 55297,
+   "clicks": 1122,
+   "purchases": 369,
+   "purchaseRate": 0.15530000627040863,
+   "avgPrice": 8.39,
+   "searchRank": 70372,
+   "searchRankGrowthRate": 0.0,
+   "top3Asins": [
+    "B08C9VPBGH",
+    "B08V95HQPX",
+    "B097KLKKDG"
+   ],
+   "top3ClickShare": [
+    0.4261,
+    0.1654,
+    0.0639
+   ],
+   "verdict": "PASS",
+   "note": "月搜索2379，均价£8.39，Top3点击集中度66%，购买率15.53%，排名环比+0.0%"
+  },
+  {
+   "keyword": "alarm clock",
+   "source": "aba",
+   "searches": 80030,
+   "impressions": 2219498,
+   "clicks": 30786,
+   "purchases": 2064,
+   "purchaseRate": 0.025800000876188278,
+   "avgPrice": 21.09,
+   "searchRank": 604,
+   "searchRankGrowthRate": 0.0621,
+   "top3Asins": [
+    "B09JTV61YC",
+    "B07GB2MMK5",
+    "B09JTS1763"
+   ],
+   "top3ClickShare": [
+    0.107,
+    0.0433,
+    0.0369
+   ],
+   "verdict": "PASS",
+   "note": "月搜索80030，均价£21.09，Top3点击集中度19%，购买率2.58%，排名环比+0.1%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "alarm clock",
+    "marketplace": "UK",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [
+      {
+       "date": "2025-11-01",
+       "value": 509
+      },
+      {
+       "date": "2025-12-01",
+       "value": 541
+      },
+      {
+       "date": "2026-01-01",
+       "value": 366
+      },
+      {
+       "date": "2026-02-01",
+       "value": 482
+      },
+      {
+       "date": "2026-03-01",
+       "value": 706
+      },
+      {
+       "date": "2026-04-01",
+       "value": 873
+      },
+      {
+       "date": "2026-05-01",
+       "value": 1261
+      },
+      {
+       "date": "2026-06-01",
+       "value": 1291
+      },
+      {
+       "date": "2026-07-01",
+       "value": 1190
+      },
+      {
+       "date": "2026-08-01",
+       "value": 723
+      },
+      {
+       "date": "2026-09-01",
+       "value": 372
+      },
+      {
+       "date": "2026-10-01",
+       "value": 644
+      },
+      {
+       "date": "2026-11-01",
+       "value": 604
+      }
+     ],
+     "abaSearchVolume": [
+      {
+       "date": "2025-11-01",
+       "value": 87922
+      },
+      {
+       "date": "2025-12-01",
+       "value": 84449
+      },
+      {
+       "date": "2026-01-01",
+       "value": 119204
+      },
+      {
+       "date": "2026-02-01",
+       "value": 90957
+      },
+      {
+       "date": "2026-03-01",
+       "value": 72913
+      },
+      {
+       "date": "2026-04-01",
+       "value": 66012
+      },
+      {
+       "date": "2026-05-01",
+       "value": 52125
+      },
+      {
+       "date": "2026-06-01",
+       "value": 51251
+      },
+      {
+       "date": "2026-07-01",
+       "value": 52980
+      },
+      {
+       "date": "2026-08-01",
+       "value": 71673
+      },
+      {
+       "date": "2026-09-01",
+       "value": 113587
+      },
+      {
+       "date": "2026-10-01",
+       "value": 76774
+      },
+      {
+       "date": "2026-11-01",
+       "value": 80030
+      }
+     ],
+     "top3ClickShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.1997
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.1873
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.2331
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.2407
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.1614
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.2485
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.2737
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.2842
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.2712
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.2521
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.2399
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.2406
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.1872
+      }
+     ],
+     "top3ConversionShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.1726
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.1491
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.1897
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.1925
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.1214
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.2134
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.20590000000000003
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.2233
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.2113
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.1948
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.1926
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.1891
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.142
+      }
+     ]
+    }
+   }
+  },
+  {
+   "keyword": "cat puzzle feeder",
+   "source": "aba",
+   "searches": 5473,
+   "impressions": 132858,
+   "clicks": 2619,
+   "purchases": 195,
+   "purchaseRate": 0.0357000008225441,
+   "avgPrice": 11.39,
+   "searchRank": 28655,
+   "searchRankGrowthRate": -0.0622,
+   "top3Asins": [
+    "B0872J3XV9",
+    "B015P13QMM",
+    "B001O8L2UO"
+   ],
+   "top3ClickShare": [
+    0.1607,
+    0.132,
+    0.0909
+   ],
+   "verdict": "PASS",
+   "note": "月搜索5473，均价£11.39，Top3点击集中度38%，购买率3.57%，排名环比-0.1%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "cat puzzle feeder",
+    "marketplace": "UK",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [
+      {
+       "date": "2025-11-01",
+       "value": 34802
+      },
+      {
+       "date": "2025-12-01",
+       "value": 30454
+      },
+      {
+       "date": "2026-01-01",
+       "value": 22036
+      },
+      {
+       "date": "2026-02-01",
+       "value": 23075
+      },
+      {
+       "date": "2026-03-01",
+       "value": 27031
+      },
+      {
+       "date": "2026-04-01",
+       "value": 29898
+      },
+      {
+       "date": "2026-05-01",
+       "value": 39203
+      },
+      {
+       "date": "2026-06-01",
+       "value": 44336
+      },
+      {
+       "date": "2026-07-01",
+       "value": 42153
+      },
+      {
+       "date": "2026-08-01",
+       "value": 32477
+      },
+      {
+       "date": "2026-09-01",
+       "value": 31127
+      },
+      {
+       "date": "2026-10-01",
+       "value": 26977
+      },
+      {
+       "date": "2026-11-01",
+       "value": 28655
+      }
+     ],
+     "abaSearchVolume": [
+      {
+       "date": "2025-11-01",
+       "value": 4598
+      },
+      {
+       "date": "2025-12-01",
+       "value": 5219
+      },
+      {
+       "date": "2026-01-01",
+       "value": 6905
+      },
+      {
+       "date": "2026-02-01",
+       "value": 6607
+      },
+      {
+       "date": "2026-03-01",
+       "value": 5721
+      },
+      {
+       "date": "2026-04-01",
+       "value": 5188
+      },
+      {
+       "date": "2026-05-01",
+       "value": 4061
+      },
+      {
+       "date": "2026-06-01",
+       "value": 3586
+      },
+      {
+       "date": "2026-07-01",
+       "value": 3842
+      },
+      {
+       "date": "2026-08-01",
+       "value": 4854
+      },
+      {
+       "date": "2026-09-01",
+       "value": 5037
+      },
+      {
+       "date": "2026-10-01",
+       "value": 5693
+      },
+      {
+       "date": "2026-11-01",
+       "value": 5473
+      }
+     ],
+     "top3ClickShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.36929999999999996
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.37770000000000004
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.42510000000000003
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.36110000000000003
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.4507
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.3469
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.4411
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.429
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.4265
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.4587
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.4588
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.3529
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.3836
+      }
+     ],
+     "top3ConversionShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.2129
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.2535
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.2255
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.1774
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.2897
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.3051
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.3136
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.34759999999999996
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.3066
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.3319
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.28869999999999996
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.246
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.23720000000000002
+      }
+     ]
+    }
+   }
+  },
+  {
+   "keyword": "cat treat puzzle",
+   "source": "aba",
+   "searches": 3147,
+   "impressions": 75758,
+   "clicks": 1567,
+   "purchases": 144,
+   "purchaseRate": 0.04580000042915344,
+   "avgPrice": 12.29,
+   "searchRank": 51416,
+   "searchRankGrowthRate": 0.0893,
+   "top3Asins": [
+    "B0872J3XV9",
+    "B015P13QMM",
+    "B0BGGPH1TQ"
+   ],
+   "top3ClickShare": [
+    0.1574,
+    0.1415,
+    0.1015
+   ],
+   "verdict": "PASS",
+   "note": "月搜索3147，均价£12.29，Top3点击集中度40%，购买率4.58%，排名环比+0.1%"
+  }
+ ]
+}

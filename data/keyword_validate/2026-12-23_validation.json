@@ -1,0 +1,524 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T08:39:55",
+ "keywords": [
+  "2027 wall calendar",
+  "seed balls"
+ ],
+ "results": [
+  {
+   "keyword": "2027 wall calendar",
+   "source": "aba",
+   "searches": 16305,
+   "impressions": 458573,
+   "clicks": 6923,
+   "purchases": 180,
+   "purchaseRate": 0.010900000110268593,
+   "avgPrice": 8.97,
+   "searchRank": 6758,
+   "searchRankGrowthRate": 0.4172,
+   "top3Asins": [
+    "B0HDZZHYJP",
+    "B08MFMMLNW",
+    "B0HJ59P6Z5"
+   ],
+   "top3ClickShare": [
+    0.0722,
+    0.0404,
+    0.0355
+   ],
+   "verdict": "PASS",
+   "note": "月搜索16305，均价£8.97，Top3点击集中度15%，购买率1.09%，排名环比+0.4%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "2027 wall calendar",
+    "marketplace": "UK",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [
+      {
+       "date": "2025-11-01",
+       "value": 0
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0
+      },
+      {
+       "date": "2026-01-01",
+       "value": 369416
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0
+      },
+      {
+       "date": "2026-03-01",
+       "value": 385965
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0
+      },
+      {
+       "date": "2026-05-01",
+       "value": 219434
+      },
+      {
+       "date": "2026-06-01",
+       "value": 156052
+      },
+      {
+       "date": "2026-07-01",
+       "value": 70567
+      },
+      {
+       "date": "2026-08-01",
+       "value": 26931
+      },
+      {
+       "date": "2026-09-01",
+       "value": 13200
+      },
+      {
+       "date": "2026-10-01",
+       "value": 11596
+      },
+      {
+       "date": "2026-11-01",
+       "value": 6758
+      }
+     ],
+     "abaSearchVolume": [
+      {
+       "date": "2025-11-01",
+       "value": 0
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0
+      },
+      {
+       "date": "2026-01-01",
+       "value": 1
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0
+      },
+      {
+       "date": "2026-03-01",
+       "value": 1
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0
+      },
+      {
+       "date": "2026-05-01",
+       "value": 762
+      },
+      {
+       "date": "2026-06-01",
+       "value": 1181
+      },
+      {
+       "date": "2026-07-01",
+       "value": 2438
+      },
+      {
+       "date": "2026-08-01",
+       "value": 5768
+      },
+      {
+       "date": "2026-09-01",
+       "value": 10524
+      },
+      {
+       "date": "2026-10-01",
+       "value": 11340
+      },
+      {
+       "date": "2026-11-01",
+       "value": 16305
+      }
+     ],
+     "top3ClickShare": [
+      {
+       "date": "2025-11-01",
+       "value": null
+      },
+      {
+       "date": "2025-12-01",
+       "value": null
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.6428
+      },
+      {
+       "date": "2026-02-01",
+       "value": null
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.3929
+      },
+      {
+       "date": "2026-04-01",
+       "value": null
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.5
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.34
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.30569999999999997
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.3127
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.2016
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.1542
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.1481
+      }
+     ],
+     "top3ConversionShare": [
+      {
+       "date": "2025-11-01",
+       "value": null
+      },
+      {
+       "date": "2025-12-01",
+       "value": null
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.6667000000000001
+      },
+      {
+       "date": "2026-02-01",
+       "value": null
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.3333
+      },
+      {
+       "date": "2026-04-01",
+       "value": null
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.3913
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.3279
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.29560000000000003
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.186
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.1245
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.1707
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.12260000000000001
+      }
+     ]
+    }
+   }
+  },
+  {
+   "keyword": "seed balls",
+   "source": "aba",
+   "searches": 671,
+   "impressions": 15817,
+   "clicks": 280,
+   "purchases": 23,
+   "purchaseRate": 0.03480000048875809,
+   "avgPrice": null,
+   "searchRank": 241736,
+   "searchRankGrowthRate": 0.2739,
+   "top3Asins": [
+    "B09HMT6R82",
+    "B0BB4MKS5M",
+    "B09MZFRJ9P"
+   ],
+   "top3ClickShare": [
+    0.1695,
+    0.1525,
+    0.1525
+   ],
+   "verdict": "WEAK",
+   "note": "月搜索671，需求偏窄",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "seed balls",
+    "marketplace": "UK",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [
+      {
+       "date": "2025-11-01",
+       "value": 222181
+      },
+      {
+       "date": "2025-12-01",
+       "value": 118711
+      },
+      {
+       "date": "2026-01-01",
+       "value": 288050
+      },
+      {
+       "date": "2026-02-01",
+       "value": 344008
+      },
+      {
+       "date": "2026-03-01",
+       "value": 120972
+      },
+      {
+       "date": "2026-04-01",
+       "value": 121663
+      },
+      {
+       "date": "2026-05-01",
+       "value": 160177
+      },
+      {
+       "date": "2026-06-01",
+       "value": 271839
+      },
+      {
+       "date": "2026-07-01",
+       "value": 159619
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0
+      },
+      {
+       "date": "2026-10-01",
+       "value": 332926
+      },
+      {
+       "date": "2026-11-01",
+       "value": 241736
+      }
+     ],
+     "abaSearchVolume": [
+      {
+       "date": "2025-11-01",
+       "value": 751
+      },
+      {
+       "date": "2025-12-01",
+       "value": 1493
+      },
+      {
+       "date": "2026-01-01",
+       "value": 476
+      },
+      {
+       "date": "2026-02-01",
+       "value": 1
+      },
+      {
+       "date": "2026-03-01",
+       "value": 1525
+      },
+      {
+       "date": "2026-04-01",
+       "value": 1564
+      },
+      {
+       "date": "2026-05-01",
+       "value": 1232
+      },
+      {
+       "date": "2026-06-01",
+       "value": 549
+      },
+      {
+       "date": "2026-07-01",
+       "value": 1122
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0
+      },
+      {
+       "date": "2026-10-01",
+       "value": 1
+      },
+      {
+       "date": "2026-11-01",
+       "value": 671
+      }
+     ],
+     "top3ClickShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.3372
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.3784
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.37839999999999996
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.3792
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.3027
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.3097
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.3404
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.2564
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.394
+      },
+      {
+       "date": "2026-08-01",
+       "value": null
+      },
+      {
+       "date": "2026-09-01",
+       "value": null
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.4737
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.4745
+      }
+     ],
+     "top3ConversionShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.2941
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.2313
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.0
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.0
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.2064
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.2308
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.3548
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.0
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.31589999999999996
+      },
+      {
+       "date": "2026-08-01",
+       "value": null
+      },
+      {
+       "date": "2026-09-01",
+       "value": null
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.3333
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.3125
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

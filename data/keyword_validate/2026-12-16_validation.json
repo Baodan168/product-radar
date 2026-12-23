@@ -1,0 +1,548 @@
+{
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T08:54:31",
+ "keywords": [
+  "travel first aid kit",
+  "car ice scraper",
+  "garden weeding knife"
+ ],
+ "results": [
+  {
+   "keyword": "travel first aid kit",
+   "source": "aba",
+   "searches": 7099,
+   "impressions": 190567,
+   "clicks": 2855,
+   "purchases": 467,
+   "purchaseRate": 0.0658000037074089,
+   "avgPrice": 10.81,
+   "searchRank": 21139,
+   "searchRankGrowthRate": -0.1001,
+   "top3Asins": [
+    "B0746GHQ2N",
+    "B09B1GFM3R",
+    "B07BHJ74VV"
+   ],
+   "top3ClickShare": [
+    0.2558,
+    0.1201,
+    0.0813
+   ],
+   "verdict": "PASS",
+   "note": "月搜索7099，均价£10.81，Top3点击集中度46%，购买率6.58%，排名环比-0.1%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "travel first aid kit",
+    "marketplace": "UK",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [
+      {
+       "date": "2025-11-01",
+       "value": 28600
+      },
+      {
+       "date": "2025-12-01",
+       "value": 30248
+      },
+      {
+       "date": "2026-01-01",
+       "value": 15240
+      },
+      {
+       "date": "2026-02-01",
+       "value": 14366
+      },
+      {
+       "date": "2026-03-01",
+       "value": 12823
+      },
+      {
+       "date": "2026-04-01",
+       "value": 11239
+      },
+      {
+       "date": "2026-05-01",
+       "value": 9916
+      },
+      {
+       "date": "2026-06-01",
+       "value": 11720
+      },
+      {
+       "date": "2026-07-01",
+       "value": 10352
+      },
+      {
+       "date": "2026-08-01",
+       "value": 11602
+      },
+      {
+       "date": "2026-09-01",
+       "value": 14742
+      },
+      {
+       "date": "2026-10-01",
+       "value": 19216
+      },
+      {
+       "date": "2026-11-01",
+       "value": 21139
+      }
+     ],
+     "abaSearchVolume": [
+      {
+       "date": "2025-11-01",
+       "value": 5409
+      },
+      {
+       "date": "2025-12-01",
+       "value": 5223
+      },
+      {
+       "date": "2026-01-01",
+       "value": 9213
+      },
+      {
+       "date": "2026-02-01",
+       "value": 9642
+      },
+      {
+       "date": "2026-03-01",
+       "value": 11222
+      },
+      {
+       "date": "2026-04-01",
+       "value": 11686
+      },
+      {
+       "date": "2026-05-01",
+       "value": 12587
+      },
+      {
+       "date": "2026-06-01",
+       "value": 11838
+      },
+      {
+       "date": "2026-07-01",
+       "value": 12679
+      },
+      {
+       "date": "2026-08-01",
+       "value": 12669
+      },
+      {
+       "date": "2026-09-01",
+       "value": 9431
+      },
+      {
+       "date": "2026-10-01",
+       "value": 7582
+      },
+      {
+       "date": "2026-11-01",
+       "value": 7099
+      }
+     ],
+     "top3ClickShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.5826
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.606
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.538
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.59
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.5189
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.4971
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.5494
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.581
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.4539
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.5315
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.4599
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.45940000000000003
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.4572
+      }
+     ],
+     "top3ConversionShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.496
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.508
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.4118
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.48139999999999994
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.3526
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.36110000000000003
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.4162
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.4675
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.3435
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.38250000000000006
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.3804
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.3086
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.4004
+      }
+     ]
+    }
+   }
+  },
+  {
+   "keyword": "car ice scraper",
+   "source": "aba",
+   "searches": 20434,
+   "impressions": 474253,
+   "clicks": 9465,
+   "purchases": 1687,
+   "purchaseRate": 0.08250000327825546,
+   "avgPrice": 8.4,
+   "searchRank": 4218,
+   "searchRankGrowthRate": 0.875,
+   "top3Asins": [
+    "B0BCQNN2LG",
+    "B0CJLMP1SH",
+    "B07KKFHYSR"
+   ],
+   "top3ClickShare": [
+    0.122,
+    0.1085,
+    0.1045
+   ],
+   "verdict": "PASS",
+   "note": "月搜索20434，均价£8.40，Top3点击集中度34%，购买率8.25%，排名环比+0.9%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "car ice scraper",
+    "marketplace": "UK",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [
+      {
+       "date": "2025-11-01",
+       "value": 6110
+      },
+      {
+       "date": "2025-12-01",
+       "value": 18575
+      },
+      {
+       "date": "2026-01-01",
+       "value": 4983
+      },
+      {
+       "date": "2026-02-01",
+       "value": 75864
+      },
+      {
+       "date": "2026-03-01",
+       "value": 161256
+      },
+      {
+       "date": "2026-04-01",
+       "value": 244167
+      },
+      {
+       "date": "2026-05-01",
+       "value": 267531
+      },
+      {
+       "date": "2026-06-01",
+       "value": 325444
+      },
+      {
+       "date": "2026-07-01",
+       "value": 315070
+      },
+      {
+       "date": "2026-08-01",
+       "value": 133709
+      },
+      {
+       "date": "2026-09-01",
+       "value": 70846
+      },
+      {
+       "date": "2026-10-01",
+       "value": 33734
+      },
+      {
+       "date": "2026-11-01",
+       "value": 4218
+      }
+     ],
+     "abaSearchVolume": [
+      {
+       "date": "2025-11-01",
+       "value": 17137
+      },
+      {
+       "date": "2025-12-01",
+       "value": 7885
+      },
+      {
+       "date": "2026-01-01",
+       "value": 18486
+      },
+      {
+       "date": "2026-02-01",
+       "value": 2351
+      },
+      {
+       "date": "2026-03-01",
+       "value": 1115
+      },
+      {
+       "date": "2026-04-01",
+       "value": 661
+      },
+      {
+       "date": "2026-05-01",
+       "value": 569
+      },
+      {
+       "date": "2026-06-01",
+       "value": 1
+      },
+      {
+       "date": "2026-07-01",
+       "value": 338
+      },
+      {
+       "date": "2026-08-01",
+       "value": 1414
+      },
+      {
+       "date": "2026-09-01",
+       "value": 2436
+      },
+      {
+       "date": "2026-10-01",
+       "value": 4695
+      },
+      {
+       "date": "2026-11-01",
+       "value": 20434
+      }
+     ],
+     "top3ClickShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.4063
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.4159
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.3127
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.3114
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.4164
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.43900000000000006
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.4474
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.4376
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.5454
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.41459999999999997
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.4045
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.3291
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.33499999999999996
+      }
+     ],
+     "top3ConversionShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.3799
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.3715
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.2605
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.29500000000000004
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.3535
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.41659999999999997
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.47819999999999996
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.45449999999999996
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.3636
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.4285
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.3772
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.2827
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.2879
+      }
+     ]
+    }
+   }
+  },
+  {
+   "keyword": "garden weeding knife",
+   "source": "related",
+   "relatedTop": [
+    {
+     "kw": "hori hori garden knife [7 inches, japanese stainless steel] durable gardening tool for weeding, digging, cutting",
+     "searches": null,
+     "purchaseRate": null
+    },
+    {
+     "kw": "garden knife for weeding",
+     "searches": null,
+     "purchaseRate": null
+    },
+    {
+     "kw": "garden knife for weeds",
+     "searches": null,
+     "purchaseRate": null
+    }
+   ],
+   "verdict": "NO_DATA",
+   "note": "ABA 无收录，相关词扩展也无数据——需求太小或词太窄"
+  }
+ ]
+}

@@ -1,0 +1,548 @@
+{
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T08:41:04",
+ "keywords": [
+  "party card games adults",
+  "family card games",
+  "party games for adults"
+ ],
+ "results": [
+  {
+   "keyword": "party card games adults",
+   "source": "related",
+   "relatedTop": [
+    {
+     "kw": "adult card games for parties",
+     "searches": null,
+     "purchaseRate": 0.0082
+    },
+    {
+     "kw": "these cards will get you drunk - fun adult drinking game for parties",
+     "searches": null,
+     "purchaseRate": null
+    },
+    {
+     "kw": "exploding kittens card game - nsfw (explicit) edition - party games - card games for adult",
+     "searches": null,
+     "purchaseRate": null
+    }
+   ],
+   "verdict": "NO_DATA",
+   "note": "ABA 无收录，相关词扩展也无数据——需求太小或词太窄"
+  },
+  {
+   "keyword": "family card games",
+   "source": "aba",
+   "searches": 5080,
+   "impressions": 149225,
+   "clicks": 2421,
+   "purchases": 147,
+   "purchaseRate": 0.029100000858306885,
+   "avgPrice": 12.99,
+   "searchRank": 31145,
+   "searchRankGrowthRate": 0.574,
+   "top3Asins": [
+    "B087CBJ465",
+    "B0DWGVM7RY",
+    "B0H875T3WP"
+   ],
+   "top3ClickShare": [
+    0.0771,
+    0.076,
+    0.0725
+   ],
+   "verdict": "PASS",
+   "note": "月搜索5080，均价£12.99，Top3点击集中度23%，购买率2.91%，排名环比+0.6%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "family card games",
+    "marketplace": "UK",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [
+      {
+       "date": "2025-11-01",
+       "value": 33866
+      },
+      {
+       "date": "2025-12-01",
+       "value": 18011
+      },
+      {
+       "date": "2026-01-01",
+       "value": 189740
+      },
+      {
+       "date": "2026-02-01",
+       "value": 154717
+      },
+      {
+       "date": "2026-03-01",
+       "value": 143589
+      },
+      {
+       "date": "2026-04-01",
+       "value": 169562
+      },
+      {
+       "date": "2026-05-01",
+       "value": 148885
+      },
+      {
+       "date": "2026-06-01",
+       "value": 132792
+      },
+      {
+       "date": "2026-07-01",
+       "value": 56455
+      },
+      {
+       "date": "2026-08-01",
+       "value": 67418
+      },
+      {
+       "date": "2026-09-01",
+       "value": 107979
+      },
+      {
+       "date": "2026-10-01",
+       "value": 73114
+      },
+      {
+       "date": "2026-11-01",
+       "value": 31145
+      }
+     ],
+     "abaSearchVolume": [
+      {
+       "date": "2025-11-01",
+       "value": 4621
+      },
+      {
+       "date": "2025-12-01",
+       "value": 8105
+      },
+      {
+       "date": "2026-01-01",
+       "value": 905
+      },
+      {
+       "date": "2026-02-01",
+       "value": 1155
+      },
+      {
+       "date": "2026-03-01",
+       "value": 1373
+      },
+      {
+       "date": "2026-04-01",
+       "value": 1204
+      },
+      {
+       "date": "2026-05-01",
+       "value": 1274
+      },
+      {
+       "date": "2026-06-01",
+       "value": 1435
+      },
+      {
+       "date": "2026-07-01",
+       "value": 2960
+      },
+      {
+       "date": "2026-08-01",
+       "value": 2525
+      },
+      {
+       "date": "2026-09-01",
+       "value": 1701
+      },
+      {
+       "date": "2026-10-01",
+       "value": 2423
+      },
+      {
+       "date": "2026-11-01",
+       "value": 5080
+      }
+     ],
+     "top3ClickShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.2928
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.217
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.1999
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.2344
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.2579
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.3398
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.2716
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.2878
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.3036
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.24459999999999998
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.162
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.20950000000000002
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.2256
+      }
+     ],
+     "top3ConversionShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.2117
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.1144
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.11109999999999999
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.19519999999999998
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.2309
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.2564
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.1538
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.16949999999999998
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.1879
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.1764
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.16670000000000001
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.1649
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.1667
+      }
+     ]
+    }
+   }
+  },
+  {
+   "keyword": "party games for adults",
+   "source": "aba",
+   "searches": 1397,
+   "impressions": 41477,
+   "clicks": 660,
+   "purchases": 28,
+   "purchaseRate": 0.019899999722838402,
+   "avgPrice": null,
+   "searchRank": 137451,
+   "searchRankGrowthRate": 0.3388,
+   "top3Asins": [
+    "B0GH8FVJ8B",
+    "B0D9HM75PP",
+    "B09S3YBBRR"
+   ],
+   "top3ClickShare": [
+    0.0523,
+    0.0499,
+    0.0428
+   ],
+   "verdict": "PASS",
+   "note": "月搜索1397，Top3点击集中度14%，购买率1.99%，排名环比+0.3%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "party games for adults",
+    "marketplace": "UK",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [
+      {
+       "date": "2025-11-01",
+       "value": 127656
+      },
+      {
+       "date": "2025-12-01",
+       "value": 48756
+      },
+      {
+       "date": "2026-01-01",
+       "value": 279595
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0
+      },
+      {
+       "date": "2026-03-01",
+       "value": 276384
+      },
+      {
+       "date": "2026-04-01",
+       "value": 360763
+      },
+      {
+       "date": "2026-05-01",
+       "value": 380545
+      },
+      {
+       "date": "2026-06-01",
+       "value": 218583
+      },
+      {
+       "date": "2026-07-01",
+       "value": 279599
+      },
+      {
+       "date": "2026-08-01",
+       "value": 264912
+      },
+      {
+       "date": "2026-09-01",
+       "value": 274408
+      },
+      {
+       "date": "2026-10-01",
+       "value": 207889
+      },
+      {
+       "date": "2026-11-01",
+       "value": 137451
+      }
+     ],
+     "abaSearchVolume": [
+      {
+       "date": "2025-11-01",
+       "value": 1526
+      },
+      {
+       "date": "2025-12-01",
+       "value": 3206
+      },
+      {
+       "date": "2026-01-01",
+       "value": 517
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0
+      },
+      {
+       "date": "2026-03-01",
+       "value": 530
+      },
+      {
+       "date": "2026-04-01",
+       "value": 1
+      },
+      {
+       "date": "2026-05-01",
+       "value": 1
+      },
+      {
+       "date": "2026-06-01",
+       "value": 764
+      },
+      {
+       "date": "2026-07-01",
+       "value": 517
+      },
+      {
+       "date": "2026-08-01",
+       "value": 579
+      },
+      {
+       "date": "2026-09-01",
+       "value": 538
+      },
+      {
+       "date": "2026-10-01",
+       "value": 812
+      },
+      {
+       "date": "2026-11-01",
+       "value": 1397
+      }
+     ],
+     "top3ClickShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.20220000000000002
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.1878
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.3157
+      },
+      {
+       "date": "2026-02-01",
+       "value": null
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.3
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.3214
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.6667
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.8126000000000001
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.3684
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.1795
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.2895
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.184
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.14500000000000002
+      }
+     ],
+     "top3ConversionShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.0526
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.1716
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.0
+      },
+      {
+       "date": "2026-02-01",
+       "value": null
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.375
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.0
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.0
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.0
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.0
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.0
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.0
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.10709999999999999
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.12059999999999998
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,832 @@
+{
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14T08:52:18",
+ "keywords": [
+  "personalised gifts",
+  "gifts for him",
+  "sister gifts",
+  "keychain",
+  "heart ornament"
+ ],
+ "results": [
+  {
+   "keyword": "personalised gifts",
+   "source": "aba",
+   "searches": 70262,
+   "impressions": 1767156,
+   "clicks": 34013,
+   "purchases": 864,
+   "purchaseRate": 0.01209999993443489,
+   "avgPrice": 9.99,
+   "searchRank": 773,
+   "searchRankGrowthRate": 0.658,
+   "top3Asins": [
+    "B0FK5SRHJX",
+    "B0G52B71RX",
+    "B0HN2Y32FB"
+   ],
+   "top3ClickShare": [
+    0.0371,
+    0.0355,
+    0.0336
+   ],
+   "verdict": "PASS",
+   "note": "月搜索70262，均价£9.99，Top3点击集中度11%，购买率1.21%，排名环比+0.7%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "personalised gifts",
+    "marketplace": "UK",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [
+      {
+       "date": "2025-11-01",
+       "value": 914
+      },
+      {
+       "date": "2025-12-01",
+       "value": 514
+      },
+      {
+       "date": "2026-01-01",
+       "value": 7698
+      },
+      {
+       "date": "2026-02-01",
+       "value": 12270
+      },
+      {
+       "date": "2026-03-01",
+       "value": 13303
+      },
+      {
+       "date": "2026-04-01",
+       "value": 19014
+      },
+      {
+       "date": "2026-05-01",
+       "value": 29421
+      },
+      {
+       "date": "2026-06-01",
+       "value": 22589
+      },
+      {
+       "date": "2026-07-01",
+       "value": 10378
+      },
+      {
+       "date": "2026-08-01",
+       "value": 5875
+      },
+      {
+       "date": "2026-09-01",
+       "value": 3462
+      },
+      {
+       "date": "2026-10-01",
+       "value": 2260
+      },
+      {
+       "date": "2026-11-01",
+       "value": 773
+      }
+     ],
+     "abaSearchVolume": [
+      {
+       "date": "2025-11-01",
+       "value": 63404
+      },
+      {
+       "date": "2025-12-01",
+       "value": 87006
+      },
+      {
+       "date": "2026-01-01",
+       "value": 15497
+      },
+      {
+       "date": "2026-02-01",
+       "value": 10762
+      },
+      {
+       "date": "2026-03-01",
+       "value": 10013
+      },
+      {
+       "date": "2026-04-01",
+       "value": 7734
+      },
+      {
+       "date": "2026-05-01",
+       "value": 5334
+      },
+      {
+       "date": "2026-06-01",
+       "value": 6720
+      },
+      {
+       "date": "2026-07-01",
+       "value": 12794
+      },
+      {
+       "date": "2026-08-01",
+       "value": 17834
+      },
+      {
+       "date": "2026-09-01",
+       "value": 24122
+      },
+      {
+       "date": "2026-10-01",
+       "value": 33784
+      },
+      {
+       "date": "2026-11-01",
+       "value": 70262
+      }
+     ],
+     "top3ClickShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.11960000000000001
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.1124
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.1746
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.0983
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.2297
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.1538
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.1111
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.1708
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.1375
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.1446
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.1149
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.12069999999999999
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.10619999999999999
+      }
+     ],
+     "top3ConversionShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.03159999999999999
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.011699999999999999
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.057499999999999996
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.0274
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.0189
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.0962
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.036599999999999994
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.0992
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.0851
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.0878
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.1026
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.1203
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.1352
+      }
+     ]
+    }
+   }
+  },
+  {
+   "keyword": "gifts for him",
+   "source": "aba",
+   "searches": 42459,
+   "impressions": 1196393,
+   "clicks": 18510,
+   "purchases": 437,
+   "purchaseRate": 0.010300000198185444,
+   "avgPrice": 13.99,
+   "searchRank": 1612,
+   "searchRankGrowthRate": 0.7135,
+   "top3Asins": [
+    "B0CXQ2QZ24",
+    "B0D1XXYNFS",
+    "B07RMKDBTM"
+   ],
+   "top3ClickShare": [
+    0.0411,
+    0.0212,
+    0.0202
+   ],
+   "verdict": "PASS",
+   "note": "月搜索42459，均价£13.99，Top3点击集中度8%，购买率1.03%，排名环比+0.7%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "gifts for him",
+    "marketplace": "UK",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [
+      {
+       "date": "2025-11-01",
+       "value": 1441
+      },
+      {
+       "date": "2025-12-01",
+       "value": 394
+      },
+      {
+       "date": "2026-01-01",
+       "value": 3975
+      },
+      {
+       "date": "2026-02-01",
+       "value": 1041
+      },
+      {
+       "date": "2026-03-01",
+       "value": 5672
+      },
+      {
+       "date": "2026-04-01",
+       "value": 7221
+      },
+      {
+       "date": "2026-05-01",
+       "value": 8370
+      },
+      {
+       "date": "2026-06-01",
+       "value": 5909
+      },
+      {
+       "date": "2026-07-01",
+       "value": 7162
+      },
+      {
+       "date": "2026-08-01",
+       "value": 9974
+      },
+      {
+       "date": "2026-09-01",
+       "value": 7434
+      },
+      {
+       "date": "2026-10-01",
+       "value": 5626
+      },
+      {
+       "date": "2026-11-01",
+       "value": 1612
+      }
+     ],
+     "abaSearchVolume": [
+      {
+       "date": "2025-11-01",
+       "value": 46969
+      },
+      {
+       "date": "2025-12-01",
+       "value": 100140
+      },
+      {
+       "date": "2026-01-01",
+       "value": 20858
+      },
+      {
+       "date": "2026-02-01",
+       "value": 58462
+      },
+      {
+       "date": "2026-03-01",
+       "value": 18062
+      },
+      {
+       "date": "2026-04-01",
+       "value": 15846
+      },
+      {
+       "date": "2026-05-01",
+       "value": 13905
+      },
+      {
+       "date": "2026-06-01",
+       "value": 16867
+      },
+      {
+       "date": "2026-07-01",
+       "value": 15957
+      },
+      {
+       "date": "2026-08-01",
+       "value": 12342
+      },
+      {
+       "date": "2026-09-01",
+       "value": 15412
+      },
+      {
+       "date": "2026-10-01",
+       "value": 17259
+      },
+      {
+       "date": "2026-11-01",
+       "value": 42459
+      }
+     ],
+     "top3ClickShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.1145
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.1968
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.15889999999999999
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.1121
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.14300000000000002
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.1687
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.35369999999999996
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.4968
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.3102
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.1094
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.1071
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.1008
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.0825
+      }
+     ],
+     "top3ConversionShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.0645
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.0759
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.04190000000000001
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.055999999999999994
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.0372
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.0436
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.0187
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.0046
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.0065
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.09690000000000001
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.0571
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.0635
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.0412
+      }
+     ]
+    }
+   }
+  },
+  {
+   "keyword": "sister gifts",
+   "source": "aba",
+   "searches": 20586,
+   "impressions": 577505,
+   "clicks": 8465,
+   "purchases": 592,
+   "purchaseRate": 0.028599999845027924,
+   "avgPrice": 11.99,
+   "searchRank": 4378,
+   "searchRankGrowthRate": 0.5162,
+   "top3Asins": [
+    "B0H4GTP5PT",
+    "B0G2L64LPC",
+    "B0CTJGJL2T"
+   ],
+   "top3ClickShare": [
+    0.04,
+    0.0238,
+    0.0234
+   ],
+   "verdict": "PASS",
+   "note": "月搜索20586，均价£11.99，Top3点击集中度9%，购买率2.86%，排名环比+0.5%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "sister gifts",
+    "marketplace": "UK",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [
+      {
+       "date": "2025-11-01",
+       "value": 4444
+      },
+      {
+       "date": "2025-12-01",
+       "value": 1105
+      },
+      {
+       "date": "2026-01-01",
+       "value": 6511
+      },
+      {
+       "date": "2026-02-01",
+       "value": 7334
+      },
+      {
+       "date": "2026-03-01",
+       "value": 8151
+      },
+      {
+       "date": "2026-04-01",
+       "value": 14859
+      },
+      {
+       "date": "2026-05-01",
+       "value": 19455
+      },
+      {
+       "date": "2026-06-01",
+       "value": 17519
+      },
+      {
+       "date": "2026-07-01",
+       "value": 15426
+      },
+      {
+       "date": "2026-08-01",
+       "value": 12292
+      },
+      {
+       "date": "2026-09-01",
+       "value": 10235
+      },
+      {
+       "date": "2026-10-01",
+       "value": 9049
+      },
+      {
+       "date": "2026-11-01",
+       "value": 4378
+      }
+     ],
+     "abaSearchVolume": [
+      {
+       "date": "2025-11-01",
+       "value": 19962
+      },
+      {
+       "date": "2025-12-01",
+       "value": 56678
+      },
+      {
+       "date": "2026-01-01",
+       "value": 16945
+      },
+      {
+       "date": "2026-02-01",
+       "value": 15681
+      },
+      {
+       "date": "2026-03-01",
+       "value": 14604
+      },
+      {
+       "date": "2026-04-01",
+       "value": 9379
+      },
+      {
+       "date": "2026-05-01",
+       "value": 7491
+      },
+      {
+       "date": "2026-06-01",
+       "value": 8205
+      },
+      {
+       "date": "2026-07-01",
+       "value": 9125
+      },
+      {
+       "date": "2026-08-01",
+       "value": 10822
+      },
+      {
+       "date": "2026-09-01",
+       "value": 13280
+      },
+      {
+       "date": "2026-10-01",
+       "value": 13521
+      },
+      {
+       "date": "2026-11-01",
+       "value": 20586
+      }
+     ],
+     "top3ClickShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.10389999999999999
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.1116
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.1478
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.1124
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.162
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.1488
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.1899
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.2117
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.1717
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.1502
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.1116
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.13470000000000001
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.0872
+      }
+     ],
+     "top3ConversionShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.06889999999999999
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.030199999999999998
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.0949
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.0436
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.0751
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.06129999999999999
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.06949999999999999
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.0758
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.1145
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.09919999999999998
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.050699999999999995
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.09860000000000001
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.05790000000000001
+      }
+     ]
+    }
+   }
+  },
+  {
+   "keyword": "keychain",
+   "source": "aba",
+   "searches": 13411,
+   "impressions": 326899,
+   "clicks": 5827,
+   "purchases": 154,
+   "purchaseRate": 0.011500000022351742,
+   "avgPrice": 5.99,
+   "searchRank": 8491,
+   "searchRankGrowthRate": -0.1487,
+   "top3Asins": [
+    "B0FLY5PKB5",
+    "B08CMWFL8Y",
+    "B09GK2TSVB"
+   ],
+   "top3ClickShare": [
+    0.0499,
+    0.0356,
+    0.0291
+   ],
+   "verdict": "PASS",
+   "note": "月搜索13411，均价£5.99，Top3点击集中度11%，购买率1.15%，排名环比-0.1%"
+  },
+  {
+   "keyword": "heart ornament",
+   "source": "aba",
+   "searches": 1,
+   "impressions": 25,
+   "clicks": 0,
+   "purchases": 0,
+   "purchaseRate": 0.03400000184774399,
+   "avgPrice": null,
+   "searchRank": 370091,
+   "searchRankGrowthRate": 0.0,
+   "top3Asins": [
+    "B0F8PNKSNT",
+    "B0G3X2QK8Z",
+    "B01N7XCT6O"
+   ],
+   "top3ClickShare": [
+    0.1316,
+    0.1316,
+    0.0789
+   ],
+   "verdict": "WEAK",
+   "note": "月搜索1，需求偏窄"
+  }
+ ]
+}

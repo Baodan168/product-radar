@@ -1,0 +1,830 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T08:44:44",
+ "keywords": [
+  "medal display case",
+  "photo frames for wall",
+  "pot holder",
+  "valentine balloon",
+  "love heart decoration"
+ ],
+ "results": [
+  {
+   "keyword": "medal display case",
+   "source": "aba",
+   "searches": 465,
+   "impressions": 12557,
+   "clicks": 180,
+   "purchases": 18,
+   "purchaseRate": 0.03920000046491623,
+   "avgPrice": 19.98,
+   "searchRank": 289987,
+   "searchRankGrowthRate": -0.0521,
+   "top3Asins": [
+    "B0CDWLNMJG",
+    "B0CQYRN3KT",
+    "B08997KNHP"
+   ],
+   "top3ClickShare": [
+    0.1429,
+    0.0816,
+    0.0612
+   ],
+   "verdict": "WEAK",
+   "note": "月搜索465，需求偏窄",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "medal display case",
+    "marketplace": "UK",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [
+      {
+       "date": "2025-11-01",
+       "value": 178662
+      },
+      {
+       "date": "2025-12-01",
+       "value": 283188
+      },
+      {
+       "date": "2026-01-01",
+       "value": 177004
+      },
+      {
+       "date": "2026-02-01",
+       "value": 301199
+      },
+      {
+       "date": "2026-03-01",
+       "value": 315827
+      },
+      {
+       "date": "2026-04-01",
+       "value": 192432
+      },
+      {
+       "date": "2026-05-01",
+       "value": 277639
+      },
+      {
+       "date": "2026-06-01",
+       "value": 244314
+      },
+      {
+       "date": "2026-07-01",
+       "value": 272169
+      },
+      {
+       "date": "2026-08-01",
+       "value": 257909
+      },
+      {
+       "date": "2026-09-01",
+       "value": 254208
+      },
+      {
+       "date": "2026-10-01",
+       "value": 275622
+      },
+      {
+       "date": "2026-11-01",
+       "value": 289987
+      }
+     ],
+     "abaSearchVolume": [
+      {
+       "date": "2025-11-01",
+       "value": 971
+      },
+      {
+       "date": "2025-12-01",
+       "value": 499
+      },
+      {
+       "date": "2026-01-01",
+       "value": 980
+      },
+      {
+       "date": "2026-02-01",
+       "value": 401
+      },
+      {
+       "date": "2026-03-01",
+       "value": 334
+      },
+      {
+       "date": "2026-04-01",
+       "value": 889
+      },
+      {
+       "date": "2026-05-01",
+       "value": 524
+      },
+      {
+       "date": "2026-06-01",
+       "value": 661
+      },
+      {
+       "date": "2026-07-01",
+       "value": 549
+      },
+      {
+       "date": "2026-08-01",
+       "value": 607
+      },
+      {
+       "date": "2026-09-01",
+       "value": 622
+      },
+      {
+       "date": "2026-10-01",
+       "value": 534
+      },
+      {
+       "date": "2026-11-01",
+       "value": 465
+      }
+     ],
+     "top3ClickShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.25470000000000004
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.3148
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.4407
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.42419999999999997
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.2857
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.28859999999999997
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.2973
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.3256
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.33330000000000004
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.25
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.244
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.21739999999999998
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.2857
+      }
+     ],
+     "top3ConversionShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.1563
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.22219999999999998
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.0
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.5
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.0
+      },
+      {
+       "date": "2026-04-01",
+       "value": 1.0
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.5
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.1429
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.2
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.0
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.25
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.0
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "keyword": "photo frames for wall",
+   "source": "aba",
+   "searches": 462,
+   "impressions": 12219,
+   "clicks": 211,
+   "purchases": 1,
+   "purchaseRate": 0.002400000113993883,
+   "avgPrice": null,
+   "searchRank": 290652,
+   "searchRankGrowthRate": 0.1028,
+   "top3Asins": [
+    "B073WX4RC8",
+    "B00Q9BZLZ8",
+    "B0DJV9P1WW"
+   ],
+   "top3ClickShare": [
+    0.102,
+    0.0612,
+    0.0612
+   ],
+   "verdict": "WEAK",
+   "note": "月搜索462，需求偏窄",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "photo frames for wall",
+    "marketplace": "UK",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [
+      {
+       "date": "2025-11-01",
+       "value": 210500
+      },
+      {
+       "date": "2025-12-01",
+       "value": 289096
+      },
+      {
+       "date": "2026-01-01",
+       "value": 220197
+      },
+      {
+       "date": "2026-02-01",
+       "value": 321287
+      },
+      {
+       "date": "2026-03-01",
+       "value": 210220
+      },
+      {
+       "date": "2026-04-01",
+       "value": 282117
+      },
+      {
+       "date": "2026-05-01",
+       "value": 380768
+      },
+      {
+       "date": "2026-06-01",
+       "value": 293977
+      },
+      {
+       "date": "2026-07-01",
+       "value": 272979
+      },
+      {
+       "date": "2026-08-01",
+       "value": 187210
+      },
+      {
+       "date": "2026-09-01",
+       "value": 195066
+      },
+      {
+       "date": "2026-10-01",
+       "value": 323940
+      },
+      {
+       "date": "2026-11-01",
+       "value": 290652
+      }
+     ],
+     "abaSearchVolume": [
+      {
+       "date": "2025-11-01",
+       "value": 800
+      },
+      {
+       "date": "2025-12-01",
+       "value": 471
+      },
+      {
+       "date": "2026-01-01",
+       "value": 759
+      },
+      {
+       "date": "2026-02-01",
+       "value": 279
+      },
+      {
+       "date": "2026-03-01",
+       "value": 802
+      },
+      {
+       "date": "2026-04-01",
+       "value": 504
+      },
+      {
+       "date": "2026-05-01",
+       "value": 1
+      },
+      {
+       "date": "2026-06-01",
+       "value": 444
+      },
+      {
+       "date": "2026-07-01",
+       "value": 544
+      },
+      {
+       "date": "2026-08-01",
+       "value": 920
+      },
+      {
+       "date": "2026-09-01",
+       "value": 874
+      },
+      {
+       "date": "2026-10-01",
+       "value": 1
+      },
+      {
+       "date": "2026-11-01",
+       "value": 462
+      }
+     ],
+     "top3ClickShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.1818
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.1698
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.25
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.2904
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.2884
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.33340000000000003
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.2593
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.3889
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.15389999999999998
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.1635
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.28300000000000003
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.28200000000000003
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.2244
+      }
+     ],
+     "top3ConversionShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.1154
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.16670000000000001
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.0
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.0
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.0
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.0
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.0
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.25
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.0
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.0
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.2858
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.0
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "keyword": "pot holder",
+   "source": "aba",
+   "searches": 1067,
+   "impressions": 31823,
+   "clicks": 532,
+   "purchases": 515,
+   "purchaseRate": 0.48330000042915344,
+   "avgPrice": 7.99,
+   "searchRank": 172390,
+   "searchRankGrowthRate": -0.0471,
+   "top3Asins": [
+    "B0GVNG99VX",
+    "B0G3YGK8X8",
+    "B0HCC9MPN7"
+   ],
+   "top3ClickShare": [
+    0.1243,
+    0.0562,
+    0.0533
+   ],
+   "verdict": "PASS",
+   "note": "月搜索1067，均价£7.99，Top3点击集中度23%，购买率48.33%，排名环比-0.0%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "pot holder",
+    "marketplace": "UK",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [
+      {
+       "date": "2025-11-01",
+       "value": 141576
+      },
+      {
+       "date": "2025-12-01",
+       "value": 146046
+      },
+      {
+       "date": "2026-01-01",
+       "value": 140416
+      },
+      {
+       "date": "2026-02-01",
+       "value": 206414
+      },
+      {
+       "date": "2026-03-01",
+       "value": 162228
+      },
+      {
+       "date": "2026-04-01",
+       "value": 149105
+      },
+      {
+       "date": "2026-05-01",
+       "value": 196311
+      },
+      {
+       "date": "2026-06-01",
+       "value": 311545
+      },
+      {
+       "date": "2026-07-01",
+       "value": 222405
+      },
+      {
+       "date": "2026-08-01",
+       "value": 153752
+      },
+      {
+       "date": "2026-09-01",
+       "value": 137624
+      },
+      {
+       "date": "2026-10-01",
+       "value": 164632
+      },
+      {
+       "date": "2026-11-01",
+       "value": 172390
+      }
+     ],
+     "abaSearchVolume": [
+      {
+       "date": "2025-11-01",
+       "value": 1381
+      },
+      {
+       "date": "2025-12-01",
+       "value": 1231
+      },
+      {
+       "date": "2026-01-01",
+       "value": 1335
+      },
+      {
+       "date": "2026-02-01",
+       "value": 818
+      },
+      {
+       "date": "2026-03-01",
+       "value": 1144
+      },
+      {
+       "date": "2026-04-01",
+       "value": 1234
+      },
+      {
+       "date": "2026-05-01",
+       "value": 868
+      },
+      {
+       "date": "2026-06-01",
+       "value": 357
+      },
+      {
+       "date": "2026-07-01",
+       "value": 749
+      },
+      {
+       "date": "2026-08-01",
+       "value": 1305
+      },
+      {
+       "date": "2026-09-01",
+       "value": 1319
+      },
+      {
+       "date": "2026-10-01",
+       "value": 1233
+      },
+      {
+       "date": "2026-11-01",
+       "value": 1067
+      }
+     ],
+     "top3ClickShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.1936
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.1875
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.2092
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.2708
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.2036
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.262
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.2885
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.20579999999999998
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.375
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.1979
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.2222
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.2077
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.2338
+      }
+     ],
+     "top3ConversionShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.129
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.1459
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.17099999999999999
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.5715
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.15009999999999998
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.1864
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.0833
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.2
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.23070000000000002
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.14279999999999998
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.1392
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.10770000000000002
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.1286
+      }
+     ]
+    }
+   }
+  },
+  {
+   "keyword": "valentine balloon",
+   "source": "related",
+   "relatedTop": [
+    {
+     "kw": "valentines day balloon",
+     "searches": null,
+     "purchaseRate": null
+    },
+    {
+     "kw": "valentines banners and balloons",
+     "searches": null,
+     "purchaseRate": null
+    },
+    {
+     "kw": "valentines helium balloons",
+     "searches": null,
+     "purchaseRate": null
+    }
+   ],
+   "verdict": "NO_DATA",
+   "note": "ABA 无收录，相关词扩展也无数据——需求太小或词太窄"
+  },
+  {
+   "keyword": "love heart decoration",
+   "source": "related",
+   "relatedTop": [
+    {
+     "kw": "valentines decorations balloons - 60 pcs valentines day decor valentines balloons latex, mylar red heart balloons i love you balloons with rose petals arch kit",
+     "searches": null,
+     "purchaseRate": null
+    },
+    {
+     "kw": "love tree metal sign heart metal wall decor art",
+     "searches": null,
+     "purchaseRate": null
+    },
+    {
+     "kw": "love heart cake decorations edible",
+     "searches": null,
+     "purchaseRate": null
+    }
+   ],
+   "verdict": "NO_DATA",
+   "note": "ABA 无收录，相关词扩展也无数据——需求太小或词太窄"
+  }
+ ]
+}
