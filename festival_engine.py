@@ -515,7 +515,7 @@ def generate_festival_html(festivals):
                     
                     ali_html = ''
                     if search_term:
-                        encoded_term = urllib.parse.quote(search_term, encoding='gbk', safe='')
+                        encoded_term = urllib.parse.quote(search_term, encoding='gbk', safe='', errors='replace')
                         ali_html = (f'<a class="kw-link ali" rel="noopener noreferrer" '
                                     f'href="https://s.1688.com/selloffer/offer_search.htm?keywords={encoded_term}" '
                                     f'target="_blank">🏭 {htmlmod.escape(search_term)}</a>')
