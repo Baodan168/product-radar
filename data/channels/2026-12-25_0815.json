@@ -1,0 +1,2070 @@
+{
+  "scan_date": "2026-12-25",
+  "scan_time": "08:15",
+  "scan_ts": "2026-12-25_0815",
+  "stats": {
+    "total_scanned": 333,
+    "passed_filter": 16,
+    "rejected": 308,
+    "channels": {
+      "temu_trending": 14,
+      "hotukdeals": 12,
+      "tiktok_verified": 13,
+      "multi_source": 14,
+      "youtube_review": 14,
+      "new_releases": 4,
+      "etsy_trending": 12,
+      "keyword_search": 12,
+      "event_product": 3
+    },
+    "detail_reject": {
+      "重量超标": 11,
+      "尺寸超标": 2
+    },
+    "theme_trimmed": [
+      {
+        "asin": "B07WVQC98L",
+        "name": "RONDURE Stainless Steel Herb Stripper, 8 Hole Sizes, Ideal for Kale, Parsley, Cilantro, Thyme, Rosemary, Oregano, Mustar"
+      },
+      {
+        "asin": "B0FJ1WJB5C",
+        "name": "Wooden Vegetable Leaf Separator, Pottery Herb Stripper Tool Supplies, Fun Kitchen Gadgets, Exquisite Herb Stripper Bowl "
+      },
+      {
+        "asin": "B0C42YJMR1",
+        "name": "AHANDMAKER White Blank Wall Mounted Medal Hanger Display Holder | Easy to Install Wall Mounted Design, Fits All Sports R"
+      },
+      {
+        "asin": "B0FG26Z3F9",
+        "name": "Pipe Cleaners for Craft Flowers 400pcs, 4 Colors Pipe Cleaners Flower Fuzzy | Stick Craft Supplies Kit Gift Chenille Ste"
+      },
+      {
+        "asin": "B0C8N1HGDV",
+        "name": "Pumtus 15 Pack Flower Handbag Box with Metal Chain, Paper Purse Gift Bags | Water-Resistant Cardboard Bouquet Carrier fo"
+      },
+      {
+        "asin": "B0F66WY3G5",
+        "name": "Flower Boxes for Bouquets, 8 Pcs Flower Bouquet Box Kraft Paper Flowers Bags Square Soap Flowers Bouquet Handbag Floral "
+      },
+      {
+        "asin": "B0DDGKX372",
+        "name": "INFUNLY 12Sets DIY Flower Crowns Making Kit Handmade DIY Wreath Kit Floral Crown Garland Kit Make Your Own Flower Wreath"
+      }
+    ],
+    "trend_categories": {
+      "lighting": 100,
+      "crafts": 94,
+      "phone": 90,
+      "seasonal": 90,
+      "kitchen": 77,
+      "office": 73
+    },
+    "supply_demand": {
+      "office": {
+        "ratio": 13.0,
+        "demand": 73,
+        "supply": 277,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "lighting": {
+        "ratio": 10.5,
+        "demand": 100,
+        "supply": 13977,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "pets": {
+        "ratio": 5.9,
+        "demand": 69,
+        "supply": 124819,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "garden": {
+        "ratio": 5.4,
+        "demand": 61,
+        "supply": 85051,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "cleaning": {
+        "ratio": 3.7,
+        "demand": 36,
+        "supply": 14806,
+        "label": "💧 浅蓝海",
+        "level": "light_blue"
+      },
+      "kitchen": {
+        "ratio": 0,
+        "demand": 77,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "car": {
+        "ratio": 0,
+        "demand": 65,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "beauty": {
+        "ratio": 0,
+        "demand": 53,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      }
+    },
+    "divergences": {
+      "kitchen": {
+        "current_heat": 100,
+        "previous_heat": 100,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-24_0815",
+          "2026-12-24_1710"
+        ]
+      },
+      "car": {
+        "current_heat": 60,
+        "previous_heat": 58,
+        "heat_change_pct": 3.4,
+        "direction": "stable",
+        "dates": [
+          "2026-12-24_0815",
+          "2026-12-24_1710"
+        ]
+      },
+      "lighting": {
+        "current_heat": 100,
+        "previous_heat": 65,
+        "heat_change_pct": 53.8,
+        "direction": "rising",
+        "dates": [
+          "2026-12-24_0815",
+          "2026-12-24_1710"
+        ]
+      },
+      "crafts": {
+        "current_heat": 97,
+        "previous_heat": 75,
+        "heat_change_pct": 29.3,
+        "direction": "stable",
+        "dates": [
+          "2026-12-24_0815",
+          "2026-12-24_1710"
+        ]
+      },
+      "beauty": {
+        "current_heat": 42,
+        "previous_heat": 45,
+        "heat_change_pct": -6.7,
+        "direction": "stable",
+        "dates": [
+          "2026-12-24_0815",
+          "2026-12-24_1710"
+        ]
+      },
+      "seasonal": {
+        "current_heat": 65,
+        "previous_heat": 82,
+        "heat_change_pct": -20.7,
+        "direction": "falling",
+        "dates": [
+          "2026-12-24_0815",
+          "2026-12-24_1710"
+        ]
+      },
+      "pets": {
+        "current_heat": 97,
+        "previous_heat": 68,
+        "heat_change_pct": 42.6,
+        "direction": "rising",
+        "dates": [
+          "2026-12-24_0815",
+          "2026-12-24_1710"
+        ]
+      },
+      "travel": {
+        "current_heat": 60,
+        "previous_heat": 35,
+        "heat_change_pct": 71.4,
+        "direction": "rising",
+        "dates": [
+          "2026-12-24_0815",
+          "2026-12-24_1710"
+        ]
+      },
+      "baby": {
+        "current_heat": 9,
+        "previous_heat": 7,
+        "heat_change_pct": 28.6,
+        "direction": "stable",
+        "dates": [
+          "2026-12-24_0815",
+          "2026-12-24_1710"
+        ]
+      },
+      "kitchen_gadgets": {
+        "current_heat": 9,
+        "previous_heat": 20,
+        "heat_change_pct": -55.0,
+        "direction": "falling",
+        "dates": [
+          "2026-12-24_0815",
+          "2026-12-24_1710"
+        ]
+      },
+      "eco": {
+        "current_heat": 83,
+        "previous_heat": 75,
+        "heat_change_pct": 10.7,
+        "direction": "stable",
+        "dates": [
+          "2026-12-24_0815",
+          "2026-12-24_1710"
+        ]
+      },
+      "office": {
+        "current_heat": 56,
+        "previous_heat": 58,
+        "heat_change_pct": -3.4,
+        "direction": "stable",
+        "dates": [
+          "2026-12-24_0815",
+          "2026-12-24_1710"
+        ]
+      },
+      "bathroom": {
+        "current_heat": 14,
+        "previous_heat": 42,
+        "heat_change_pct": -66.7,
+        "direction": "falling",
+        "dates": [
+          "2026-12-24_0815",
+          "2026-12-24_1710"
+        ]
+      },
+      "bedding": {
+        "current_heat": 65,
+        "previous_heat": 45,
+        "heat_change_pct": 44.4,
+        "direction": "rising",
+        "dates": [
+          "2026-12-24_0815",
+          "2026-12-24_1710"
+        ]
+      },
+      "home decor": {
+        "current_heat": 60,
+        "previous_heat": 65,
+        "heat_change_pct": -7.7,
+        "direction": "stable",
+        "dates": [
+          "2026-12-24_0815",
+          "2026-12-24_1710"
+        ]
+      },
+      "storage": {
+        "current_heat": 33,
+        "previous_heat": 32,
+        "heat_change_pct": 3.1,
+        "direction": "stable",
+        "dates": [
+          "2026-12-24_0815",
+          "2026-12-24_1710"
+        ]
+      },
+      "phone": {
+        "current_heat": 47,
+        "previous_heat": 95,
+        "heat_change_pct": -50.5,
+        "direction": "falling",
+        "dates": [
+          "2026-12-24_0815",
+          "2026-12-24_1710"
+        ]
+      },
+      "garden": {
+        "current_heat": 60,
+        "previous_heat": 58,
+        "heat_change_pct": 3.4,
+        "direction": "stable",
+        "dates": [
+          "2026-12-24_0815",
+          "2026-12-24_1710"
+        ]
+      },
+      "sports": {
+        "current_heat": 14,
+        "previous_heat": 25,
+        "heat_change_pct": -44.0,
+        "direction": "falling",
+        "dates": [
+          "2026-12-24_0815",
+          "2026-12-24_1710"
+        ]
+      },
+      "cleaning": {
+        "current_heat": 9,
+        "previous_heat": 38,
+        "heat_change_pct": -76.3,
+        "direction": "falling",
+        "dates": [
+          "2026-12-24_0815",
+          "2026-12-24_1710"
+        ]
+      }
+    },
+    "gap_opportunities": 11
+  },
+  "products": [
+    {
+      "asin": "B0H4V2NM2W",
+      "name": "JADUFHU Koala Pencil Case, Soft Silicone Stand Up Pen Case, Holds 15 Pens | Cute Koala Pencil Case,Multi Functional Pen ",
+      "price": 9.16,
+      "reviews": 0,
+      "rating": 0,
+      "rank": 16,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 reviews",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0H4V2NM2W",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/51Rg8evnD2L._AC_UL300_SR300,200_.jpg",
+      "sources": [
+        "Temu热销",
+        "TikTok趋势",
+        "HotUKDeals热帖",
+        "YouTube种草"
+      ],
+      "profit_margin": 0.316,
+      "net_profit": 2.9,
+      "cost_breakdown": {
+        "vat": 1.53,
+        "commission": 1.37,
+        "fba": 1.46,
+        "ads": 0.92,
+        "returns": 0.18,
+        "sourcing": 0.8,
+        "total_cost": 6.26
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 20,
+      "sd_label": "🌊 深蓝海",
+      "sd_info": {
+        "ratio": 13.0,
+        "demand": 73,
+        "supply": 277,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "YouTube"
+      ],
+      "internal_sources": [
+        "新品榜"
+      ],
+      "score": 155,
+      "score_breakdown": {
+        "🆕 新品榜": 20,
+        "🎵 TikTok": 20,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(phone)": 23,
+        "⏳ 待验证": -8,
+        "💰 高利润": 8,
+        "🌊 深蓝海": 20,
+        "⚠️ 未验证": -8
+      },
+      "stars": 5,
+      "is_new": false,
+      "first_seen": "2026-12-24",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "temu_trending",
+        "hotukdeals",
+        "tiktok_verified",
+        "multi_source",
+        "youtube_review",
+        "new_releases"
+      ]
+    },
+    {
+      "asin": "B0HRK7T7VX",
+      "name": "Retractable Id Badge Holder, 1 Piece, Transparent Vertical Card Holder with Reel and Carabiner Clip",
+      "price": 6.66,
+      "reviews": 0,
+      "rating": 0,
+      "rank": 2,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 reviews",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0HRK7T7VX",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/517QW37y9eL._AC_UL300_SR300,200_.jpg",
+      "sources": [
+        "Temu热销",
+        "TikTok趋势",
+        "HotUKDeals热帖",
+        "YouTube种草"
+      ],
+      "profit_margin": 0.224,
+      "net_profit": 1.49,
+      "cost_breakdown": {
+        "vat": 1.11,
+        "commission": 1.0,
+        "fba": 1.46,
+        "ads": 0.67,
+        "returns": 0.13,
+        "sourcing": 0.8,
+        "total_cost": 5.17
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 20,
+      "sd_label": "🌊 深蓝海",
+      "sd_info": {
+        "ratio": 13.0,
+        "demand": 73,
+        "supply": 277,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "YouTube"
+      ],
+      "internal_sources": [
+        "新品榜"
+      ],
+      "score": 132,
+      "score_breakdown": {
+        "🆕 新品榜": 20,
+        "🎵 TikTok": 20,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "📈 趋势(car)": 8,
+        "⏳ 待验证": -8,
+        "🌊 深蓝海": 20,
+        "⚠️ 未验证": -8
+      },
+      "stars": 5,
+      "is_new": false,
+      "first_seen": "2026-12-24",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "temu_trending",
+        "hotukdeals",
+        "tiktok_verified",
+        "multi_source",
+        "youtube_review",
+        "new_releases"
+      ]
+    },
+    {
+      "asin": "B08BG1TM3C",
+      "name": "Herb Stripper Stainless Steel Kitchen Herb Leaf Stripping Tool | Metal Herb Pealer, LooseLeaf Kale Razor, For Kale, Char",
+      "price": 10.5,
+      "reviews": 45,
+      "rating": 4.1,
+      "rank": 9,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "45 reviews, 4.1★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B08BG1TM3C",
+      "image_url": "https://m.media-amazon.com/images/I/71thzX4q+vL._AC_UL320_.jpg",
+      "keyword_source": "discovery",
+      "matched_keyword": "herb stripper leaf stripping tool",
+      "sources": [
+        "趋势发现",
+        "TikTok趋势",
+        "Etsy趋势",
+        "Temu热销",
+        "HotUKDeals热帖",
+        "YouTube种草"
+      ],
+      "profit_margin": 0.348,
+      "net_profit": 3.65,
+      "cost_breakdown": {
+        "vat": 1.75,
+        "commission": 1.57,
+        "fba": 1.46,
+        "ads": 1.05,
+        "returns": 0.21,
+        "sourcing": 0.8,
+        "total_cost": 6.85
+      },
+      "off_season": false,
+      "verify_status": "verified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 142,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(kitchen)": 23,
+        "🟢 低竞争": 10,
+        "💰 高利润": 8,
+        "❓ 品类存疑": -5,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-25",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "temu_trending",
+        "etsy_trending",
+        "tiktok_verified",
+        "hotukdeals",
+        "keyword_search",
+        "multi_source",
+        "youtube_review"
+      ]
+    },
+    {
+      "asin": "B09SVJ1MY2",
+      "name": "Tala Garlic Press and Herb Stripper, Stainless Steel, Easy Clean, No Waste Garlic Crusher, Food Prep Essential, Metallic",
+      "price": 7.46,
+      "reviews": 32,
+      "rating": 4.4,
+      "rank": 14,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "32 reviews, 4.4★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B09SVJ1MY2",
+      "image_url": "https://m.media-amazon.com/images/I/71uPF6IQ05L._AC_UL320_.jpg",
+      "keyword_source": "discovery",
+      "matched_keyword": "herb stripper leaf stripping tool",
+      "sources": [
+        "趋势发现",
+        "TikTok趋势",
+        "Etsy趋势",
+        "Temu热销",
+        "HotUKDeals热帖",
+        "YouTube种草"
+      ],
+      "profit_margin": 0.26,
+      "net_profit": 1.94,
+      "cost_breakdown": {
+        "vat": 1.25,
+        "commission": 1.12,
+        "fba": 1.46,
+        "ads": 0.75,
+        "returns": 0.15,
+        "sourcing": 0.8,
+        "total_cost": 5.52
+      },
+      "off_season": false,
+      "verify_status": "verified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 138,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(lighting)": 23,
+        "🟢 低竞争": 10,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-25",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "temu_trending",
+        "etsy_trending",
+        "tiktok_verified",
+        "hotukdeals",
+        "keyword_search",
+        "multi_source",
+        "youtube_review"
+      ]
+    },
+    {
+      "asin": "B0FVSQ6RMB",
+      "name": "Wooden Vegetable Leaf Separator, Pottery Herb Stripper Tool Supplies, Fun Kitchen Gadgets, Exquisite Herb Stripper Bowl ",
+      "price": 9.16,
+      "reviews": 137,
+      "rating": 4.4,
+      "rank": 3,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "137 reviews, 4.4★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0FVSQ6RMB",
+      "image_url": "https://m.media-amazon.com/images/I/71uCDvnSWcL._AC_UL320_.jpg",
+      "keyword_source": "discovery",
+      "matched_keyword": "herb stripper leaf stripping tool",
+      "sources": [
+        "趋势发现",
+        "TikTok趋势",
+        "Etsy趋势",
+        "Temu热销",
+        "HotUKDeals热帖",
+        "YouTube种草"
+      ],
+      "profit_margin": 0.316,
+      "net_profit": 2.9,
+      "cost_breakdown": {
+        "vat": 1.53,
+        "commission": 1.37,
+        "fba": 1.46,
+        "ads": 0.92,
+        "returns": 0.18,
+        "sourcing": 0.8,
+        "total_cost": 6.26
+      },
+      "off_season": false,
+      "verify_status": "verified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 137,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(kitchen)": 23,
+        "🟡 中等竞争": 5,
+        "💰 高利润": 8,
+        "❓ 品类存疑": -5,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-25",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "temu_trending",
+        "etsy_trending",
+        "tiktok_verified",
+        "hotukdeals",
+        "keyword_search",
+        "multi_source",
+        "youtube_review"
+      ]
+    },
+    {
+      "asin": "B07TCSGTKX",
+      "name": "Qktxktzy Medal Hangers for Runners Medal Holder Display Run Now Wine Later Black Running Gifts",
+      "price": 10.82,
+      "reviews": 92,
+      "rating": 4.5,
+      "rank": 11,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "92 reviews, 4.5★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B07TCSGTKX",
+      "image_url": "https://m.media-amazon.com/images/I/71kd6xoyX4L._AC_UL320_.jpg",
+      "keyword_source": "discovery",
+      "matched_keyword": "medal hanger wall display rack",
+      "sources": [
+        "趋势发现",
+        "TikTok趋势",
+        "Etsy趋势",
+        "Temu热销",
+        "HotUKDeals热帖",
+        "YouTube种草"
+      ],
+      "profit_margin": 0.354,
+      "net_profit": 3.83,
+      "cost_breakdown": {
+        "vat": 1.81,
+        "commission": 1.62,
+        "fba": 1.46,
+        "ads": 1.08,
+        "returns": 0.22,
+        "sourcing": 0.8,
+        "total_cost": 6.99
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 138,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(phone)": 23,
+        "🟡 中等竞争": 5,
+        "⭐ 高评分": 5,
+        "💰 超高利润": 12,
+        "❓ 品类存疑": -5,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-25",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "temu_trending",
+        "etsy_trending",
+        "tiktok_verified",
+        "hotukdeals",
+        "keyword_search",
+        "multi_source",
+        "youtube_review"
+      ]
+    },
+    {
+      "asin": "B0D59Q38TQ",
+      "name": "CREATCABIN Soccer Medal Hangers Medal Holders Display Metal Small Medal Rack Organizer Plaques Hanger Black Football Wal",
+      "price": 9.49,
+      "reviews": 53,
+      "rating": 4.5,
+      "rank": 18,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "53 reviews, 4.5★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0D59Q38TQ",
+      "image_url": "https://m.media-amazon.com/images/I/71vTINz6o5L._AC_UL320_.jpg",
+      "keyword_source": "discovery",
+      "matched_keyword": "medal hanger wall display rack",
+      "sources": [
+        "趋势发现",
+        "Temu热销",
+        "TikTok趋势",
+        "HotUKDeals热帖",
+        "YouTube种草"
+      ],
+      "profit_margin": 0.325,
+      "net_profit": 3.08,
+      "cost_breakdown": {
+        "vat": 1.58,
+        "commission": 1.42,
+        "fba": 1.46,
+        "ads": 0.95,
+        "returns": 0.19,
+        "sourcing": 0.8,
+        "total_cost": 6.41
+      },
+      "off_season": false,
+      "verify_status": "verified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 136,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(phone)": 23,
+        "🟡 中等竞争": 5,
+        "⭐ 高评分": 5,
+        "💰 高利润": 8,
+        "❓ 品类存疑": -5,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-25",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "temu_trending",
+        "hotukdeals",
+        "tiktok_verified",
+        "keyword_search",
+        "multi_source",
+        "youtube_review"
+      ]
+    },
+    {
+      "asin": "B0DY7L8F7J",
+      "name": "SUPERDANT 3 Rows Medals Display Hanger Sports Medal Holder Minimalist Design Rack Hooks Race Awards Ribbon Organizer",
+      "price": 10.69,
+      "reviews": 36,
+      "rating": 4.6,
+      "rank": 5,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "36 reviews, 4.6★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0DY7L8F7J",
+      "image_url": "https://m.media-amazon.com/images/I/710k6vrUOuL._AC_UL320_.jpg",
+      "keyword_source": "discovery",
+      "matched_keyword": "medal hanger wall display rack",
+      "sources": [
+        "趋势发现",
+        "Temu热销",
+        "TikTok趋势",
+        "HotUKDeals热帖",
+        "YouTube种草"
+      ],
+      "profit_margin": 0.352,
+      "net_profit": 3.76,
+      "cost_breakdown": {
+        "vat": 1.79,
+        "commission": 1.6,
+        "fba": 1.46,
+        "ads": 1.07,
+        "returns": 0.21,
+        "sourcing": 0.8,
+        "total_cost": 6.93
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 114,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🟢 低竞争": 10,
+        "⭐ 高评分": 5,
+        "💰 超高利润": 12,
+        "❓ 品类存疑": -5,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-25",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "temu_trending",
+        "hotukdeals",
+        "tiktok_verified",
+        "keyword_search",
+        "multi_source",
+        "youtube_review"
+      ]
+    },
+    {
+      "asin": "B0HD6NH5NS",
+      "name": "Eternal Rose Preserved Flower, Single Red Roses Bouquet Gifts for Women | Real Rose Fresh Flower Gifts, Girlfriend Wife ",
+      "price": 12.49,
+      "reviews": 18,
+      "rating": 4.2,
+      "rank": 22,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "18 reviews, 4.2★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0HD6NH5NS",
+      "image_url": "https://m.media-amazon.com/images/I/71aLQsQTwJL._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "preserved rose",
+      "festival_event": "情人节",
+      "festival_icon": "💝",
+      "festival_deadline": "2026-12-29",
+      "is_event": false,
+      "sources": [
+        "📅 情人节",
+        "Etsy趋势",
+        "TikTok趋势",
+        "Temu热销",
+        "YouTube种草"
+      ],
+      "profit_margin": 0.382,
+      "net_profit": 4.77,
+      "cost_breakdown": {
+        "vat": 2.09,
+        "commission": 1.87,
+        "fba": 1.46,
+        "ads": 1.25,
+        "returns": 0.25,
+        "sourcing": 0.8,
+        "total_cost": 7.72
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 137,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(seasonal)": 23,
+        "✨ 热词": 6,
+        "🌊 蓝海": 15,
+        "💰 超高利润": 12,
+        "❓ 品类存疑": -5,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-25",
+      "is_multi": true,
+      "channel_tags": [
+        "temu_trending",
+        "etsy_trending",
+        "tiktok_verified",
+        "keyword_search",
+        "multi_source",
+        "youtube_review"
+      ]
+    },
+    {
+      "asin": "B08SVYSD5R",
+      "name": "Yardwe Artificial Rose Glass Dome, Yellow Forever Flower Ornament | Romantic Floral Display, Decorative Glass Cover for ",
+      "price": 9.09,
+      "reviews": 58,
+      "rating": 4.2,
+      "rank": 36,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "58 reviews, 4.2★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B08SVYSD5R",
+      "image_url": "https://m.media-amazon.com/images/I/71q0l-aKRsL._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "preserved rose",
+      "festival_event": "情人节",
+      "festival_icon": "💝",
+      "festival_deadline": "2026-12-29",
+      "is_event": false,
+      "sources": [
+        "📅 情人节",
+        "Temu热销",
+        "HotUKDeals热帖",
+        "Etsy趋势",
+        "YouTube种草"
+      ],
+      "profit_margin": 0.314,
+      "net_profit": 2.86,
+      "cost_breakdown": {
+        "vat": 1.52,
+        "commission": 1.36,
+        "fba": 1.46,
+        "ads": 0.91,
+        "returns": 0.18,
+        "sourcing": 0.8,
+        "total_cost": 6.23
+      },
+      "off_season": false,
+      "verify_status": "verified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 127,
+      "score_breakdown": {
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(crafts)": 23,
+        "🟡 中等竞争": 5,
+        "💰 高利润": 8,
+        "❓ 品类存疑": -5,
+        "🌴 当季(winter)": 10,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-25",
+      "is_multi": true,
+      "channel_tags": [
+        "temu_trending",
+        "etsy_trending",
+        "hotukdeals",
+        "keyword_search",
+        "multi_source",
+        "youtube_review"
+      ]
+    },
+    {
+      "asin": "B0FVSHVKT4",
+      "name": "Pipe Cleaner Flower Kit - Pipe Cleaners, Craft Flowers, Great for Classroom and Home Use, Handmade Plush Decorative Craf",
+      "price": 6.66,
+      "reviews": 14,
+      "rating": 4.4,
+      "rank": 25,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "14 reviews, 4.4★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0FVSHVKT4",
+      "image_url": "https://m.media-amazon.com/images/I/71jE9hiW1zL._AC_UL320_.jpg",
+      "keyword_source": "discovery",
+      "matched_keyword": "pipe cleaners craft flowers supplies",
+      "sources": [
+        "趋势发现",
+        "TikTok趋势",
+        "Etsy趋势",
+        "Temu热销",
+        "HotUKDeals热帖",
+        "YouTube种草"
+      ],
+      "profit_margin": 0.224,
+      "net_profit": 1.49,
+      "cost_breakdown": {
+        "vat": 1.11,
+        "commission": 1.0,
+        "fba": 1.46,
+        "ads": 0.67,
+        "returns": 0.13,
+        "sourcing": 0.8,
+        "total_cost": 5.17
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 118,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🌊 蓝海": 15,
+        "❓ 品类存疑": -5,
+        "🌴 当季(winter)": 10,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-25",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "temu_trending",
+        "etsy_trending",
+        "tiktok_verified",
+        "hotukdeals",
+        "keyword_search",
+        "multi_source",
+        "youtube_review"
+      ]
+    },
+    {
+      "asin": "B0H9QBPZ2L",
+      "name": "Outside Tap Cover Frost Protector 2-Packs, Garden Tap Insulation Cover | 22cm W x 15cm, Thick Waterproof Tap Jacket, Fro",
+      "price": 6.66,
+      "reviews": 78,
+      "rating": 4.3,
+      "rank": 11,
+      "category": "Garden",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "78 reviews, 4.3★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0H9QBPZ2L",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/815-9Nh2AKL._AC_UL300_SR300,200_.jpg",
+      "sources": [
+        "Etsy趋势"
+      ],
+      "profit_margin": 0.224,
+      "net_profit": 1.49,
+      "cost_breakdown": {
+        "vat": 1.11,
+        "commission": 1.0,
+        "fba": 1.46,
+        "ads": 0.67,
+        "returns": 0.13,
+        "sourcing": 0.8,
+        "total_cost": 5.17
+      },
+      "off_season": false,
+      "verify_status": "verified",
+      "sd_score": 20,
+      "sd_label": "🌊 深蓝海",
+      "sd_info": {
+        "ratio": 5.4,
+        "demand": 61,
+        "supply": 85051,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "weak",
+      "signal_label": "🟡 弱信号",
+      "external_sources": [
+        "Etsy"
+      ],
+      "internal_sources": [
+        "新品榜"
+      ],
+      "score": 89,
+      "score_breakdown": {
+        "🆕 新品榜": 20,
+        "🎨 Etsy": 6,
+        "📈 趋势(garden)": 8,
+        "🟡 中等竞争": 5,
+        "🌊 深蓝海": 20
+      },
+      "stars": 4,
+      "is_new": false,
+      "first_seen": "2026-12-23",
+      "is_event": false,
+      "channel_tags": [
+        "new_releases",
+        "etsy_trending"
+      ]
+    },
+    {
+      "asin": "B0HJ229NK6",
+      "name": "Oakdale Fat Ball Feeder for Birds - With large catch-tray to collect crumbs and stops them falling to the ground, | Easy",
+      "price": 6.24,
+      "reviews": 37,
+      "rating": 4.4,
+      "rank": 13,
+      "category": "Garden",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "37 reviews, 4.4★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0HJ229NK6",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61HmDW1KrLL._AC_UL300_SR300,200_.jpg",
+      "sources": [
+        "Etsy趋势"
+      ],
+      "profit_margin": 0.201,
+      "net_profit": 1.25,
+      "cost_breakdown": {
+        "vat": 1.04,
+        "commission": 0.94,
+        "fba": 1.46,
+        "ads": 0.62,
+        "returns": 0.12,
+        "sourcing": 0.8,
+        "total_cost": 4.99
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 20,
+      "sd_label": "🌊 深蓝海",
+      "sd_info": {
+        "ratio": 5.4,
+        "demand": 61,
+        "supply": 85051,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "weak",
+      "signal_label": "🟡 弱信号",
+      "external_sources": [
+        "Etsy"
+      ],
+      "internal_sources": [
+        "新品榜"
+      ],
+      "score": 86,
+      "score_breakdown": {
+        "🆕 新品榜": 20,
+        "🎨 Etsy": 6,
+        "📈 趋势(pets)": 8,
+        "🟢 低竞争": 10,
+        "🌊 深蓝海": 20,
+        "⚠️ 未验证": -8
+      },
+      "stars": 4,
+      "is_new": false,
+      "first_seen": "2026-12-21",
+      "is_event": false,
+      "channel_tags": [
+        "new_releases",
+        "etsy_trending"
+      ]
+    },
+    {
+      "asin": "B0CLRXNS4H",
+      "name": "3pcs Grapevine Wreath Base, 20 cm Wreath Ring | DIY Making Kit Wreaths to Decorate for Christmas Halloween Easter",
+      "price": 8.32,
+      "reviews": 45,
+      "rating": 4.0,
+      "rank": 29,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "45 reviews, 4.0★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0CLRXNS4H",
+      "image_url": "https://m.media-amazon.com/images/I/71lXmNkgSbL._AC_UL320_.jpg",
+      "keyword_source": "discovery",
+      "matched_keyword": "wreath making kit dried flowers",
+      "sources": [
+        "趋势发现",
+        "TikTok趋势",
+        "Etsy趋势",
+        "Temu热销",
+        "HotUKDeals热帖",
+        "YouTube种草"
+      ],
+      "profit_margin": 0.291,
+      "net_profit": 2.42,
+      "cost_breakdown": {
+        "vat": 1.39,
+        "commission": 1.25,
+        "fba": 1.46,
+        "ads": 0.83,
+        "returns": 0.17,
+        "sourcing": 0.8,
+        "total_cost": 5.9
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 132,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(seasonal)": 23,
+        "🟢 低竞争": 10,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "🌴 当季(winter)": 10,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "🎯 事件过密": -8,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-25",
+      "is_multi": true,
+      "is_event": true,
+      "channel_tags": [
+        "temu_trending",
+        "etsy_trending",
+        "tiktok_verified",
+        "hotukdeals",
+        "keyword_search",
+        "multi_source",
+        "youtube_review",
+        "event_product"
+      ]
+    },
+    {
+      "asin": "B0B4G1RYFD",
+      "name": "TSLBW 108 Pieces Christmas Wreath Making Decorations Natural Pine Cone Red Holly Berries Pine Needles Branches Fake Acor",
+      "price": 8.32,
+      "reviews": 193,
+      "rating": 4.1,
+      "rank": 36,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "193 reviews, 4.1★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0B4G1RYFD",
+      "image_url": "https://m.media-amazon.com/images/I/81E0JBJi5DL._AC_UL320_.jpg",
+      "keyword_source": "discovery",
+      "matched_keyword": "wreath making kit dried flowers",
+      "sources": [
+        "趋势发现",
+        "TikTok趋势",
+        "Etsy趋势",
+        "Temu热销",
+        "HotUKDeals热帖",
+        "YouTube种草"
+      ],
+      "profit_margin": 0.291,
+      "net_profit": 2.42,
+      "cost_breakdown": {
+        "vat": 1.39,
+        "commission": 1.25,
+        "fba": 1.46,
+        "ads": 0.83,
+        "returns": 0.17,
+        "sourcing": 0.8,
+        "total_cost": 5.9
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 122,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(seasonal)": 23,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "🌴 当季(winter)": 10,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "🎯 事件过密": -8,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-25",
+      "is_multi": true,
+      "is_event": true,
+      "channel_tags": [
+        "temu_trending",
+        "etsy_trending",
+        "tiktok_verified",
+        "hotukdeals",
+        "keyword_search",
+        "multi_source",
+        "youtube_review",
+        "event_product"
+      ]
+    },
+    {
+      "asin": "B0CN9CZ9HJ",
+      "name": "OOCOME Preserved Red Real Rose Gift Box, Forever Flowers Rose Ring Boxes, Anniversary, Valentines Day, Mothers Day, Chri",
+      "price": 7.49,
+      "reviews": 58,
+      "rating": 4.5,
+      "rank": 23,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "58 reviews, 4.5★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0CN9CZ9HJ",
+      "image_url": "https://m.media-amazon.com/images/I/61NGAw02T7L._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "preserved rose",
+      "festival_event": "情人节",
+      "festival_icon": "💝",
+      "festival_deadline": "2026-12-29",
+      "is_event": true,
+      "sources": [
+        "📅 情人节",
+        "Etsy趋势",
+        "TikTok趋势",
+        "Temu热销",
+        "YouTube种草"
+      ],
+      "profit_margin": 0.261,
+      "net_profit": 1.96,
+      "cost_breakdown": {
+        "vat": 1.25,
+        "commission": 1.12,
+        "fba": 1.46,
+        "ads": 0.75,
+        "returns": 0.15,
+        "sourcing": 0.8,
+        "total_cost": 5.53
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 110,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(seasonal)": 23,
+        "🟡 中等竞争": 5,
+        "⭐ 高评分": 5,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "🎯 事件过密": -8,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-25",
+      "is_multi": true,
+      "channel_tags": [
+        "temu_trending",
+        "etsy_trending",
+        "tiktok_verified",
+        "keyword_search",
+        "multi_source",
+        "youtube_review",
+        "event_product"
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "keyword": "crafts",
+      "category": "crafts",
+      "heat": 94,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "craft",
+        "brush",
+        "art"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "craft knife",
+        "craft supplies",
+        "DIY craft kit",
+        "brush",
+        "art supplies",
+        "paint set",
+        "drawing kit"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 94,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=craft+knife",
+      "url_google": "https://trends.google.com/trends/explore?q=craft+knife&geo=GB"
+    },
+    {
+      "keyword": "phone",
+      "category": "phone",
+      "heat": 90,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "phone",
+        "charger",
+        "holder",
+        "case",
+        "cable"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "phone case",
+        "phone holder",
+        "phone stand",
+        "phone charger",
+        "wireless charger",
+        "car charger",
+        "holder",
+        "case"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 90,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=phone+case",
+      "url_google": "https://trends.google.com/trends/explore?q=phone+case&geo=GB"
+    },
+    {
+      "keyword": "seasonal",
+      "category": "seasonal",
+      "heat": 90,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "christmas",
+        "gift",
+        "halloween"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "christmas decoration",
+        "christmas gift",
+        "christmas stocking",
+        "gift ideas",
+        "gift set",
+        "gift box",
+        "halloween decoration",
+        "halloween costume"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 90,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=christmas+decoration",
+      "url_google": "https://trends.google.com/trends/explore?q=christmas+decoration&geo=GB"
+    },
+    {
+      "keyword": "car",
+      "category": "car",
+      "heat": 65,
+      "score": 66,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "organiser",
+        "motor",
+        "car"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "organiser",
+        "motorcycle accessories",
+        "motorcycle cover",
+        "car accessories",
+        "car organizer",
+        "car phone holder"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 65,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=organiser",
+      "url_google": "https://trends.google.com/trends/explore?q=organiser&geo=GB"
+    },
+    {
+      "keyword": "eco",
+      "category": "eco",
+      "heat": 65,
+      "score": 66,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "sustainable",
+        "eco"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "sustainable products",
+        "eco friendly",
+        "eco products",
+        "reusable bag",
+        "bamboo products"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 65,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=sustainable+products",
+      "url_google": "https://trends.google.com/trends/explore?q=sustainable+products&geo=GB"
+    },
+    {
+      "keyword": "home decor",
+      "category": "home decor",
+      "heat": 61,
+      "score": 65,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "candle",
+        "clock",
+        "decor"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 6,
+      "suggestions": [
+        "candle holder",
+        "scented candle",
+        "candle set",
+        "wall clock",
+        "desk clock",
+        "digital clock",
+        "home decor",
+        "room decor"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 61,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=candle+holder",
+      "url_google": "https://trends.google.com/trends/explore?q=candle+holder&geo=GB"
+    },
+    {
+      "keyword": "beauty",
+      "category": "beauty",
+      "heat": 53,
+      "score": 62,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "skincare",
+        "hair",
+        "organiser",
+        "makeup",
+        "brush"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 5,
+      "suggestions": [
+        "face roller",
+        "gua sha",
+        "face mask",
+        "hair clip",
+        "hair accessories",
+        "hair band",
+        "hair tie",
+        "organiser"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 53,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=face+roller",
+      "url_google": "https://trends.google.com/trends/explore?q=face+roller&geo=GB"
+    },
+    {
+      "keyword": "travel",
+      "category": "travel",
+      "heat": 53,
+      "score": 62,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "packing",
+        "travel",
+        "luggage"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 6,
+      "suggestions": [
+        "packing",
+        "travel",
+        "luggage"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 53,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=packing",
+      "url_google": "https://trends.google.com/trends/explore?q=packing&geo=GB"
+    },
+    {
+      "keyword": "bedding",
+      "category": "bedding",
+      "heat": 44,
+      "score": 59,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "blanket",
+        "duvet",
+        "throw",
+        "pillow",
+        "cushion"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 3,
+      "suggestions": [
+        "blanket",
+        "duvet",
+        "throw",
+        "pillow",
+        "cushion"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 44,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=blanket",
+      "url_google": "https://trends.google.com/trends/explore?q=blanket&geo=GB"
+    },
+    {
+      "keyword": "kitchen",
+      "category": "kitchen",
+      "heat": 77,
+      "score": 55,
+      "gap_level": "moderate",
+      "amazon_count": 3,
+      "amazon_reviews": 0,
+      "evidence": [
+        "kitchen",
+        "gadget",
+        "mug",
+        "organiser"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "kitchen",
+        "gadget",
+        "organiser"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 77,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=kitchen",
+      "url_google": "https://trends.google.com/trends/explore?q=kitchen&geo=GB"
+    },
+    {
+      "keyword": "lighting",
+      "category": "lighting",
+      "heat": 100,
+      "score": 55,
+      "gap_level": "weak",
+      "amazon_count": 4,
+      "amazon_reviews": 13977,
+      "evidence": [
+        "strip",
+        "light",
+        "led",
+        "lamp"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "LED strip",
+        "LED strip light",
+        "RGB strip",
+        "LED light",
+        "fairy lights",
+        "string lights",
+        "LED bulb",
+        "LED panel"
+      ],
+      "sd_info": {
+        "ratio": 10.5,
+        "demand": 100,
+        "supply": 13977,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=LED+strip",
+      "url_google": "https://trends.google.com/trends/explore?q=LED+strip&geo=GB"
+    }
+  ],
+  "trend_summary": {
+    "top_categories": [
+      [
+        "lighting",
+        100
+      ],
+      [
+        "crafts",
+        94
+      ],
+      [
+        "phone",
+        90
+      ],
+      [
+        "seasonal",
+        90
+      ],
+      [
+        "kitchen",
+        77
+      ],
+      [
+        "office",
+        73
+      ]
+    ],
+    "cross_validated": [
+      "kitchen",
+      "car",
+      "lighting",
+      "pets",
+      "beauty",
+      "cleaning",
+      "sports",
+      "crafts",
+      "travel",
+      "phone",
+      "seasonal",
+      "eco",
+      "office",
+      "bedding",
+      "home decor",
+      "garden"
+    ],
+    "demand_keywords": [
+      "amazon discount code",
+      "and today",
+      "any under",
+      "best way to save on",
+      "boots reveals the biggest beauty",
+      "browse electronics",
+      "candle warmer lamps",
+      "cool gadgets",
+      "cool gadgets to have",
+      "cool stuff gadgets"
+    ],
+    "season": "winter",
+    "sources_scanned": [
+      "tiktok",
+      "hotukdeals",
+      "temu",
+      "etsy",
+      "youtube",
+      "google_trends",
+      "reddit",
+      "market_intel"
+    ]
+  }
+}
