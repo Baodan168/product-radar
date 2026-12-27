@@ -6,7 +6,7 @@ from collections import defaultdict
 SITE='UK'
 FX={'UK':'GBP','AU':'AUD','DE':'EUR'}
 IP=r'\b(?:FIFA|Harry Potter|Disney|Pokémon|Marvel|Demon Hunters|officially licensed|LEGO)\b'
-RED=r'\b(?:shampoo|conditioner|hair|body care|cosmetics?|cream|beauty|makeup|skincare|lotion|paste|liquid|lamp|lights?|washing machine|battery|electric|USB|Bluetooth|Leuchte|Lampe|Waschmaschine|Flüssigkeit|Haarpflege)\b|液体|膏体|洗发|护肤|洗衣机|灯具|带电'
+RED=r'\b(?:shampoo|conditioner|hair\s*(?:shampoo|conditioner|oil|mask|serum|spray|treatment|cream|gel|wax|growth|loss|removal|dryer|straightener|curler|clipper|trimmer|dye|vitamin)|body care|cosmetics?|cream|beauty|makeup|skincare|lotion|paste|liquid|lamp|lights?|washing machine|battery|electric|USB|Bluetooth|Leuchte|Lampe|Waschmaschine|Flüssigkeit|Haarpflege)\b|液体|膏体|洗发|护肤|洗衣机|灯具|带电'
 STORE=r'(?<![0-9])[0-9]{3,4}(?=店)'
 ORDER=r'首批|试单|下单\s*\d|备货\s*\d|采购\s*\d|补货\s*\d|海运发货'
 def norm(s):return ' '.join((s or '').casefold().split())
