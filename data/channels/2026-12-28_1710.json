@@ -1,0 +1,1324 @@
+{
+  "scan_date": "2026-12-28",
+  "scan_time": "17:10",
+  "scan_ts": "2026-12-28_1710",
+  "stats": {
+    "total_scanned": 148,
+    "passed_filter": 7,
+    "rejected": 140,
+    "channels": {
+      "youtube_review": 4,
+      "hotukdeals": 7,
+      "temu_trending": 7,
+      "etsy_trending": 6,
+      "keyword_search": 6,
+      "multi_source": 7,
+      "tiktok_verified": 5,
+      "bsr": 1,
+      "event_product": 1
+    },
+    "detail_reject": {},
+    "theme_trimmed": [
+      {
+        "asin": "B0GKGMCPBH",
+        "name": "Kamehame Silicone Egg Rings for Frying 2 Pcs 10cm Egg Moulds for Fried Eggs | 4'' Crumpet Rings Egg Frying Rings Pancake"
+      }
+    ],
+    "trend_categories": {
+      "seasonal": 100,
+      "kitchen": 100,
+      "lighting": 100,
+      "crafts": 93,
+      "pets": 93,
+      "phone": 85
+    },
+    "supply_demand": {
+      "lighting": {
+        "ratio": 15.5,
+        "demand": 100,
+        "supply": 633,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "office": {
+        "ratio": 6.5,
+        "demand": 76,
+        "supply": 113271,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "garden": {
+        "ratio": 5.7,
+        "demand": 67,
+        "supply": 124877,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "cleaning": {
+        "ratio": 4.2,
+        "demand": 50,
+        "supply": 167519,
+        "label": "💧 浅蓝海",
+        "level": "light_blue"
+      },
+      "sports": {
+        "ratio": 4.2,
+        "demand": 28,
+        "supply": 750,
+        "label": "💧 浅蓝海",
+        "level": "light_blue"
+      },
+      "crafts": {
+        "ratio": 0,
+        "demand": 93,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "beauty": {
+        "ratio": 0,
+        "demand": 37,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "home decor": {
+        "ratio": 0,
+        "demand": 76,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      }
+    },
+    "divergences": {
+      "kitchen": {
+        "current_heat": 76,
+        "previous_heat": 94,
+        "heat_change_pct": -19.1,
+        "direction": "stable",
+        "dates": [
+          "2026-12-26_1710",
+          "2026-12-28_0815"
+        ]
+      },
+      "bathroom": {
+        "current_heat": 37,
+        "previous_heat": 48,
+        "heat_change_pct": -22.9,
+        "direction": "falling",
+        "dates": [
+          "2026-12-26_1710",
+          "2026-12-28_0815"
+        ]
+      },
+      "car": {
+        "current_heat": 67,
+        "previous_heat": 61,
+        "heat_change_pct": 9.8,
+        "direction": "stable",
+        "dates": [
+          "2026-12-26_1710",
+          "2026-12-28_0815"
+        ]
+      },
+      "lighting": {
+        "current_heat": 85,
+        "previous_heat": 82,
+        "heat_change_pct": 3.7,
+        "direction": "stable",
+        "dates": [
+          "2026-12-26_1710",
+          "2026-12-28_0815"
+        ]
+      },
+      "pets": {
+        "current_heat": 100,
+        "previous_heat": 82,
+        "heat_change_pct": 22.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-26_1710",
+          "2026-12-28_0815"
+        ]
+      },
+      "travel": {
+        "current_heat": 45,
+        "previous_heat": 44,
+        "heat_change_pct": 2.3,
+        "direction": "stable",
+        "dates": [
+          "2026-12-26_1710",
+          "2026-12-28_0815"
+        ]
+      },
+      "phone": {
+        "current_heat": 85,
+        "previous_heat": 77,
+        "heat_change_pct": 10.4,
+        "direction": "stable",
+        "dates": [
+          "2026-12-26_1710",
+          "2026-12-28_0815"
+        ]
+      },
+      "beauty": {
+        "current_heat": 58,
+        "previous_heat": 61,
+        "heat_change_pct": -4.9,
+        "direction": "stable",
+        "dates": [
+          "2026-12-26_1710",
+          "2026-12-28_0815"
+        ]
+      },
+      "cleaning": {
+        "current_heat": 22,
+        "previous_heat": 17,
+        "heat_change_pct": 29.4,
+        "direction": "stable",
+        "dates": [
+          "2026-12-26_1710",
+          "2026-12-28_0815"
+        ]
+      },
+      "sports": {
+        "current_heat": 32,
+        "previous_heat": 40,
+        "heat_change_pct": -20.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-26_1710",
+          "2026-12-28_0815"
+        ]
+      },
+      "seasonal": {
+        "current_heat": 63,
+        "previous_heat": 57,
+        "heat_change_pct": 10.5,
+        "direction": "stable",
+        "dates": [
+          "2026-12-26_1710",
+          "2026-12-28_0815"
+        ]
+      },
+      "crafts": {
+        "current_heat": 89,
+        "previous_heat": 100,
+        "heat_change_pct": -11.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-26_1710",
+          "2026-12-28_0815"
+        ]
+      },
+      "office": {
+        "current_heat": 80,
+        "previous_heat": 69,
+        "heat_change_pct": 15.9,
+        "direction": "stable",
+        "dates": [
+          "2026-12-26_1710",
+          "2026-12-28_0815"
+        ]
+      },
+      "storage": {
+        "current_heat": 41,
+        "previous_heat": 36,
+        "heat_change_pct": 13.9,
+        "direction": "stable",
+        "dates": [
+          "2026-12-26_1710",
+          "2026-12-28_0815"
+        ]
+      },
+      "garden": {
+        "current_heat": 63,
+        "previous_heat": 65,
+        "heat_change_pct": -3.1,
+        "direction": "stable",
+        "dates": [
+          "2026-12-26_1710",
+          "2026-12-28_0815"
+        ]
+      },
+      "baby": {
+        "current_heat": 28,
+        "previous_heat": 12,
+        "heat_change_pct": 133.3,
+        "direction": "rising",
+        "dates": [
+          "2026-12-26_1710",
+          "2026-12-28_0815"
+        ]
+      },
+      "home decor": {
+        "current_heat": 58,
+        "previous_heat": 98,
+        "heat_change_pct": -40.8,
+        "direction": "falling",
+        "dates": [
+          "2026-12-26_1710",
+          "2026-12-28_0815"
+        ]
+      },
+      "eco": {
+        "current_heat": 58,
+        "previous_heat": 69,
+        "heat_change_pct": -15.9,
+        "direction": "stable",
+        "dates": [
+          "2026-12-26_1710",
+          "2026-12-28_0815"
+        ]
+      },
+      "bedding": {
+        "current_heat": 41,
+        "previous_heat": 90,
+        "heat_change_pct": -54.4,
+        "direction": "falling",
+        "dates": [
+          "2026-12-26_1710",
+          "2026-12-28_0815"
+        ]
+      }
+    },
+    "gap_opportunities": 11
+  },
+  "products": [
+    {
+      "asin": "B0GXPFHK9T",
+      "name": "BAISEBAOFU 4 Pack Silicone Egg Poacher Cups with Basting Brush, Non-Stick Poached Egg Maker for Home Kitchen (4)",
+      "price": 6.66,
+      "reviews": 17,
+      "rating": 4.2,
+      "rank": 2,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "17 reviews, 4.2★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0GXPFHK9T",
+      "image_url": "https://m.media-amazon.com/images/I/6137iYu8-FL._AC_UL320_.jpg",
+      "keyword_source": "discovery",
+      "matched_keyword": "silicone egg poacher cups for frying pan",
+      "sources": [
+        "趋势发现",
+        "HotUKDeals热帖",
+        "TikTok趋势",
+        "Temu热销",
+        "YouTube种草",
+        "Etsy趋势"
+      ],
+      "profit_margin": 0.224,
+      "net_profit": 1.49,
+      "cost_breakdown": {
+        "vat": 1.11,
+        "commission": 1.0,
+        "fba": 1.46,
+        "ads": 0.67,
+        "returns": 0.13,
+        "sourcing": 0.8,
+        "total_cost": 5.17
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 136,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(crafts)": 23,
+        "🌊 蓝海": 15,
+        "❓ 品类存疑": -5,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类较多": -5,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-28",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "youtube_review",
+        "hotukdeals",
+        "temu_trending",
+        "etsy_trending",
+        "keyword_search",
+        "multi_source",
+        "tiktok_verified"
+      ]
+    },
+    {
+      "asin": "B0HHL7XJK9",
+      "name": "Highly Rated Large Egg Rings for Frying 3.5 INCH 2 Packs | Egg Circles for Non Stick Frying; Fried Egg Molds for Cooking",
+      "price": 7.87,
+      "reviews": 29,
+      "rating": 4.6,
+      "rank": 41,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "29 reviews, 4.6★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0HHL7XJK9",
+      "image_url": "https://m.media-amazon.com/images/I/61AcbyCIKQL._AC_UL320_.jpg",
+      "keyword_source": "discovery",
+      "matched_keyword": "silicone egg poacher cups for frying pan",
+      "sources": [
+        "趋势发现",
+        "HotUKDeals热帖",
+        "TikTok趋势",
+        "Temu热销",
+        "YouTube种草",
+        "Etsy趋势"
+      ],
+      "profit_margin": 0.276,
+      "net_profit": 2.17,
+      "cost_breakdown": {
+        "vat": 1.31,
+        "commission": 1.18,
+        "fba": 1.46,
+        "ads": 0.79,
+        "returns": 0.16,
+        "sourcing": 0.8,
+        "total_cost": 5.7
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 130,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(kitchen)": 23,
+        "🟢 低竞争": 10,
+        "⭐ 高评分": 5,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类较多": -5
+      },
+      "stars": 5,
+      "is_new": false,
+      "first_seen": "2026-12-23",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "youtube_review",
+        "hotukdeals",
+        "temu_trending",
+        "etsy_trending",
+        "keyword_search",
+        "multi_source",
+        "tiktok_verified"
+      ]
+    },
+    {
+      "asin": "B0DSW3VL4F",
+      "name": "4 Pcs Silicone Egg Poacher Cups, Poached Egg Cooker with Ring Standers for Microwave or Stovetop Egg Cooker with Extra O",
+      "price": 8.32,
+      "reviews": 155,
+      "rating": 4.5,
+      "rank": 3,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "155 reviews, 4.5★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0DSW3VL4F",
+      "image_url": "https://m.media-amazon.com/images/I/61dpZ-XL1rL._AC_UL320_.jpg",
+      "keyword_source": "discovery",
+      "matched_keyword": "silicone egg poacher cups for frying pan",
+      "sources": [
+        "趋势发现",
+        "HotUKDeals热帖",
+        "Temu热销"
+      ],
+      "profit_margin": 0.291,
+      "net_profit": 2.42,
+      "cost_breakdown": {
+        "vat": 1.39,
+        "commission": 1.25,
+        "fba": 1.46,
+        "ads": 0.83,
+        "returns": 0.17,
+        "sourcing": 0.8,
+        "total_cost": 5.9
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "medium",
+      "signal_label": "🟠 中信号",
+      "external_sources": [
+        "HotUKDeals",
+        "Temu"
+      ],
+      "internal_sources": [],
+      "score": 84,
+      "score_breakdown": {
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🟠 中信号": 10,
+        "🔥 多源热门(kitchen)": 23,
+        "⭐ 高评分": 5,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类较多": -5,
+        "✨ 新发现": 10
+      },
+      "stars": 4,
+      "is_new": true,
+      "first_seen": "2026-12-28",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "temu_trending",
+        "hotukdeals",
+        "keyword_search",
+        "multi_source"
+      ]
+    },
+    {
+      "asin": "B0F34J2XF9",
+      "name": "2027 Diary A4 Page a Day Planner Hardback Cover Daily Journal (Black)",
+      "price": 7.49,
+      "reviews": 112,
+      "rating": 4.8,
+      "rank": 8,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "112 reviews, 4.8★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0F34J2XF9",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/51mWeYgvglL._AC_UL300_SR300,200_.jpg",
+      "sources": [
+        "HotUKDeals热帖",
+        "Temu热销",
+        "Etsy趋势",
+        "YouTube种草"
+      ],
+      "profit_margin": 0.261,
+      "net_profit": 1.96,
+      "cost_breakdown": {
+        "vat": 1.25,
+        "commission": 1.12,
+        "fba": 1.46,
+        "ads": 0.75,
+        "returns": 0.15,
+        "sourcing": 0.8,
+        "total_cost": 5.53
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 20,
+      "sd_label": "🌊 深蓝海",
+      "sd_info": {
+        "ratio": 6.5,
+        "demand": 76,
+        "supply": 113271,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [
+        "畅销榜"
+      ],
+      "score": 125,
+      "score_breakdown": {
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(office)": 23,
+        "🟡 中等竞争": 5,
+        "⭐ 高评分": 5,
+        "💰 较好利润": 4,
+        "❓ 品类不符": -10,
+        "🌊 深蓝海": 20,
+        "⚠️ 未验证": -8
+      },
+      "stars": 5,
+      "is_new": false,
+      "first_seen": "2026-12-25",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "youtube_review",
+        "hotukdeals",
+        "bsr",
+        "temu_trending",
+        "etsy_trending",
+        "multi_source"
+      ]
+    },
+    {
+      "asin": "B08SVYSD5R",
+      "name": "Yardwe Artificial Rose Glass Dome, Yellow Forever Flower Ornament | Romantic Floral Display, Decorative Glass Cover for ",
+      "price": 9.09,
+      "reviews": 58,
+      "rating": 4.2,
+      "rank": 36,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "58 reviews, 4.2★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B08SVYSD5R",
+      "image_url": "https://m.media-amazon.com/images/I/71q0l-aKRsL._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "preserved rose",
+      "festival_event": "情人节",
+      "festival_icon": "💝",
+      "festival_deadline": "2026-12-29",
+      "is_event": false,
+      "sources": [
+        "📅 情人节",
+        "HotUKDeals热帖",
+        "TikTok趋势",
+        "Temu热销",
+        "YouTube种草",
+        "Etsy趋势"
+      ],
+      "profit_margin": 0.314,
+      "net_profit": 2.86,
+      "cost_breakdown": {
+        "vat": 1.52,
+        "commission": 1.36,
+        "fba": 1.46,
+        "ads": 0.91,
+        "returns": 0.18,
+        "sourcing": 0.8,
+        "total_cost": 6.23
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 119,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "📈 趋势(garden)": 8,
+        "🟡 中等竞争": 5,
+        "💰 高利润": 8,
+        "❓ 品类存疑": -5,
+        "🌴 当季(winter)": 10,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类较多": -5
+      },
+      "stars": 5,
+      "is_new": false,
+      "first_seen": "2026-12-25",
+      "is_multi": true,
+      "channel_tags": [
+        "youtube_review",
+        "hotukdeals",
+        "temu_trending",
+        "etsy_trending",
+        "keyword_search",
+        "multi_source",
+        "tiktok_verified"
+      ]
+    },
+    {
+      "asin": "B0CHWPHQ4Q",
+      "name": "Qtuie Rose Flower Gifts for Women Birthday Gifts For Mum Forever Rose Present for Her Wife Grandma Girlfriend Eternal Ro",
+      "price": 9.66,
+      "reviews": 85,
+      "rating": 4.4,
+      "rank": 33,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "85 reviews, 4.4★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0CHWPHQ4Q",
+      "image_url": "https://m.media-amazon.com/images/I/61jiG2aAQVL._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "preserved rose",
+      "festival_event": "情人节",
+      "festival_icon": "💝",
+      "festival_deadline": "2026-12-29",
+      "is_event": false,
+      "sources": [
+        "📅 情人节",
+        "HotUKDeals热帖",
+        "TikTok趋势",
+        "Etsy趋势",
+        "Temu热销"
+      ],
+      "profit_margin": 0.329,
+      "net_profit": 3.18,
+      "cost_breakdown": {
+        "vat": 1.61,
+        "commission": 1.45,
+        "fba": 1.46,
+        "ads": 0.97,
+        "returns": 0.19,
+        "sourcing": 0.8,
+        "total_cost": 6.48
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "Etsy"
+      ],
+      "internal_sources": [],
+      "score": 115,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "🔴 强信号": 20,
+        "📈 趋势(garden)": 8,
+        "✨ 热词": 6,
+        "🟡 中等竞争": 5,
+        "💰 高利润": 8,
+        "❓ 品类存疑": -5,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类较多": -5,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-28",
+      "is_multi": true,
+      "channel_tags": [
+        "hotukdeals",
+        "temu_trending",
+        "etsy_trending",
+        "keyword_search",
+        "multi_source",
+        "tiktok_verified"
+      ]
+    },
+    {
+      "asin": "B0CN9CZ9HJ",
+      "name": "OOCOME Preserved Red Real Rose Gift Box, Forever Flowers Rose Ring Boxes, Anniversary, Valentines Day, Mothers Day, Chri",
+      "price": 7.49,
+      "reviews": 58,
+      "rating": 4.5,
+      "rank": 19,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "58 reviews, 4.5★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0CN9CZ9HJ",
+      "image_url": "https://m.media-amazon.com/images/I/61NGAw02T7L._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "preserved rose",
+      "festival_event": "情人节",
+      "festival_icon": "💝",
+      "festival_deadline": "2026-12-29",
+      "is_event": true,
+      "sources": [
+        "📅 情人节",
+        "HotUKDeals热帖",
+        "TikTok趋势",
+        "Etsy趋势",
+        "Temu热销"
+      ],
+      "profit_margin": 0.261,
+      "net_profit": 1.96,
+      "cost_breakdown": {
+        "vat": 1.25,
+        "commission": 1.12,
+        "fba": 1.46,
+        "ads": 0.75,
+        "returns": 0.15,
+        "sourcing": 0.8,
+        "total_cost": 5.53
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "Etsy"
+      ],
+      "internal_sources": [],
+      "score": 100,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "🔴 强信号": 20,
+        "📈 趋势(garden)": 8,
+        "🟡 中等竞争": 5,
+        "⭐ 高评分": 5,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类较多": -5
+      },
+      "stars": 5,
+      "is_new": false,
+      "first_seen": "2026-12-25",
+      "is_multi": true,
+      "channel_tags": [
+        "hotukdeals",
+        "temu_trending",
+        "etsy_trending",
+        "keyword_search",
+        "multi_source",
+        "tiktok_verified",
+        "event_product"
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "keyword": "crafts",
+      "category": "crafts",
+      "heat": 93,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "art",
+        "paint",
+        "brush",
+        "craft"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "art supplies",
+        "paint set",
+        "drawing kit",
+        "acrylic paint set",
+        "paint brush set",
+        "paint by numbers",
+        "brush",
+        "craft knife"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 93,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=art+supplies",
+      "url_google": "https://trends.google.com/trends/explore?q=art+supplies&geo=GB"
+    },
+    {
+      "keyword": "seasonal",
+      "category": "seasonal",
+      "heat": 100,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "christmas",
+        "birthday",
+        "gift"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "christmas decoration",
+        "christmas gift",
+        "christmas stocking",
+        "birthday gift",
+        "birthday decoration",
+        "birthday card",
+        "gift ideas",
+        "gift set"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=christmas+decoration",
+      "url_google": "https://trends.google.com/trends/explore?q=christmas+decoration&geo=GB"
+    },
+    {
+      "keyword": "kitchen",
+      "category": "kitchen",
+      "heat": 100,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "baking",
+        "gadget",
+        "cooking",
+        "cup",
+        "mug"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "baking set",
+        "baking tray",
+        "cake mould",
+        "gadget",
+        "cooking",
+        "kitchen",
+        "spice rack",
+        "spice jar set"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=baking+set",
+      "url_google": "https://trends.google.com/trends/explore?q=baking+set&geo=GB"
+    },
+    {
+      "keyword": "pets",
+      "category": "pets",
+      "heat": 93,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "collar",
+        "bed",
+        "toy",
+        "grooming",
+        "cat"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "dog collar",
+        "cat collar",
+        "pet collar",
+        "cat bed",
+        "dog bed",
+        "pet cushion",
+        "dog chew toy",
+        "cat interactive toy"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 93,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=dog+collar",
+      "url_google": "https://trends.google.com/trends/explore?q=dog+collar&geo=GB"
+    },
+    {
+      "keyword": "phone",
+      "category": "phone",
+      "heat": 85,
+      "score": 73,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "case",
+        "phone",
+        "holder",
+        "ring light",
+        "stand"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 5,
+      "suggestions": [
+        "case",
+        "phone case",
+        "phone holder",
+        "phone stand",
+        "holder",
+        "ring light",
+        "stand",
+        "charging cable"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 85,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=case",
+      "url_google": "https://trends.google.com/trends/explore?q=case&geo=GB"
+    },
+    {
+      "keyword": "bedding",
+      "category": "bedding",
+      "heat": 80,
+      "score": 71,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "cushion",
+        "throw",
+        "pillow",
+        "blanket",
+        "duvet"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 6,
+      "suggestions": [
+        "cushion",
+        "throw",
+        "pillow",
+        "blanket",
+        "duvet",
+        "sheet"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 80,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=cushion",
+      "url_google": "https://trends.google.com/trends/explore?q=cushion&geo=GB"
+    },
+    {
+      "keyword": "home decor",
+      "category": "home decor",
+      "heat": 76,
+      "score": 70,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "wall art",
+        "candle",
+        "clock",
+        "decor"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "wall art print",
+        "wall hanging",
+        "wall decal",
+        "candle holder",
+        "scented candle",
+        "candle set",
+        "wall clock",
+        "desk clock"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 76,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=wall+art+print",
+      "url_google": "https://trends.google.com/trends/explore?q=wall+art+print&geo=GB"
+    },
+    {
+      "keyword": "eco",
+      "category": "eco",
+      "heat": 63,
+      "score": 66,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "reusable",
+        "eco"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "reusable food wrap",
+        "reusable straws",
+        "reusable bags",
+        "eco products",
+        "reusable bag",
+        "bamboo products"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 63,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=reusable+food+wrap",
+      "url_google": "https://trends.google.com/trends/explore?q=reusable+food+wrap&geo=GB"
+    },
+    {
+      "keyword": "car",
+      "category": "car",
+      "heat": 63,
+      "score": 66,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "car",
+        "phone holder"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "car accessories",
+        "car organizer",
+        "car phone holder",
+        "phone holder"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 63,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=car+accessories",
+      "url_google": "https://trends.google.com/trends/explore?q=car+accessories&geo=GB"
+    },
+    {
+      "keyword": "storage",
+      "category": "storage",
+      "heat": 45,
+      "score": 60,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "storage",
+        "basket",
+        "box"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 5,
+      "suggestions": [
+        "food storage",
+        "kitchen storage",
+        "container set",
+        "basket"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 45,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=food+storage",
+      "url_google": "https://trends.google.com/trends/explore?q=food+storage&geo=GB"
+    },
+    {
+      "keyword": "cleaning",
+      "category": "cleaning",
+      "heat": 50,
+      "score": 31,
+      "gap_level": "weak",
+      "amazon_count": 8,
+      "amazon_reviews": 167519,
+      "evidence": [
+        "cleaning",
+        "mop",
+        "vacuum",
+        "brush",
+        "cleaner"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 5,
+      "suggestions": [
+        "cleaning",
+        "vacuum",
+        "brush",
+        "cleaner"
+      ],
+      "sd_info": {
+        "ratio": 4.2,
+        "demand": 50,
+        "supply": 167519,
+        "label": "💧 浅蓝海",
+        "level": "light_blue"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=cleaning",
+      "url_google": "https://trends.google.com/trends/explore?q=cleaning&geo=GB"
+    }
+  ],
+  "trend_summary": {
+    "top_categories": [
+      [
+        "seasonal",
+        100
+      ],
+      [
+        "kitchen",
+        100
+      ],
+      [
+        "lighting",
+        100
+      ],
+      [
+        "crafts",
+        93
+      ],
+      [
+        "pets",
+        93
+      ],
+      [
+        "phone",
+        85
+      ]
+    ],
+    "cross_validated": [
+      "garden",
+      "crafts",
+      "beauty",
+      "home decor",
+      "eco",
+      "seasonal",
+      "kitchen",
+      "cleaning",
+      "car",
+      "bathroom",
+      "lighting",
+      "pets",
+      "sports",
+      "office",
+      "storage",
+      "phone",
+      "bedding",
+      "baby"
+    ],
+    "demand_keywords": [
+      "all the",
+      "amazon discount code",
+      "amazon items for homeowners",
+      "among the",
+      "and bird baths",
+      "any under",
+      "barrel trousers",
+      "boots reveals the biggest beauty",
+      "comfy and",
+      "cool gadgets"
+    ],
+    "season": "winter",
+    "sources_scanned": [
+      "tiktok",
+      "hotukdeals",
+      "temu",
+      "etsy",
+      "youtube",
+      "google_trends",
+      "reddit",
+      "market_intel"
+    ]
+  }
+}
