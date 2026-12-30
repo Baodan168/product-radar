@@ -1,0 +1,2018 @@
+{
+  "scan_date": "2026-12-30",
+  "scan_time": "08:15",
+  "scan_ts": "2026-12-30_0815",
+  "stats": {
+    "total_scanned": 363,
+    "passed_filter": 14,
+    "rejected": 335,
+    "channels": {
+      "multi_source": 12,
+      "temu_trending": 10,
+      "etsy_trending": 12,
+      "youtube_review": 10,
+      "new_releases": 2,
+      "tiktok_verified": 10,
+      "hotukdeals": 10,
+      "keyword_search": 12,
+      "event_product": 1
+    },
+    "detail_reject": {
+      "尺寸超标": 1,
+      "重量超标": 6
+    },
+    "theme_trimmed": [
+      {
+        "asin": "B0G15Z5M3W",
+        "name": "Sponsored Ad – LSW London Mind Cards - Teen Edition | 45 Cards for Daily Confidence, Positivity & Stress Management | Mi"
+      },
+      {
+        "asin": "B0CYZP9RQG",
+        "name": "RUN2PRINT Set of 36 Thank You Cards with Envelopes and Stickers – Elegant Rose Gold Foil Embossed Thank You Cards – Blan"
+      },
+      {
+        "asin": "B0G15M4NQR",
+        "name": "Sponsored Ad – LSW London Mind Cards - Affirmations for Teens | 50 Cards for Daily Mindset Growth | Strength, Confidence"
+      },
+      {
+        "asin": "B0G156RFR6",
+        "name": "Sponsored Ad – LSW London Mind Cards - Kindness Edition | 50 Cards for Spreading Joy, Positivity & Compassion | Kind Not"
+      },
+      {
+        "asin": "B0GDG2KRKL",
+        "name": "Urker Thank You Cards Multipack, 28 ThankYou Notes with Envelopes | 7 Rainbow Designs,for Thanking Teachers, Parents, an"
+      },
+      {
+        "asin": "B0DQKK7PHN",
+        "name": "Sponsored Ad – Thank You Cards with Envelopes, 24-Count Thank You Notes, Gold Foil Pastel Floral and Citrus, 4 x 6 Inche"
+      },
+      {
+        "asin": "B0CSJMZ131",
+        "name": "Sponsored Ad – All my Puns are Intended - 30 Too Punny Thank You Cards with Envelopes (Too Punny Thank You Cards)"
+      },
+      {
+        "asin": "B0GZV6Y7J8",
+        "name": "Sponsored Ad – Natural Soap Bar Set for Women, Handmade Soap Set for Face & Body | Gentle Cleansing & Hydrating Bath Soa"
+      },
+      {
+        "asin": "B0FHHVXP26",
+        "name": "Sponsored Ad – Cosy Cottage Herb Garden Lavender and Peppermint Soap Bar 120g | Handmade, Moisturising Herbal Soap | Wit"
+      },
+      {
+        "asin": "B0FNVS5ZP2",
+        "name": "4PCS Soap Bar, Natural Soap Bars for Women & Men, Handmade Organic Soap Set | Bar of Soap with Turmeric Kojic Acid, Lave"
+      },
+      {
+        "asin": "B09RQSL6FK",
+        "name": "Sponsored Ad – Luxury No.1 Handmade Soap Bar | Lavender, Frankincense & Orange | Natural"
+      },
+      {
+        "asin": "B0DYVV1P6V",
+        "name": "Sponsored Ad – Cosy Cottage Natural Geranium and Sweet Orange Soap Bar – 110g | Handmade, Natural & Moisturising Cleanse"
+      },
+      {
+        "asin": "B0GYXBKC6H",
+        "name": "1300+ Kawaii Journal Sticker Book for Adults, Cute Korean Style Foodie & Dream Washi Stickers, Repositionable Journal St"
+      },
+      {
+        "asin": "B0GGB1DDMH",
+        "name": "Sponsored Ad – 200 PCS Graffiti Stickers Pack, Y2K Downtown Cute Sticker, Vinyl Funny Sticker for Adults, Waterproof Dec"
+      }
+    ],
+    "trend_categories": {
+      "kitchen": 100,
+      "pets": 100,
+      "crafts": 100,
+      "seasonal": 98,
+      "lighting": 93,
+      "phone": 93
+    },
+    "supply_demand": {
+      "pets": {
+        "ratio": 7.4,
+        "demand": 100,
+        "supply": 803649,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "office": {
+        "ratio": 6.9,
+        "demand": 72,
+        "supply": 31644,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "garden": {
+        "ratio": 4.6,
+        "demand": 54,
+        "supply": 137502,
+        "label": "💧 浅蓝海",
+        "level": "light_blue"
+      },
+      "cleaning": {
+        "ratio": 3.3,
+        "demand": 41,
+        "supply": 206657,
+        "label": "💧 浅蓝海",
+        "level": "light_blue"
+      },
+      "kitchen": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "car": {
+        "ratio": 0,
+        "demand": 58,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "beauty": {
+        "ratio": 0,
+        "demand": 45,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "seasonal": {
+        "ratio": 0,
+        "demand": 98,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      }
+    },
+    "divergences": {
+      "kitchen": {
+        "current_heat": 100,
+        "previous_heat": 100,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-29_0815",
+          "2026-12-29_1710"
+        ]
+      },
+      "car": {
+        "current_heat": 65,
+        "previous_heat": 65,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-29_0815",
+          "2026-12-29_1710"
+        ]
+      },
+      "lighting": {
+        "current_heat": 100,
+        "previous_heat": 100,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-29_0815",
+          "2026-12-29_1710"
+        ]
+      },
+      "pets": {
+        "current_heat": 100,
+        "previous_heat": 100,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-29_0815",
+          "2026-12-29_1710"
+        ]
+      },
+      "beauty": {
+        "current_heat": 40,
+        "previous_heat": 61,
+        "heat_change_pct": -34.4,
+        "direction": "falling",
+        "dates": [
+          "2026-12-29_0815",
+          "2026-12-29_1710"
+        ]
+      },
+      "eco": {
+        "current_heat": 65,
+        "previous_heat": 73,
+        "heat_change_pct": -11.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-29_0815",
+          "2026-12-29_1710"
+        ]
+      },
+      "cleaning": {
+        "current_heat": 44,
+        "previous_heat": 46,
+        "heat_change_pct": -4.3,
+        "direction": "stable",
+        "dates": [
+          "2026-12-29_0815",
+          "2026-12-29_1710"
+        ]
+      },
+      "bathroom": {
+        "current_heat": 44,
+        "previous_heat": 46,
+        "heat_change_pct": -4.3,
+        "direction": "stable",
+        "dates": [
+          "2026-12-29_0815",
+          "2026-12-29_1710"
+        ]
+      },
+      "sports": {
+        "current_heat": 32,
+        "previous_heat": 38,
+        "heat_change_pct": -15.8,
+        "direction": "stable",
+        "dates": [
+          "2026-12-29_0815",
+          "2026-12-29_1710"
+        ]
+      },
+      "travel": {
+        "current_heat": 36,
+        "previous_heat": 38,
+        "heat_change_pct": -5.3,
+        "direction": "stable",
+        "dates": [
+          "2026-12-29_0815",
+          "2026-12-29_1710"
+        ]
+      },
+      "kitchen_gadgets": {
+        "current_heat": 32,
+        "previous_heat": 34,
+        "heat_change_pct": -5.9,
+        "direction": "stable",
+        "dates": [
+          "2026-12-29_0815",
+          "2026-12-29_1710"
+        ]
+      },
+      "seasonal": {
+        "current_heat": 90,
+        "previous_heat": 100,
+        "heat_change_pct": -10.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-29_0815",
+          "2026-12-29_1710"
+        ]
+      },
+      "office": {
+        "current_heat": 77,
+        "previous_heat": 69,
+        "heat_change_pct": 11.6,
+        "direction": "stable",
+        "dates": [
+          "2026-12-29_0815",
+          "2026-12-29_1710"
+        ]
+      },
+      "storage": {
+        "current_heat": 36,
+        "previous_heat": 50,
+        "heat_change_pct": -28.0,
+        "direction": "falling",
+        "dates": [
+          "2026-12-29_0815",
+          "2026-12-29_1710"
+        ]
+      },
+      "phone": {
+        "current_heat": 90,
+        "previous_heat": 84,
+        "heat_change_pct": 7.1,
+        "direction": "stable",
+        "dates": [
+          "2026-12-29_0815",
+          "2026-12-29_1710"
+        ]
+      },
+      "crafts": {
+        "current_heat": 94,
+        "previous_heat": 92,
+        "heat_change_pct": 2.2,
+        "direction": "stable",
+        "dates": [
+          "2026-12-29_0815",
+          "2026-12-29_1710"
+        ]
+      },
+      "home decor": {
+        "current_heat": 61,
+        "previous_heat": 57,
+        "heat_change_pct": 7.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-29_0815",
+          "2026-12-29_1710"
+        ]
+      },
+      "baby": {
+        "current_heat": 4,
+        "previous_heat": 12,
+        "heat_change_pct": -66.7,
+        "direction": "falling",
+        "dates": [
+          "2026-12-29_0815",
+          "2026-12-29_1710"
+        ]
+      },
+      "bedding": {
+        "current_heat": 53,
+        "previous_heat": 50,
+        "heat_change_pct": 6.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-29_0815",
+          "2026-12-29_1710"
+        ]
+      },
+      "garden": {
+        "current_heat": 61,
+        "previous_heat": 65,
+        "heat_change_pct": -6.2,
+        "direction": "stable",
+        "dates": [
+          "2026-12-29_0815",
+          "2026-12-29_1710"
+        ]
+      }
+    },
+    "gap_opportunities": 13
+  },
+  "products": [
+    {
+      "asin": "B0FZHTP39M",
+      "name": "Zivacate Deshedding Tool for Dogs and Cats, Pet Grooming Brush | Dematting Comb, Undercoat Deshedding Tool for Small, Me",
+      "price": 7.4,
+      "reviews": 192,
+      "rating": 4.4,
+      "rank": 3,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "192 reviews, 4.4★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0FZHTP39M",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61KmWiim4HL._AC_UL300_SR300,200_.jpg",
+      "sources": [
+        "YouTube种草",
+        "HotUKDeals热帖",
+        "Temu热销",
+        "TikTok趋势",
+        "Etsy趋势"
+      ],
+      "profit_margin": 0.358,
+      "net_profit": 2.65,
+      "cost_breakdown": {
+        "vat": 1.24,
+        "commission": 0.37,
+        "fba": 1.46,
+        "ads": 0.74,
+        "returns": 0.15,
+        "sourcing": 0.8,
+        "total_cost": 4.75
+      },
+      "off_season": false,
+      "verify_status": "verified",
+      "sd_score": 20,
+      "sd_label": "🌊 深蓝海",
+      "sd_info": {
+        "ratio": 7.4,
+        "demand": 100,
+        "supply": 803649,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [
+        "新品榜"
+      ],
+      "score": 181,
+      "score_breakdown": {
+        "🆕 新品榜": 20,
+        "🎵 TikTok": 20,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(pets)": 23,
+        "💰 超高利润": 12,
+        "🌊 深蓝海": 20
+      },
+      "stars": 5,
+      "is_new": false,
+      "first_seen": "2026-12-24",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "multi_source",
+        "temu_trending",
+        "etsy_trending",
+        "youtube_review",
+        "new_releases",
+        "tiktok_verified",
+        "hotukdeals"
+      ]
+    },
+    {
+      "asin": "B0HJ229NK6",
+      "name": "Oakdale Fat Ball Feeder for Birds - With large catch-tray to collect crumbs and stops them falling to the ground, | Easy",
+      "price": 6.24,
+      "reviews": 38,
+      "rating": 4.4,
+      "rank": 7,
+      "category": "Garden",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "38 reviews, 4.4★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0HJ229NK6",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61HmDW1KrLL._AC_UL300_SR300,200_.jpg",
+      "sources": [
+        "Etsy趋势"
+      ],
+      "profit_margin": 0.201,
+      "net_profit": 1.25,
+      "cost_breakdown": {
+        "vat": 1.04,
+        "commission": 0.94,
+        "fba": 1.46,
+        "ads": 0.62,
+        "returns": 0.12,
+        "sourcing": 0.8,
+        "total_cost": 4.99
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 10,
+      "sd_label": "💧 浅蓝海",
+      "sd_info": {
+        "ratio": 4.6,
+        "demand": 54,
+        "supply": 137502,
+        "label": "💧 浅蓝海",
+        "level": "light_blue"
+      },
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "weak",
+      "signal_label": "🟡 弱信号",
+      "external_sources": [
+        "Etsy"
+      ],
+      "internal_sources": [
+        "新品榜"
+      ],
+      "score": 101,
+      "score_breakdown": {
+        "🆕 新品榜": 20,
+        "🎨 Etsy": 6,
+        "🔥 多源热门(pets)": 23,
+        "🟢 低竞争": 10,
+        "💧 浅蓝海": 10,
+        "📈 排名上升": 10,
+        "⚠️ 未验证": -8
+      },
+      "stars": 5,
+      "is_new": false,
+      "first_seen": "2026-12-25",
+      "is_event": false,
+      "channel_tags": [
+        "new_releases",
+        "etsy_trending"
+      ]
+    },
+    {
+      "asin": "B0HP1TQP9Y",
+      "name": "comforder 500 Pipe Cleaners for Craft Flowers, DIY Kit, Garden Colourful | Video tutorial for every flower via QR code, ",
+      "price": 9.99,
+      "reviews": 15,
+      "rating": 4.8,
+      "rank": 46,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "15 reviews, 4.8★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0HP1TQP9Y",
+      "image_url": "https://m.media-amazon.com/images/I/91XlVUI5B4L._AC_UL320_.jpg",
+      "keyword_source": "discovery",
+      "matched_keyword": "florist wire green tape flower arranging kit",
+      "sources": [
+        "趋势发现",
+        "YouTube种草",
+        "HotUKDeals热帖",
+        "Temu热销",
+        "TikTok趋势",
+        "Etsy趋势"
+      ],
+      "profit_margin": 0.337,
+      "net_profit": 3.36,
+      "cost_breakdown": {
+        "vat": 1.67,
+        "commission": 1.5,
+        "fba": 1.46,
+        "ads": 1.0,
+        "returns": 0.2,
+        "sourcing": 0.8,
+        "total_cost": 6.63
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 10,
+      "sd_label": "💧 浅蓝海",
+      "sd_info": {
+        "ratio": 4.6,
+        "demand": 54,
+        "supply": 137502,
+        "label": "💧 浅蓝海",
+        "level": "light_blue"
+      },
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 154,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(crafts)": 23,
+        "🌊 蓝海": 15,
+        "⭐ 高评分": 5,
+        "💰 高利润": 8,
+        "❓ 品类存疑": -5,
+        "💧 浅蓝海": 10,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-30",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "multi_source",
+        "temu_trending",
+        "etsy_trending",
+        "keyword_search",
+        "youtube_review",
+        "tiktok_verified",
+        "hotukdeals"
+      ]
+    },
+    {
+      "asin": "B0DTP5244L",
+      "name": "ULELE 30 Sets Bee Employee Appreciation Gifts Bee Pins Bee Lapel Pins Bulk | Bee Brooches Bee Badge with Thank You Cards",
+      "price": 12.16,
+      "reviews": 10,
+      "rating": 4.8,
+      "rank": 26,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "10 reviews, 4.8★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0DTP5244L",
+      "image_url": "https://m.media-amazon.com/images/I/81mKl+AfG0L._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "kindness badge",
+      "festival_event": "世界随机善行日",
+      "festival_icon": "🤝",
+      "festival_deadline": "2027-01-01",
+      "is_event": false,
+      "sources": [
+        "📅 世界随机善行日",
+        "YouTube种草",
+        "HotUKDeals热帖",
+        "Temu热销",
+        "TikTok趋势",
+        "Etsy趋势"
+      ],
+      "profit_margin": 0.377,
+      "net_profit": 4.59,
+      "cost_breakdown": {
+        "vat": 2.03,
+        "commission": 1.82,
+        "fba": 1.46,
+        "ads": 1.22,
+        "returns": 0.24,
+        "sourcing": 0.8,
+        "total_cost": 7.57
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 133,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "📈 趋势(car)": 8,
+        "🌊 蓝海": 15,
+        "⭐ 高评分": 5,
+        "💰 超高利润": 12,
+        "❓ 品类存疑": -5,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-30",
+      "is_multi": true,
+      "channel_tags": [
+        "multi_source",
+        "temu_trending",
+        "etsy_trending",
+        "keyword_search",
+        "youtube_review",
+        "tiktok_verified",
+        "hotukdeals"
+      ]
+    },
+    {
+      "asin": "B0DN6WB9M9",
+      "name": "Sponsored Ad – Second Ave 100 Positive Affirmation Cards Inspiring Motivational Quotes Mindfulness Christmas Xmas Stocki",
+      "price": 6.24,
+      "reviews": 48,
+      "rating": 4.6,
+      "rank": 5,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "48 reviews, 4.6★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0DN6WB9M9",
+      "image_url": "https://m.media-amazon.com/images/I/51EmcBcbMXL._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "kindness card",
+      "festival_event": "世界随机善行日",
+      "festival_icon": "🤝",
+      "festival_deadline": "2027-01-01",
+      "is_event": true,
+      "sources": [
+        "📅 世界随机善行日",
+        "YouTube种草",
+        "HotUKDeals热帖",
+        "Temu热销",
+        "TikTok趋势",
+        "Etsy趋势"
+      ],
+      "profit_margin": 0.201,
+      "net_profit": 1.25,
+      "cost_breakdown": {
+        "vat": 1.04,
+        "commission": 0.94,
+        "fba": 1.46,
+        "ads": 0.62,
+        "returns": 0.12,
+        "sourcing": 0.8,
+        "total_cost": 4.99
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 116,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "📈 趋势(car)": 8,
+        "🟢 低竞争": 10,
+        "⭐ 高评分": 5,
+        "❓ 品类存疑": -5,
+        "🌴 当季(winter)": 10,
+        "📢 广告位": -10,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-30",
+      "is_multi": true,
+      "channel_tags": [
+        "multi_source",
+        "temu_trending",
+        "etsy_trending",
+        "keyword_search",
+        "youtube_review",
+        "event_product",
+        "tiktok_verified",
+        "hotukdeals"
+      ]
+    },
+    {
+      "asin": "B0D7LW2TG1",
+      "name": "Affirmation Moments – 53 Positive Affirmation Cards for Women with Display Stand, Daily Inspirational Cards for Mindfuln",
+      "price": 8.32,
+      "reviews": 59,
+      "rating": 4.4,
+      "rank": 26,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "59 reviews, 4.4★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0D7LW2TG1",
+      "image_url": "https://m.media-amazon.com/images/I/71tEKz7jYgL._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "kindness card",
+      "festival_event": "世界随机善行日",
+      "festival_icon": "🤝",
+      "festival_deadline": "2027-01-01",
+      "is_event": false,
+      "sources": [
+        "📅 世界随机善行日",
+        "HotUKDeals热帖",
+        "Temu热销",
+        "YouTube种草"
+      ],
+      "profit_margin": 0.291,
+      "net_profit": 2.42,
+      "cost_breakdown": {
+        "vat": 1.39,
+        "commission": 1.25,
+        "fba": 1.46,
+        "ads": 0.83,
+        "returns": 0.17,
+        "sourcing": 0.8,
+        "total_cost": 5.9
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "HotUKDeals",
+        "Temu",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 84,
+      "score_breakdown": {
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "📈 趋势(car)": 8,
+        "🟡 中等竞争": 5,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 4,
+      "is_new": true,
+      "first_seen": "2026-12-30",
+      "is_multi": true,
+      "channel_tags": [
+        "multi_source",
+        "temu_trending",
+        "youtube_review",
+        "keyword_search",
+        "hotukdeals"
+      ]
+    },
+    {
+      "asin": "B0BXBDYDJH",
+      "name": "Clyde Soaps, Cold Process, Palm Oil & Plastic Free, Eco Gift, UK Handmade Vegan, Cruelty Free, Artisan Soap, Best For Me",
+      "price": 12.5,
+      "reviews": 92,
+      "rating": 4.3,
+      "rank": 13,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "92 reviews, 4.3★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0BXBDYDJH",
+      "image_url": "https://m.media-amazon.com/images/I/81hk0FOgptL._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "handmade soap",
+      "festival_event": "世界随机善行日",
+      "festival_icon": "🤝",
+      "festival_deadline": "2027-01-01",
+      "is_event": false,
+      "sources": [
+        "📅 世界随机善行日",
+        "YouTube种草",
+        "HotUKDeals热帖",
+        "Temu热销",
+        "TikTok趋势",
+        "Etsy趋势"
+      ],
+      "profit_margin": 0.382,
+      "net_profit": 4.78,
+      "cost_breakdown": {
+        "vat": 2.09,
+        "commission": 1.88,
+        "fba": 1.46,
+        "ads": 1.25,
+        "returns": 0.25,
+        "sourcing": 0.8,
+        "total_cost": 7.72
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 133,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(seasonal)": 23,
+        "🟡 中等竞争": 5,
+        "💰 超高利润": 12,
+        "❓ 品类存疑": -5,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-30",
+      "is_multi": true,
+      "channel_tags": [
+        "multi_source",
+        "temu_trending",
+        "etsy_trending",
+        "keyword_search",
+        "youtube_review",
+        "tiktok_verified",
+        "hotukdeals"
+      ]
+    },
+    {
+      "asin": "B07NSDC72V",
+      "name": "Home Made Soap Bar, Includes 8 Handcrafted Vegan Soap Bars, Handmade soap set All Skin Type Mothers Day gift, Birthday G",
+      "price": 10.82,
+      "reviews": 162,
+      "rating": 4.1,
+      "rank": 6,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "162 reviews, 4.1★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B07NSDC72V",
+      "image_url": "https://m.media-amazon.com/images/I/7189B6+4XML._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "handmade soap",
+      "festival_event": "世界随机善行日",
+      "festival_icon": "🤝",
+      "festival_deadline": "2027-01-01",
+      "is_event": false,
+      "sources": [
+        "📅 世界随机善行日",
+        "YouTube种草",
+        "HotUKDeals热帖",
+        "Temu热销",
+        "TikTok趋势",
+        "Etsy趋势"
+      ],
+      "profit_margin": 0.354,
+      "net_profit": 3.83,
+      "cost_breakdown": {
+        "vat": 1.81,
+        "commission": 1.62,
+        "fba": 1.46,
+        "ads": 1.08,
+        "returns": 0.22,
+        "sourcing": 0.8,
+        "total_cost": 6.99
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 128,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(seasonal)": 23,
+        "💰 超高利润": 12,
+        "❓ 品类存疑": -5,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-30",
+      "is_multi": true,
+      "channel_tags": [
+        "multi_source",
+        "temu_trending",
+        "etsy_trending",
+        "keyword_search",
+        "youtube_review",
+        "tiktok_verified",
+        "hotukdeals"
+      ]
+    },
+    {
+      "asin": "B0GX65MXZ8",
+      "name": "Grape Soap on a Rope, Handmade Purple Grape Soaps for Women Men | Lasting Fragrance Hanging Soap for Bathroom Sink Trave",
+      "price": 7.49,
+      "reviews": 11,
+      "rating": 4.2,
+      "rank": 42,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "11 reviews, 4.2★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0GX65MXZ8",
+      "image_url": "https://m.media-amazon.com/images/I/71sI7WmMIoL._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "handmade soap",
+      "festival_event": "世界随机善行日",
+      "festival_icon": "🤝",
+      "festival_deadline": "2027-01-01",
+      "is_event": false,
+      "sources": [
+        "📅 世界随机善行日",
+        "TikTok趋势",
+        "Etsy趋势"
+      ],
+      "profit_margin": 0.261,
+      "net_profit": 1.96,
+      "cost_breakdown": {
+        "vat": 1.25,
+        "commission": 1.12,
+        "fba": 1.46,
+        "ads": 0.75,
+        "returns": 0.15,
+        "sourcing": 0.8,
+        "total_cost": 5.53
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "medium",
+      "signal_label": "🟠 中信号",
+      "external_sources": [
+        "TikTok",
+        "Etsy"
+      ],
+      "internal_sources": [],
+      "score": 80,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🎨 Etsy": 6,
+        "🟠 中信号": 10,
+        "📈 趋势(bathroom)": 8,
+        "🌊 蓝海": 15,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 4,
+      "is_new": true,
+      "first_seen": "2026-12-30",
+      "is_multi": true,
+      "channel_tags": [
+        "keyword_search",
+        "multi_source",
+        "etsy_trending",
+        "tiktok_verified"
+      ]
+    },
+    {
+      "asin": "B0F5GVZFVW",
+      "name": "Sponsored Ad – Vpqnee 12 Sheets Self-Adhesive Gem Stickers Jewels for Arts and Craft Projects, Scrapbook Rhinestone Stic",
+      "price": 8.99,
+      "reviews": 55,
+      "rating": 4.6,
+      "rank": 10,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "55 reviews, 4.6★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0F5GVZFVW",
+      "image_url": "https://m.media-amazon.com/images/I/91+0S6oexZL._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "sticker pack",
+      "festival_event": "世界随机善行日",
+      "festival_icon": "🤝",
+      "festival_deadline": "2027-01-01",
+      "is_event": false,
+      "sources": [
+        "📅 世界随机善行日",
+        "YouTube种草",
+        "HotUKDeals热帖",
+        "Temu热销",
+        "TikTok趋势",
+        "Etsy趋势"
+      ],
+      "profit_margin": 0.312,
+      "net_profit": 2.8,
+      "cost_breakdown": {
+        "vat": 1.5,
+        "commission": 1.35,
+        "fba": 1.46,
+        "ads": 0.9,
+        "returns": 0.18,
+        "sourcing": 0.8,
+        "total_cost": 6.19
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 124,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(crafts)": 23,
+        "🟡 中等竞争": 5,
+        "⭐ 高评分": 5,
+        "💰 高利润": 8,
+        "❓ 品类存疑": -5,
+        "📢 广告位": -10,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-30",
+      "is_multi": true,
+      "channel_tags": [
+        "multi_source",
+        "temu_trending",
+        "etsy_trending",
+        "keyword_search",
+        "youtube_review",
+        "tiktok_verified",
+        "hotukdeals"
+      ]
+    },
+    {
+      "asin": "B0D2WBWP8P",
+      "name": "200Pcs Brand Logo Stickers Pack, Cute Stickers Pack Cool Trendy Stickers for Water Bottle, Laptop, Skateboard, Helmet",
+      "price": 6.66,
+      "reviews": 22,
+      "rating": 4.2,
+      "rank": 4,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "22 reviews, 4.2★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0D2WBWP8P",
+      "image_url": "https://m.media-amazon.com/images/I/8144+CHzdiL._AC_UY218_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "sticker pack",
+      "festival_event": "世界随机善行日",
+      "festival_icon": "🤝",
+      "festival_deadline": "2027-01-01",
+      "is_event": false,
+      "sources": [
+        "📅 世界随机善行日",
+        "YouTube种草",
+        "HotUKDeals热帖",
+        "Temu热销",
+        "TikTok趋势",
+        "Etsy趋势"
+      ],
+      "profit_margin": 0.224,
+      "net_profit": 1.49,
+      "cost_breakdown": {
+        "vat": 1.11,
+        "commission": 1.0,
+        "fba": 1.46,
+        "ads": 0.67,
+        "returns": 0.13,
+        "sourcing": 0.8,
+        "total_cost": 5.17
+      },
+      "off_season": false,
+      "verify_status": "verified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 111,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🟢 低竞争": 10,
+        "❓ 品类存疑": -5,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-30",
+      "is_multi": true,
+      "channel_tags": [
+        "multi_source",
+        "temu_trending",
+        "etsy_trending",
+        "keyword_search",
+        "youtube_review",
+        "tiktok_verified",
+        "hotukdeals"
+      ]
+    },
+    {
+      "asin": "B0FGD341B9",
+      "name": "Sponsored Ad – 1000pcs/Set Random Theme Bulk Kawaii Stickers - Waterproof Vinyl Decals for Laptop, Water Bottle, Journal",
+      "price": 9.16,
+      "reviews": 15,
+      "rating": 4.5,
+      "rank": 9,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "15 reviews, 4.5★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0FGD341B9",
+      "image_url": "https://m.media-amazon.com/images/I/8100eBB3k2L._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "sticker pack",
+      "festival_event": "世界随机善行日",
+      "festival_icon": "🤝",
+      "festival_deadline": "2027-01-01",
+      "is_event": false,
+      "sources": [
+        "📅 世界随机善行日",
+        "YouTube种草",
+        "HotUKDeals热帖",
+        "Temu热销",
+        "TikTok趋势",
+        "Etsy趋势"
+      ],
+      "profit_margin": 0.316,
+      "net_profit": 2.9,
+      "cost_breakdown": {
+        "vat": 1.53,
+        "commission": 1.37,
+        "fba": 1.46,
+        "ads": 0.92,
+        "returns": 0.18,
+        "sourcing": 0.8,
+        "total_cost": 6.26
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "HotUKDeals",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 111,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🔥 HotUKDeals": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🌊 蓝海": 15,
+        "⭐ 高评分": 5,
+        "💰 高利润": 8,
+        "❓ 品类存疑": -5,
+        "📢 广告位": -10,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-30",
+      "is_multi": true,
+      "channel_tags": [
+        "multi_source",
+        "temu_trending",
+        "etsy_trending",
+        "keyword_search",
+        "youtube_review",
+        "tiktok_verified",
+        "hotukdeals"
+      ]
+    },
+    {
+      "asin": "B0DJT7D42B",
+      "name": "Sponsored Ad – Official Hidden Disabilities Sunflower Wristband & Pin Badge Set | Hidden Disability Set with Silicone Wr",
+      "price": 8.32,
+      "reviews": 125,
+      "rating": 4.4,
+      "rank": 22,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "125 reviews, 4.4★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0DJT7D42B",
+      "image_url": "https://m.media-amazon.com/images/I/51kUPdQfjLL._AC_UL320_.jpg",
+      "keyword_source": "festival",
+      "matched_keyword": "kindness badge",
+      "festival_event": "世界随机善行日",
+      "festival_icon": "🤝",
+      "festival_deadline": "2027-01-01",
+      "is_event": false,
+      "sources": [
+        "📅 世界随机善行日",
+        "Etsy趋势"
+      ],
+      "profit_margin": 0.291,
+      "net_profit": 2.42,
+      "cost_breakdown": {
+        "vat": 1.39,
+        "commission": 1.25,
+        "fba": 1.46,
+        "ads": 0.83,
+        "returns": 0.17,
+        "sourcing": 0.8,
+        "total_cost": 5.9
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "weak",
+      "signal_label": "🟡 弱信号",
+      "external_sources": [
+        "Etsy"
+      ],
+      "internal_sources": [],
+      "score": 30,
+      "score_breakdown": {
+        "🎨 Etsy": 6,
+        "📈 趋势(garden)": 8,
+        "🟡 中等竞争": 5,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "📢 广告位": -10,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-30",
+      "is_multi": true,
+      "channel_tags": [
+        "keyword_search",
+        "multi_source",
+        "etsy_trending"
+      ]
+    },
+    {
+      "asin": "B0G6ZFZBZ9",
+      "name": "Sponsored Ad – Fefod Posture Corrector for Women and Men, Adjustable Shoulder Brace, Upper Back Brace Support Belt, Shou",
+      "price": 12.49,
+      "reviews": 100,
+      "rating": 3.8,
+      "rank": 12,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "100 reviews, 3.8★",
+      "amazon_url": "https://www.amazon.co.uk/dp/B0G6ZFZBZ9",
+      "image_url": "https://m.media-amazon.com/images/I/61VkhpCh5zL._AC_UL320_.jpg",
+      "keyword_source": "discovery",
+      "matched_keyword": "posture corrector adjustable back brace for women",
+      "sources": [
+        "趋势发现"
+      ],
+      "profit_margin": 0.382,
+      "net_profit": 4.77,
+      "cost_breakdown": {
+        "vat": 2.09,
+        "commission": 1.87,
+        "fba": 1.46,
+        "ads": 1.25,
+        "returns": 0.25,
+        "sourcing": 0.8,
+        "total_cost": 7.72
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": -6,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🟡 中等竞争": 5,
+        "💰 超高利润": 12,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "📢 广告位": -10,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-30",
+      "is_event": false,
+      "channel_tags": [
+        "keyword_search"
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "keyword": "kitchen",
+      "category": "kitchen",
+      "heat": 100,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "organiser",
+        "baking",
+        "mug",
+        "kitchen",
+        "gadget"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "organiser",
+        "baking set",
+        "baking tray",
+        "cake mould",
+        "kitchen",
+        "gadget"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=organiser",
+      "url_google": "https://trends.google.com/trends/explore?q=organiser&geo=GB"
+    },
+    {
+      "keyword": "seasonal",
+      "category": "seasonal",
+      "heat": 98,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "halloween",
+        "christmas",
+        "birthday",
+        "gift"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "halloween decoration",
+        "halloween costume",
+        "christmas decoration",
+        "christmas gift",
+        "christmas stocking",
+        "birthday gift",
+        "birthday decoration",
+        "birthday card"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 98,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=halloween+decoration",
+      "url_google": "https://trends.google.com/trends/explore?q=halloween+decoration&geo=GB"
+    },
+    {
+      "keyword": "lighting",
+      "category": "lighting",
+      "heat": 93,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "light",
+        "led",
+        "strip",
+        "night light",
+        "lamp"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 6,
+      "suggestions": [
+        "LED light",
+        "fairy lights",
+        "string lights",
+        "LED bulb",
+        "LED panel",
+        "LED strip",
+        "LED strip light",
+        "RGB strip"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 93,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=LED+light",
+      "url_google": "https://trends.google.com/trends/explore?q=LED+light&geo=GB"
+    },
+    {
+      "keyword": "crafts",
+      "category": "crafts",
+      "heat": 100,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "art",
+        "tape",
+        "craft",
+        "brush"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "art supplies",
+        "paint set",
+        "drawing kit",
+        "washi tape",
+        "decorative tape",
+        "masking tape",
+        "craft knife",
+        "craft supplies"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=art+supplies",
+      "url_google": "https://trends.google.com/trends/explore?q=art+supplies&geo=GB"
+    },
+    {
+      "keyword": "phone",
+      "category": "phone",
+      "heat": 93,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "case",
+        "stand",
+        "phone",
+        "holder",
+        "ring light"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 6,
+      "suggestions": [
+        "case",
+        "stand",
+        "phone case",
+        "phone holder",
+        "phone stand",
+        "holder",
+        "ring light",
+        "charging cable"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 93,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=case",
+      "url_google": "https://trends.google.com/trends/explore?q=case&geo=GB"
+    },
+    {
+      "keyword": "eco",
+      "category": "eco",
+      "heat": 80,
+      "score": 71,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "eco",
+        "reusable"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "eco products",
+        "reusable bag",
+        "bamboo products",
+        "reusable food wrap",
+        "reusable straws",
+        "reusable bags"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 80,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=eco+products",
+      "url_google": "https://trends.google.com/trends/explore?q=eco+products&geo=GB"
+    },
+    {
+      "keyword": "home decor",
+      "category": "home decor",
+      "heat": 72,
+      "score": 69,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "candle",
+        "clock",
+        "decor"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 5,
+      "suggestions": [
+        "candle holder",
+        "scented candle",
+        "candle set",
+        "wall clock",
+        "desk clock",
+        "digital clock",
+        "home decor",
+        "room decor"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 72,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=candle+holder",
+      "url_google": "https://trends.google.com/trends/explore?q=candle+holder&geo=GB"
+    },
+    {
+      "keyword": "car",
+      "category": "car",
+      "heat": 58,
+      "score": 64,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "organiser",
+        "car",
+        "phone holder"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 5,
+      "suggestions": [
+        "organiser",
+        "car accessories",
+        "car organizer",
+        "car phone holder",
+        "phone holder"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 58,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=organiser",
+      "url_google": "https://trends.google.com/trends/explore?q=organiser&geo=GB"
+    },
+    {
+      "keyword": "bedding",
+      "category": "bedding",
+      "heat": 54,
+      "score": 63,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "cushion",
+        "blanket",
+        "throw",
+        "pillow"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 4,
+      "suggestions": [
+        "cushion",
+        "blanket",
+        "throw",
+        "pillow"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 54,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=cushion",
+      "url_google": "https://trends.google.com/trends/explore?q=cushion&geo=GB"
+    },
+    {
+      "keyword": "storage",
+      "category": "storage",
+      "heat": 50,
+      "score": 61,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "organiser",
+        "box",
+        "storage",
+        "basket"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 6,
+      "suggestions": [
+        "organiser",
+        "food storage",
+        "kitchen storage",
+        "container set",
+        "basket"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 50,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=organiser",
+      "url_google": "https://trends.google.com/trends/explore?q=organiser&geo=GB"
+    },
+    {
+      "keyword": "beauty",
+      "category": "beauty",
+      "heat": 45,
+      "score": 60,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "skincare",
+        "organiser",
+        "makeup",
+        "hair",
+        "brush"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 6,
+      "suggestions": [
+        "face roller",
+        "gua sha",
+        "face mask",
+        "organiser",
+        "makeup brush set",
+        "makeup bag",
+        "makeup organizer",
+        "hair clip"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 45,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=face+roller",
+      "url_google": "https://trends.google.com/trends/explore?q=face+roller&geo=GB"
+    },
+    {
+      "keyword": "bathroom",
+      "category": "bathroom",
+      "heat": 45,
+      "score": 60,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "bathroom",
+        "bath",
+        "toilet"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 4,
+      "suggestions": [
+        "bathroom",
+        "bath mat",
+        "bath caddy",
+        "bath pillow",
+        "toilet"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 45,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=bathroom",
+      "url_google": "https://trends.google.com/trends/explore?q=bathroom&geo=GB"
+    },
+    {
+      "keyword": "cleaning",
+      "category": "cleaning",
+      "heat": 41,
+      "score": 28,
+      "gap_level": "weak",
+      "amazon_count": 8,
+      "amazon_reviews": 206657,
+      "evidence": [
+        "vacuum",
+        "brush",
+        "cleaning"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 4,
+      "suggestions": [
+        "vacuum",
+        "brush",
+        "cleaning"
+      ],
+      "sd_info": {
+        "ratio": 3.3,
+        "demand": 41,
+        "supply": 206657,
+        "label": "💧 浅蓝海",
+        "level": "light_blue"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=vacuum",
+      "url_google": "https://trends.google.com/trends/explore?q=vacuum&geo=GB"
+    }
+  ],
+  "trend_summary": {
+    "top_categories": [
+      [
+        "kitchen",
+        100
+      ],
+      [
+        "pets",
+        100
+      ],
+      [
+        "crafts",
+        100
+      ],
+      [
+        "seasonal",
+        98
+      ],
+      [
+        "lighting",
+        93
+      ],
+      [
+        "phone",
+        93
+      ]
+    ],
+    "cross_validated": [
+      "kitchen",
+      "car",
+      "pets",
+      "beauty",
+      "seasonal",
+      "cleaning",
+      "lighting",
+      "crafts",
+      "bathroom",
+      "sports",
+      "travel",
+      "kitchen_gadgets",
+      "eco",
+      "office",
+      "storage",
+      "phone",
+      "home decor",
+      "bedding",
+      "baby",
+      "garden"
+    ],
+    "demand_keywords": [
+      "all the",
+      "amazon discount code",
+      "and bird baths",
+      "any under",
+      "argos outdoor living report",
+      "baggy jeans",
+      "beeswax bread bags",
+      "best purchases that made your",
+      "boots reveals the biggest beauty",
+      "cargo pants"
+    ],
+    "season": "winter",
+    "sources_scanned": [
+      "tiktok",
+      "hotukdeals",
+      "temu",
+      "etsy",
+      "youtube",
+      "google_trends",
+      "reddit",
+      "market_intel"
+    ]
+  }
+}
