@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-30",
+  "updated_at": "2026-12-30T08:50:00+08:00",
+  "scan_date": "2026-12-30",
+  "scan_time": "08:50",
+  "summary": "本日扫描：trend_digest日期2026-12-30与今日一致，coverage 14/14有效页，榜单信号可用；类目需求库(更新12-09)16类目词池已核对。本地库高环比信号(wreath making/florist wire/pipe cleaners/wicker basket/cat puzzle feeder/alarm clock/glow sticks)已被14天去重消耗，全部避让。今日候选经ABA量化验证后保留4条：zipper repair kit(PASS 月搜12926)、dog toy(PASS 月搜36492)、wrist support(PASS 月搜12526)、storage boxes(PASS 月搜67190)；seed tray(WEAK 705)、valentines day gifts(NO_DATA)已按纪律剔除不写入。通过筛选4条全部为14天内未推荐的新品方向，0条重复。站外Q1 2027信号源：Rewarx 12-29商家情报(家居Reset +73%、Valentine宠物1/25起低竞争、早春园艺+337%)、Flapen UK zip repair kit利基报告(386K年搜/+30.9% 26周/1月峰值4.4×/平均3.11星)、BuzzFeed 12-25 & 11-05趋势文。佣金与FBA费用按任务口径估算(家居8%/宠物5%，FBA Small Standard约£2.05)，实际以卖家后台为准。",
+  "trend_forecast": "未来4-8周(UK窗口约1/20-2/23)需求预测：① W4(1/20-26)新年Home Reset余温延续：Rewarx Q1情报显示modular drawer/pantry收纳系统搜索增速+73%，1月「重新整理」心理在1月全月有效，折叠布艺收纳盒/抽屉分隔套件是本周窗口主力，非电子、平折发货、重量可控；1月也是zip repair kit年度峰值月(Flapen：峰值月=淡季4.4×)，夹克/行李箱修复需求在换季+新年出行双重驱动下持续到2月上旬，两品类叠加窗口。空运死线：本窗口对应批次最晚下单死线12/30(今日)，过期不补。② W5-W6(1/27-2/9)Valentine前潮启动：Rewarx Wave 3A明确1/25起Valentine+宠物送礼需求抬头且页1竞争低，Valentine主题狗玩具/宠物礼盒装是本轮最干净的窗口；同期zip repair kit仍处峰值尾巴。空运10-15天口径下，2/4-2/9到仓需最晚死线1/24，建议1/20前完成采购下单。③ W6-W7(2/3-2/16)Valentine顶点(2/14)+毕业季礼物尾巴：宠物gift装、心形/爱心元素小件家居饰品在此周达到流量顶点后快速回落，2/17后该方向不要再补货；注意2/14后立即切换叙事，避免压货。④ W7-W8(2/10-2/23)早春园艺预备启动：Rewarx Wave 3B显示indoor seed starting类目2/20-3/31早搜YoY +337%，今日榜单Garden类已出现tomato seeds新上榜，室内育苗盘/温床托盘(非电子款)和植物标签杆是窗口前段；本站该词ABA量偏弱(WEAK)，列为观察方向，若1月中旬ABA转正再升格。空运10-15天口径下，覆盖2/20起的需求最晚死线1/30。⑤ W8(2/17-23)UK学校half-term(2月中下旬)亲子手工小件(手工绳/毛毡/串珠类非电子)有短脉冲，但脉冲仅5-7天，空运时间不够从容，仅适合已有现货的SKU蹭量，不建议为此批次专门备货。整体基调：1月是修复类+收纳类主场，2月中旬是Valentine主场，2月下旬切换早春园艺；所有死线均按空运10-15天+入仓上架约3周倒推，过线窗口不写。",
+  "insights": [
+    {
+      "keyword": "zipper repair kit",
+      "keyword_cn": "拉链修复套装（换头+拉片，免缝）",
+      "amazon_keyword": "zipper repair kit replacement sliders with pliers",
+      "search_1688": "拉链修复器万能可拆卸拉链头 免工具 / 拉链修理套装拉链头更换",
+      "demand_signals": [
+        "ABA PASS：月搜索12926，购买率3.75%，排名环比+0.3%（keyword_validate 2026-12-30）",
+        "Flapen UK利基报告：年搜索386K，26周同比+30.9%，峰值月=1月(淡季4.4×)，年市场£125K（flapen.com）",
+        "本站trend_digest：12-30 Kitchen类新上榜 Zipper Repair Kit 15-Piece（bestseller_snapshots）",
+        "Q1修复类叙事：新年「修好别扔」心态+1月出行行李修复，与1月峰值月重合（Rewarx 12-29 Q1情报）"
+      ],
+      "trend_score": 82,
+      "trend_direction": "up",
+      "reason": "1月峰值月即将到来（今天恰是采购最后窗口），ABA月搜1.3万且有数据背书；利基平均评分仅3.11星、27%差评抱怨功能性+无说明书，说明现供给质量差，用「金属件+带钳+图解说明书」做差异化即可打穿；49%点击流向无主导品牌的开放市场，新品2年内产品拿走37%点击，进场门槛低。",
+      "action": "007店测品：定价£7.99；1688采购关键词「拉链修复器万能可拆卸拉链头 免工具」，12件套(4大4中4小)批发价约¥9.13≈£1.0、整重约41g，加说明书卡+收纳盒；空运10-15天，1月峰值月覆盖需最晚死线1/2，本周内下单20-30件首批；上架主图强调「附钳子+说明书」，直接打27%差评痛点。",
+      "competition": "诚实评估：Top3点击集中度44%，ZlideOn占22%、FixnZip 12%，但开放市场仍有49%；头部Meikeer 252件套£16.7/3199评4.3星、Kyteazr 150件套£12.99/48评4.2星（新品入场位在£5-8价格带空档）；利基平均3.11星、Top10平均1197评，须靠差异化质量说明抢评论，初期3-4星供给被淘汰的概率高（Flapen评分45/100主要输在质量差，不是需求差）。",
+      "signal_scores": {
+        "trend": 82,
+        "gap": 74,
+        "profit": 78,
+        "final": 78,
+        "recommendation": "buy",
+        "profit_window": "£7.99定价：佣金8%≈£0.64 + FBA Small Standard≈£2.05 + 采购£1.0+空运头程£0.6 → 单件净利约£3.7（约46%），按任务口径估算，VAT未计"
+      }
+    },
+    {
+      "keyword": "valentine dog toy",
+      "keyword_cn": "情人节狗玩具（爱心毛绒/绳结发声款）",
+      "amazon_keyword": "valentines day dog toy plush squeaky heart gift",
+      "search_1688": "情人节 宠物玩具 爱心 发声 毛绒 / 宠物礼盒 狗玩具套装",
+      "demand_signals": [
+        "ABA PASS：dog toy月搜索36492，Top3点击集中度仅14%=开放市场，购买率4.14%（keyword_validate 2026-12-30）",
+        "Rewarx 12-29 Q1情报Wave 3A：Valentine+宠物送礼窗口1/25-2/14，明确标注「low page-1 competition」（rewarx.com）",
+        "TikTok Shop宠物送礼GMV连续两周上升（Rewarx 12-29简报）",
+        "本站类目库Pets：r3m搜索512387，需求大盘稳定（category_trends UK _index）"
+      ],
+      "trend_score": 75,
+      "trend_direction": "up",
+      "reason": "Valentine 2/14恰落在未来4-8周窗口正中，宠物方向是Q1三波里页1竞争最低的一波；dog toy头部词月搜3.6万且Top3只拿14%点击，节日变体（爱心造型+礼盒）能吃到季节流量而不与常青头部正面碰撞；宠物玩具单价£8.99落在本站价格带，毛绒件轻、平装，符合≤200g/不发海运约束。",
+      "action": "027店测品：定价£8.99；1688采购关键词「情人节爱心宠物玩具 发声毛绒」，选2件爱心绳结/毛绒组合装，单套重≤150g；空运10-15天，最晚死线1/24（覆盖2/4-2/9到仓），建议1/20前下单20件首批；2/14后停止补货，尾部库存清仓不过2/20。",
+      "competition": "诚实评估：常青dog toy头部有大量品牌（Top3仅14%说明分散，但也说明无节日垄断者）；节日变体词ABA尚无独立收录(需求需靠节点引爆)，头部常青品1-2万评打不过，只能吃「valentine dog toy」节日长尾；风险=2/14后需求断崖，首批只下20件控制风险。",
+      "signal_scores": {
+        "trend": 75,
+        "gap": 80,
+        "profit": 82,
+        "final": 78,
+        "recommendation": "buy",
+        "profit_window": "£8.99定价：佣金5%(宠物)≈£0.45 + FBA Small Standard≈£2.05 + 采购£0.55+空运头程£0.6 → 单件净利约£5.3（约59%），按任务口径估算；节日断崖已计入节奏风险"
+      }
+    },
+    {
+      "keyword": "wrist thumb support brace",
+      "keyword_cn": "腕部拇指支撑护具（打字/鼠标手款）",
+      "amazon_keyword": "wrist thumb support brace for computer typing",
+      "search_1688": "拇指护腕 固定支具 透气 可调 / 腱鞘炎护腕 妈妈手",
+      "demand_signals": [
+        "ABA PASS：wrist support月搜索12526，均价£9.89，购买率4.61%（keyword_validate 2026-12-30）",
+        "本站trend_digest：Adjustable Wrist and Thumb Support Brace (computer typing) 连续上榜≥3天（streak_top_nr，12-28~12-30）",
+        "新年办公室人群「手腕酸」搜索回潮：办公场景词+打字护具是1月Home Reset叙事的衍生需求（digest场景词office workers/desk work）",
+        "与14天已推「健身助力带缠腕带(lifting wrist wraps)」主品类不同：护具固定款(wrist brace) vs 缠绕加压款(wrist wrap)，ABA头部词独立"
+      ],
+      "trend_score": 71,
+      "trend_direction": "flat",
+      "reason": "连续3天上榜证明这不是单日脉冲；ABA月搜1.25万+购买率4.61%为四个候选里转化最高的词；1月办公回归+新年健身双场景都在窗口内。对比头部£12-15医疗款，£9.99轻量透气款有价格空档。",
+      "action": "322店补位（成熟店铺承接转化型SKU）：定价£9.99；1688采购关键词「拇指护腕腱鞘炎固定 透气可调」，单只≤100g；空运10-15天，死线1/6前下单首批20件；主图强调「左右手通用+可调节压力」，避开医疗器械宣传语（不得写治疗/治愈）。",
+      "competition": "诚实评估：Top3点击集中度35%，有Health品牌盘踞但均价£9.89说明中价位可打；头部评论数千级别，靠「打字办公场景」差异化文案切入；注意医疗声明合规——listing禁用治疗类用语，否则有下架风险。",
+      "signal_scores": {
+        "trend": 71,
+        "gap": 62,
+        "profit": 80,
+        "final": 70,
+        "recommendation": "watch",
+        "profit_window": "£9.99定价：佣金8%≈£0.80 + FBA Small Standard≈£2.05 + 采购£0.66+空运头程£0.6 → 单件净利约£5.9（约59%），按任务口径估算；转化高但竞争35%集中度高于另两条，先watch待首批数据"
+      }
+    },
+    {
+      "keyword": "foldable storage organizer bins",
+      "keyword_cn": "折叠布艺收纳盒（抽屉/桌面小件款）",
+      "amazon_keyword": "foldable fabric storage organizer bins for drawers",
+      "search_1688": "折叠收纳盒 布艺 牛津布 抽屉 / 桌面收纳筐 可折叠",
+      "demand_signals": [
+        "ABA PASS：storage boxes月搜索67190（大盘词），Top3点击集中度仅10%=极度分散（keyword_validate 2026-12-30）",
+        "Rewarx Q1情报Wave 1B：Home Reset窗1/2-2/10，modular pantry & drawer organizers搜索增速+73%（rewarx.com 12-29）",
+        "本站类目库Storage：r3m搜索936933，为第三大类目需求池（category_trends UK _index）",
+        "12-30榜单Storage/Kitchen侧收纳类持续出词（vacuum bags/收纳盒系新上榜，digest new_entries）"
+      ],
+      "trend_score": 68,
+      "trend_direction": "up",
+      "reason": "1月Home Reset是Q1最长的一波（1/2-2/10），类目库Storage近3月94万搜索是大盘底盘；Top3仅10%点击说明没有垄断者，小卖家可吃长尾。选「小尺寸桌面/抽屉款」而非大号收纳箱，规避重量和海运问题。",
+      "action": "007店测品：定价£12.99（2-3件小号套装，卡上限价格）；1688采购关键词「牛津布折叠收纳盒 小号」，折叠平板发货、单套≤200g；空运10-15天，死线1/2前下单首批20件；只做小尺寸（≤25×18×6cm折叠后），大号款超重超规不做。",
+      "competition": "诚实评估：storage boxes大盘词均价£23.99高于本站价格带，必须做小尺寸套装把客单压回£12.99内；Top3仅10%但长尾供给极多，差异点=图案/配色（格纹/莫兰迪色）+尺寸精准打抽屉；平均购买率2.08%偏低，属「有流量低转化」品类，转化靠主图场景图。",
+      "signal_scores": {
+        "trend": 68,
+        "gap": 58,
+        "profit": 72,
+        "final": 65,
+        "recommendation": "watch",
+        "profit_window": "£12.99定价(2件套)：佣金8%≈£1.04 + FBA Small Standard≈£2.05 + 采购£1.3+空运头程£0.6 → 单套净利约£8.0（约61%），按任务口径估算；利润高但购买率2.08%偏低，转化风险用watch控制首批量"
+      }
+    }
+  ]
+}
