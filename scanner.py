@@ -161,7 +161,7 @@ def calc_profit(price_gbp, category="general"):
     fba = c["fba_small_standard"]
     ads = price_gbp * c["ad_rate"]
     returns = price_gbp * c["return_rate"]
-    sourcing = c.get("sourcing_cost", 0.80)
+    sourcing = c["sourcing_cost"]
 
     total_cost = vat + commission + fba + ads + returns + sourcing
     net_profit = price_gbp - total_cost

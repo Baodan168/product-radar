@@ -1,29 +1,6 @@
 {
-  "currency": "GBP",
   "platform": "Amazon",
-  "price_range": {
-    "min": 5.99,
-    "max": 12.99
-  },
-  "min_profit_margin": 0.2,
-  "max_weight_g": 200,
-  "max_package_dimensions": {
-    "l_cm": 30,
-    "w_cm": 21,
-    "h_cm": 6
-  },
-  "exchange_rate_cny_gbp": 7.3,
-  "cost_structure": {
-    "vat_rate": 0.167,
-    "commission_rate": 0.15,
-    "commission_home": 0.08,
-    "commission_pets": 0.05,
-    "ad_rate": 0.1,
-    "return_rate": 0.02,
-    "fba_small_standard": 1.46,
-    "fba_large_standard": 2.46,
-    "sourcing_cost": 0.8
-  },
+  "currency": "GBP",
   "forbidden_keywords": [
     "toy",
     "kids",
@@ -200,80 +177,21 @@
     "beauty",
     "beer"
   ],
-  "sources": {
-    "amazon_uk": {
-      "enabled": true,
-      "priority": "new_releases",
-      "categories": [
-        "kitchen",
-        "diy-tools",
-        "garden",
-        "automotive",
-        "sports",
-        "office-products",
-        "kitchen-dining",
-        "bathroom",
-        "storage-organisation",
-        "cleaning",
-        "crafts",
-        "stationery",
-        "home",
-        "bedding",
-        "pet-supplies",
-        "diy-craft-tools",
-        "home-improvement",
-        "pet-toys",
-        "car-accessories",
-        "travel-accessories",
-        "party-supplies",
-        "bathroom-accessories",
-        "home-storage",
-        "kitchen-accessories",
-        "phone-accessories",
-        "tech-accessories"
-      ],
-      "urls": {
-        "new_releases": "https://www.amazon.co.uk/gp/new-releases/{cat}",
-        "bestsellers": "https://www.amazon.co.uk/gp/bestsellers/{cat}",
-        "movers_shakers": "https://www.amazon.co.uk/gp/movers-and-shakers/{cat}"
-      }
-    },
-    "tiktok_shop_uk": {
-      "enabled": true,
-      "priority": "high",
-      "platforms": [
-        "https://fastmoss.com/uk/ranking/product",
-        "https://www.kalodata.com/ranking/uk",
-        "https://shoplus.net/ranking/product/uk"
-      ]
-    },
-    "google_trends_uk": {
-      "enabled": true,
-      "priority": "high",
-      "geo": "GB"
-    },
-    "reddit_demand": {
-      "enabled": true,
-      "subreddits": [
-        "r/CasualUK",
-        "r/AskUK",
-        "r/FrugalUK",
-        "r/AmazonUK",
-        "r/UKFrugal"
-      ]
-    }
-  },
-  "output": {
-    "max_recommendations": 10,
-    "snapshot_dir": "data/snapshots",
-    "history_dir": "data/history",
-    "report_dir": "output"
-  },
-  "max_reviews": 200,
-  "min_rating": 3.5,
   "forbidden_brands": [
     "nanopolix"
   ],
+  "max_reviews": 200,
+  "min_rating": 3.5,
+  "price_range": {
+    "min": 5.99,
+    "max": 12.99
+  },
+  "max_weight_g": 200,
+  "max_package_dimensions": {
+    "l_cm": 30,
+    "w_cm": 21,
+    "h_cm": 6
+  },
   "seasonal_categories": {
     "summer_hot": [
       "garden",
@@ -333,23 +251,9 @@
       "ice"
     ]
   },
-  "kanban_injection": {
-    "enabled": true,
-    "festival": {
-      "max_per_event": 3,
-      "days_ahead": 30,
-      "sea_deadline_days": 77
-    },
-    "discovery": {
-      "max_keywords": 5
-    },
-    "radar": {
-      "max_products": 10,
-      "new_only": true
-    }
+  "public_redirect_only": true,
+  "output": {
+    "history_dir": "data/history"
   },
-  "kanban_sync": {
-    "_comment": "看板状态同步。endpoint 留空则只存本地浏览器，不做远端同步。部署方法见 cloudflare-worker.js 顶部注释。",
-    "endpoint": ""
-  }
+  "sources": {}
 }

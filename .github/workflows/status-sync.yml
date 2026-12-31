@@ -13,9 +13,10 @@ concurrency:
 
 jobs:
   sync:
+    # V4: never process private status updates on a public branch.
+    if: ${{ false }}
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
+    permissions: {}
     steps:
       - uses: actions/checkout@v4
 
