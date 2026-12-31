@@ -79,8 +79,8 @@
 <div class="section" id="sec-radar">
   <div class="filter-bar">
     <div class="search-box"><input type="text" id="radarSearch" placeholder="🔍 搜索产品名称..."/></div>
-    <div class="fg"><label>利润率:</label><select id="fMargin"><option value="all">全部</option><option value="30">≥30%</option><option value="25">≥25%</option><option value="20">≥20%</option></select></div>
-    <div class="fg"><label>排序:</label><select id="fSort"><option value="score">评分↓</option><option value="margin">利润率↓</option><option value="new">新发现优先</option></select></div>
+    <select hidden id="fMargin"><option value="all">全部</option></select>
+    <div class="fg"><label>排序:</label><select id="fSort"><option value="score">评分↓</option><option value="new">新发现优先</option></select></div>
     <button class="btn-export" data-act="export-csv">📥 导出CSV</button>
   </div>
   <div class="product-grid" id="radarGrid"></div>

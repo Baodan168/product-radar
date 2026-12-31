@@ -36,51 +36,26 @@ jobs:
       # 现场生成，main 只存代码和数据，hermes 只推 data/，人的代码改动不再被
       # 本机 cron 的产物盖掉。生成链路全程标准库（verify-ci-generation.yml 已
       # 核对过全部 import 并 4 次验证通过），无需装依赖。
-      - name: Generate artifacts in CI
+      - name: Validate public selection links and staged data
         run: |
-          python3 generate_platform.py
-          python3 generate_portal.py
-
-      # 趋势发现数据是 LLM 每日生成的，输出格式会随机漂移（2026-10-03 缺字段、
-      # 10-05 分数制漂移事故）。发布边界硬门禁：坏数据宁可红在这里，
-      # 不要静默上线让前端区块空白/看板排序污染。近 35 天文件严格校验。
-      - name: Validate discovery data
-        run: python3 validate_discovery.py --check
-
+          python3 - <<'PY'
+          import pathlib, re
+          p=pathlib.Path('public-v4')
+          expected={'index.html','platform.html','cplus.html','festival-tab.html'}
+          assert {f.name for f in p.iterdir()}==expected
+          for f in p.iterdir():
+              assert not f.is_symlink() and f.is_file()
+              assert 'https://baodan168.github.io/amazon-ops-hub/?v=4#/uk/' in f.read_text()
+              assert len(f.read_bytes())<1024 and '<script' not in f.read_text().lower()
+          for d in ('channels','discovery'):
+              for f in (pathlib.Path('data')/d).glob('*.json'):
+                  if re.search(r'profit_margin|net_profit|cost_breakdown|gross_profit|预估利润|采购价|毛利率',f.read_text(),re.I):raise ValueError(f.name)
+          PY
       - uses: actions/configure-pages@v5
-
-      # 补货页由仓库外的项目生成，会带毛利率/销量等敏感字段。
-      # 在拷进 deploy/ 之前拦一道：有人直接提交了未脱敏的文件，
-      # 这里会红，而不是静默上线。修法是本地跑
-      # `python3 desensitize_analysis.py` 后重新提交。
-      - name: Check restock pages are desensitized
-        run: python3 desensitize_analysis.py --check
-
       - name: Prepare deployment
         run: |
-          # Create deploy directory
-          mkdir -p deploy/data/channels
-
-          # Copy output files（index/platform/data/assets 为上一步 CI 现场生成，
-          # analysis/ 为补货管道入库的静态页）
-          cp -r output/* deploy/
-
-          # Copy shared design system
-          if [ -d shared ]; then
-            cp -r shared deploy/shared
-          fi
-
-          # Copy portal assets (JS/CSS extracted out of the generators).
-          # Source of truth is assets/ at repo root; output/assets/ is only a
-          # local build mirror produced by generate_portal.sync_assets().
-          if [ -d assets ]; then
-            mkdir -p deploy/assets
-            cp -r assets/* deploy/assets/
-          fi
-
-          # Copy data files for date picker
-          cp data/channels/*.json deploy/data/channels/
-
+          mkdir deploy
+          cp public-v4/index.html public-v4/platform.html public-v4/cplus.html public-v4/festival-tab.html deploy/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: deploy

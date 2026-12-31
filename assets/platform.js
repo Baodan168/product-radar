@@ -185,11 +185,9 @@ function renderDiscovery() {
       const ss = ins.signal_scores;
       const trendVal = ss.trend || ss.trend_score || 0;
       const gapVal = ss.gap || ss.gap_score || 0;
-      const profitVal = ss.profit || ss.profit_score || 0;
       signalBarsHtml = `<div class="signal-bars">
         <div class="signal-bar-row"><span class="signal-bar-label">趋势</span><div class="signal-bar-track"><div class="signal-bar-fill trend" style="width:${Math.min(trendVal, 100)}%"></div></div><span class="signal-bar-val" style="color:#AF52DE">${trendVal}</span></div>
         <div class="signal-bar-row"><span class="signal-bar-label">缺口</span><div class="signal-bar-track"><div class="signal-bar-fill gap" style="width:${Math.min(gapVal, 100)}%"></div></div><span class="signal-bar-val" style="color:var(--blue)">${gapVal}</span></div>
-        <div class="signal-bar-row"><span class="signal-bar-label">利润</span><div class="signal-bar-track"><div class="signal-bar-fill profit" style="width:${Math.min(profitVal, 100)}%"></div></div><span class="signal-bar-val" style="color:var(--green)">${profitVal}</span></div>
       </div>`;
     }
 
@@ -227,7 +225,7 @@ function renderDiscovery() {
                 matched.map(p => {
                   const reviews = p.reviews || 0;
                   const ocean = reviews < 20 ? '🌊蓝海' : reviews <= 50 ? '🟢低竞争' : '🟡中等';
-                  return `<div class="radar-product">✅ ${esc((p.name||'').substring(0,45))} — £${(p.price||0).toFixed(2)} | ${reviews}评论 ${ocean} | 利润率${((p.profit_margin||0)*100).toFixed(0)}%</div>`;
+                  return `<div class="radar-product">✅ ${esc((p.name||'').substring(0,45))} — £${(p.price||0).toFixed(2)} | ${reviews}评论 ${ocean}</div>`;
                 }).join('') + `</div>`;
             }
           }
@@ -285,29 +283,22 @@ function renderRadar() {
   let filtered = products.filter(p => {
     if (p.is_new===false) return false;
     if (search && !p.name.toLowerCase().includes(search)) return false;
-    if (mf!=='all') {if((p.profit_margin||0)<Number(mf)/100)return false}
     return true;
   });
   document.getElementById('radarCnt').textContent = filtered.length;
 
   filtered.sort((a,b)=>{
     if(sf==='score')return(b.score||0)-(a.score||0);
-    if(sf==='margin')return(b.profit_margin||0)-(a.profit_margin||0);
     if(sf==='new'){const an=a.is_new?1:0,bn=b.is_new?1:0;if(an!==bn)return bn-an;return(b.score||0)-(a.score||0)}
     return 0;
   });
 
   grid.innerHTML = filtered.map(p => {
-    const margin=((p.profit_margin||0)*100).toFixed(1);
-    const mCls=margin>=30?'high':margin>=20?'mid':'low';
-    const barC=margin>=30?'var(--green)':margin>=20?'var(--orange)':'var(--red)';
     const sc=p.score||0;
     const scCls=sc>=120?'hot':sc>=80?'high':sc>=40?'mid':'low';
-    const badge=p.is_new?'<span class="badge-new">NEW</span>':(p.is_new===false?'<span class="badge-repeat">重复</span>':'')+(p.verify_status==='unverified'?'<span class="badge-warn">⚠️未验证</span>':'')+(p.age_days>=7?`<span class="badge-repeat">⏳追踪${p.age_days}天</span>`:'');
+    const badge=(p.is_new?'<span class="badge-new">NEW</span>':(p.is_new===false?'<span class="badge-repeat">重复</span>':''))+(p.verify_status==='unverified'?'<span class="badge-warn">⚠️未验证</span>':'')+(p.age_days>=7?`<span class="badge-repeat">⏳追踪${p.age_days}天</span>`:'');
     const img=p.image_url?`<div class="pc-img"><img src="${safeUrl(p.image_url)}" alt="${esc(p.name)}" loading="lazy"/></div>`:'<div class="pc-img"><div class="ph">📦</div></div>';
     const url=p.amazon_url||(p.asin?`https://www.amazon.co.uk/dp/${p.asin}`:'#');
-    const cb=p.cost_breakdown||{};
-    const costH=cb.vat?`<button class="cost-tog" data-act="toggle-cost">💰 成本明细</button><div class="cost-det">VAT: £${cb.vat?.toFixed(2)||'-'} · 佣金: £${cb.commission?.toFixed(2)||'-'} · FBA: £${cb.fba?.toFixed(2)||'-'}<br>广告: £${cb.ads?.toFixed(2)||'-'} · 退货: £${cb.returns?.toFixed(2)||'-'} · 采购: £${cb.sourcing?.toFixed(2)||'-'}<br><b>总成本: £${cb.total_cost?.toFixed(2)||'-'} · 净利润: £${(p.net_profit||0).toFixed(2)}</b></div>`:'';
     const sigs=(p.sources||[]).filter(s=>typeof s==='string').map(s=>{let c='';if(s.includes('TikTok'))c='tiktok';if(s.includes('多源'))c='multi';return`<span class="sig ${escAttr(c)}">${s}</span>`}).join('');
     const sd=p.sd_label?`<span class="sig sd">${p.sd_label}</span>`:'';
     return `<div class="pc" data-asin="${escAttr(p.asin||'')}">
@@ -316,8 +307,6 @@ function renderRadar() {
       ${img}
       <div class="pc-name"><a href="${safeUrl(url)}" target="_blank" rel="noopener noreferrer">${esc(p.name)}</a></div>
       <div class="pc-meta"><span>💷 £${(p.price||0).toFixed(2)}</span><span>⭐ ${p.rating||'-'} (${p.reviews||0})</span>${p.first_seen?`<span>发现: ${p.first_seen}</span>`:''}</div>
-      <div class="profit-bar-wrap"><div class="profit-bar-bg"><div class="profit-bar" style="width:${Math.min(margin,50)*2}%;background:${barC}"></div></div><span class="profit-txt ${mCls}">${margin}%</span></div>
-      ${costH}
       <div class="status-btns">
         <a class="btn-amz" href="${safeUrl(url)}" target="_blank" rel="noopener noreferrer">🛒 Amazon</a>
       </div>
@@ -329,8 +318,8 @@ function renderRadar() {
 
 function exportCSV(){
   const radarData=RADAR_ALL[curDate];if(!radarData)return;
-  const rows=[['来源','ASIN','名称','价格','利润率','评分','链接']];
-  (radarData.products||[]).forEach(p=>{rows.push(['雷达',p.asin||'',p.name||'',(p.price||0).toFixed(2),((p.profit_margin||0)*100).toFixed(1)+'%',p.score||0,p.amazon_url||''])});
+  const rows=[['来源','ASIN','名称','价格','包装证据','评分','链接']];
+  (radarData.products||[]).forEach(p=>{rows.push(['雷达',p.asin||'',p.name||'',(p.price||0).toFixed(2),p.package_state||'未核验',p.score||0,p.amazon_url||''])});
   const csv=rows.map(r=>r.map(c=>'"'+String(c).replace(/"/g,'""')+'"').join(',')).join('\\n');
   const b=new Blob(['\\ufeff'+csv],{type:'text/csv;charset=utf-8;'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='选品平台_'+curDate+'.csv';a.click();
 }
