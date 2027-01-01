@@ -23,6 +23,7 @@
 
 `--check` 落后时退出码 1，可以挂进 preflight 或 workflow 当门禁。
 """
+from pathlib import Path as _UserPath
 import argparse
 import sys
 from pathlib import Path
@@ -32,7 +33,7 @@ sys.path.insert(0, str(BASE))
 
 from festival_engine import _extract_js_array, _parse_js_array  # noqa: E402
 
-UPSTREAM = Path('/home/lee/uk-festival-planner/index.html')
+UPSTREAM = Path(str(_UserPath.home() / 'uk-festival-planner/index.html'))
 FALLBACK = BASE / 'data' / 'festivals_data.js'
 MARKER = 'const FESTIVALS = '
 

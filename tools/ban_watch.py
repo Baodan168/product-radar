@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """UK 抓取封禁观察器：快速探测 captcha 是否解除，输出一行结论。"""
+from pathlib import Path as _UserPath
 import sys, time
-sys.path.insert(0, '/home/lee/product-radar')
+sys.path.insert(0, str(_UserPath.home() / 'product-radar'))
 
 def check():
     from curl_cffi import requests as c

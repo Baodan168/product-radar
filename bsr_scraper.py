@@ -6,6 +6,7 @@ Usage:
   python3 bsr_scraper.py --asin B0GYXR8P84 B0H2CZRB48
   python3 bsr_scraper.py --enrich  (enrich latest radar data)
 """
+from pathlib import Path as _UserPath
 
 import argparse
 import asyncio
@@ -136,7 +137,7 @@ async def scrape_batch(asins: list[str], concurrency: int = 3) -> list[dict]:
     async with async_playwright() as p:
         browser = await p.chromium.launch(
             headless=True,
-            executable_path="/home/lee/.cloakbrowser/chromium-146.0.7680.177.5/chrome"
+            executable_path=str(_UserPath.home() / '.cloakbrowser/chromium-146.0.7680.177.5/chrome')
         )
         context = await browser.new_context(
             user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",

@@ -1,5 +1,6 @@
+from pathlib import Path as _UserPath
 import re, pathlib
-out = pathlib.Path('/home/lee/product-radar/output')
+out = pathlib.Path(str(_UserPath.home() / 'product-radar/output'))
 idx = (out/'index.html').read_text(encoding='utf-8', errors='ignore')
 pjs = (out/'assets'/'portal.js').read_text(encoding='utf-8', errors='ignore')
 disc = (out/'data'/'disc-all.js').read_text(encoding='utf-8', errors='ignore')

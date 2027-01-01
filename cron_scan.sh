@@ -1,5 +1,5 @@
 #!/bin/bash
-set -a; source /home/lee/.hermes/.env; set +a
+set -a; source "$HOME/.hermes/.env"; set +a
 # Product Radar Daily Scan - Cron wrapper
 # Credentials read from .env (SCRAPER_API_KEY, GITHUB_TOKEN)
 # Runs scan + BSR enrichment + platform generation + deploy

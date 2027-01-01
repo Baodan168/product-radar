@@ -34,3 +34,18 @@ bitable_sync.py
 
 # 视觉提案样板（用户选定后再清理）
 .design-proposals/
+
+# Local-only files
+.env*
+!.env.example
+.claude/
+*.pem
+*.key
+*.bundle
+*.local.json
+HANDOFF.md
+DEPLOY-CHECKLIST.md
+DEPLOY_STATUS.md
+PROPOSAL-*.md
+**/feishu_push.py
+**/discovery_feishu_push.py
